@@ -34,7 +34,7 @@ your own machine**, so even a defect in the code could not send your data to a s
 the network, both off unless you choose them: the Images tab, which fetches image addresses found in
 your data, and the optional bridge to a language model running on your own computer.
 
-For ethics committees and data management plans, see `DATA_PROTECTION.md`.
+For ethics committees and data management plans, see [`docs/DATA_PROTECTION.md`](docs/DATA_PROTECTION.md).
 
 ## What it does
 
@@ -161,7 +161,7 @@ document and rebuilds it from an allow-list of six tags; links and image address
 when they are ordinary web addresses, `blob:` or a `data:` image; an opened analysis spec is stripped
 of prototype keys before it is read; CSV export neutralises cells a spreadsheet would run as a
 formula; and the content security policy forbids every connection but the one to your own machine.
-The audit, what it found and what it deliberately leaves, is in `RELEASE_REPORT.md`. If you find
+The audit, what it found and what it deliberately leaves, is in [`docs/RELEASE_REPORT.md`](docs/RELEASE_REPORT.md). If you find
 something, please report it rather than publishing it first.
 
 ## What is not finished
@@ -176,22 +176,19 @@ Known limits, in the open:
   baseline), not by running the suites: those engines cannot be installed in the build environment.
   One cosmetic feature, `scrollbar-width`, is newer than the baseline; it only hides a scrollbar and
   has a WebKit fallback, so an older Safari shows a scrollbar where a newer one does not.
-- The user test with researchers outside the project has not been run yet (`USER_TEST.md`).
+- The user test with researchers outside the project has not been run yet (`docs/USER_TEST.md`).
 - A regular expression you type into the search filter can be made to backtrack and hang the tab. It
   costs you that tab and nothing else, but the application does not stop you writing one.
 
-## Files in this release
+## What a release contains
 
-```
-index.html               this page, for GitHub Pages
-datalaya-1.0.html        the application
-SHA256SUMS.txt           its checksum
-ontology/                the published ontology: OWL, SHACL, JSON Schema, JSON-LD context, reference page
-docs/DATA_PROTECTION.md  for ethics committees and data management plans
-docs/CHANGELOG.md        what changed, and when
-docs/CITATION.cff        how to cite
-docs/USER_TEST.md        the protocol for the user test
-docs/LICENSE             EUPL-1.2, and the licences of the ontology and of Chart.js
-docs/ONTOLOGY_README.md  how the ontology is built, validated and published
-docs/RELEASE_REPORT.md   every check that was run, and the security audit
-```
+Every tagged version is built by `.github/workflows/release.yml` and attached to a GitHub release:
+the application (`datalaya-1.0.html`), its `SHA256SUMS.txt`, and the ontology as OWL, SHACL and JSON
+Schema. The same build also publishes the page at GitHub Pages, so the file people download and the
+file the site serves are one artefact. `sh rc/release.sh 1.0` does it locally and writes every check's
+output to `rc/dist/checks/`.
+
+- The user test with five researchers (`docs/USER_TEST.md`) has not been run.
+- Firefox and WebKit run in CI but could not be installed in the environment 1.0 was built in.
+- The archived DOI is minted by Zenodo from the GitHub release, once the repository is linked there.
+

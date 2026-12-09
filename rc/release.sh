@@ -31,15 +31,14 @@ node rc/w4_browsers.js> "$OUT/browsers.txt" 2>&1 || true
 node st3/cross.js     > "$OUT/cross_app.txt" 2>&1 || true
 python3 st3/cross.py  > "$OUT/cross.txt"   2>&1 || true
 node st2/full.js      > "$OUT/full.txt"    2>&1 || true
-(cd ../onto6 && ./build.sh) > "$OUT/ontology_build.txt" 2>&1 || true
+(cd ontology && sh build.sh) > "$OUT/ontology_build.txt" 2>&1 || true
 echo "== ontology and documents"
-rm -rf "$OUT/ontology"; cp -r ../onto6/publish "$OUT/ontology"
-mkdir -p "$OUT/docs"; cp rc/DATA_PROTECTION.md rc/release/CHANGELOG.md rc/release/CITATION.cff \
-  rc/release/zenodo.json rc/release/USER_TEST.md rc/release/README.md rc/release/LICENSE \
-  rc/release/ONTOLOGY_README.md "$OUT/docs/" 2>/dev/null || true
+rm -rf "$OUT/ontology"; cp -r ontology/publish "$OUT/ontology"; cp ontology/w3id-htaccess "$OUT/ontology/" 2>/dev/null || true
+mkdir -p "$OUT/docs"; cp README.md CHANGELOG.md CITATION.cff LICENSE LICENSE-ONTOLOGY NOTICE \
+  .zenodo.json docs/*.md "$OUT/docs/"
 sed -i "s/PLACEHOLDER_DATE/$D/; s/1\.0-rc1/$V/" "$OUT/docs/CITATION.cff" 2>/dev/null || true
 sed -i "s/\[BUILD DATE\]/$D/" "$OUT/docs/DATA_PROTECTION.md" 2>/dev/null || true
-cp rc/release/pages_index.html "$OUT/index.html"
+cp site/index.html "$OUT/index.html"
 sed -i "s/datalaya-1\.0\.html/datalaya-$V.html/g" "$OUT/index.html"
 echo "== hashes"
 (cd "$OUT" && sha256sum "datalaya-$V.html" > SHA256SUMS.txt && cat SHA256SUMS.txt)
