@@ -21,6 +21,7 @@ jobs:
         with: {python-version: '3.12'}
       - run: npm install
       - run: npx playwright install --with-deps chromium
+      - run: pip install PyYAML==6.0.3
       - name: the fixtures too large to store in the repository
         run: npm run fixtures
 
