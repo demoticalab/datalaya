@@ -1,4 +1,0 @@
-extends: recommended
-rules:
-  canonical_prefixes:
-    level: disabled
