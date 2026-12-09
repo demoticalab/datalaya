@@ -93,7 +93,7 @@ end up on the page.
 ## What is left for you
 
 1. **ORCID** — `CITATION.cff` has a commented line ready; Zenodo takes it from the deposit form.
-2. **Repository name** — `PLACEHOLDER_GH_OWNER` in `CITATION.cff`, `zenodo.json` and the README builds
+2. **Repository name** — `demoticalab` in `CITATION.cff`, `zenodo.json` and the README builds
    `https://github.com/<owner>/datalaya` and `https://<owner>.github.io/datalaya/`.
 3. **The DOI** — create the Zenodo deposit from `zenodo.json`, then put the DOI into the README and
    `CITATION.cff` (`PLACEHOLDER_DOI`).

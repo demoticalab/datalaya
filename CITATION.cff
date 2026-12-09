@@ -10,8 +10,8 @@ type: software
 version: 1.0
 date-released: "2026-12-08"
 license: EUPL-1.2
-repository-code: "https://github.com/PLACEHOLDER_GH_OWNER/datalaya"
-url: "https://PLACEHOLDER_GH_OWNER.github.io/datalaya/"
+repository-code: "https://github.com/demoticalab/datalaya"
+url: "https://demoticalab.github.io/datalaya/"
 keywords:
   - social media analysis
   - political communication

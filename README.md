@@ -8,15 +8,15 @@ Instagram, TikTok, Facebook, Telegram, WhatsApp, Mastodon, Bluesky — or any ta
 file, works out what the columns mean, and gives you descriptive statistics, tests, correlations,
 regressions, sentiment and topic analysis, and a report you can cite. The data never leave the tab.
 
-[![checks](https://github.com/PLACEHOLDER_GH_OWNER/datalaya/actions/workflows/checks.yml/badge.svg)](https://github.com/PLACEHOLDER_GH_OWNER/datalaya/actions/workflows/checks.yml)
+[![checks](https://github.com/demoticalab/datalaya/actions/workflows/checks.yml/badge.svg)](https://github.com/demoticalab/datalaya/actions/workflows/checks.yml)
 [![licence: EUPL-1.2](https://img.shields.io/badge/licence-EUPL--1.2-blue.svg)](LICENSE)
 [![ontology: CC BY 4.0](https://img.shields.io/badge/ontology-CC%20BY%204.0-blue.svg)](LICENSE-ONTOLOGY)
 
-- **Get it:** the [latest release](https://github.com/PLACEHOLDER_GH_OWNER/datalaya/releases/latest),
+- **Get it:** the [latest release](https://github.com/demoticalab/datalaya/releases/latest),
   or `datalaya.html` from this repository. One file, about 1.2 MB.
 - **Verify:** `sha256sum -c SHA256SUMS.txt` against the checksum in the release.
 - **Open:** double-click it. No installation, no account, no server, no internet connection.
-- **Try it first:** <https://PLACEHOLDER_GH_OWNER.github.io/datalaya/>
+- **Try it first:** <https://demoticalab.github.io/datalaya/>
 - **Interface:** English and Spanish.
 
 ## Why one file
@@ -91,7 +91,7 @@ If Datalaya contributed to a publication, please cite the software and the ontol
 holds the machine-readable form; the archived release has a DOI.
 
 > Gerbaudo, P. (2026). *Datalaya: explore social media data in your browser*
-> (version 1.0) [Computer software]. Zenodo. PLACEHOLDER_DOI
+> (version 1.0) [Computer software]. Zenodo. <!-- DOI added when the release is archived -->
 
 > Gerbaudo, P. (2026). *Datalaya ontology* (version 0.6). <https://w3id.org/datalaya/ontology>
 
@@ -102,7 +102,7 @@ exact file that drew it.
 ## Working on it
 
 ```sh
-git clone https://github.com/PLACEHOLDER_GH_OWNER/datalaya.git
+git clone https://github.com/demoticalab/datalaya.git
 cd datalaya
 npm install                     # jsdom and playwright, for the checks only
 npm run fixtures                # regenerates the test files too large to store here
