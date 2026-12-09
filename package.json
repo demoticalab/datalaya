@@ -1,0 +1,24 @@
+{
+  "name": "datalaya",
+  "version": "1.0.0",
+  "description": "Explore social media data in your browser — one HTML file, nothing uploaded",
+  "license": "EUPL-1.2",
+  "private": true,
+  "scripts": {
+    "build": "python3 gen_onto.py && python3 splice_onto.py datalaya.html && python3 gen_i18n.py && python3 splice_i18n.py && python3 splice_ba.py",
+    "fixtures": "python3 rc/mk_fx.py && python3 rc/mk_statfx.py && python3 rc/mk_bigfx.py twitter100k",
+    "test": "node test_app.js && node test_regression.js",
+    "test:app": "node test_app.js",
+    "test:regression": "node test_regression.js",
+    "test:security": "node st5/sec.js",
+    "test:hostile": "node rc/w5_hostile.js",
+    "test:a11y": "node rc/w3_a11y.js",
+    "test:spec": "node rc/w6_spec.js",
+    "test:browsers": "node rc/w4_browsers.js",
+    "release": "sh rc/release.sh 1.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0",
+    "playwright": "^1.63.0"
+  }
+}

@@ -1,0 +1,1001 @@
+id,created_at,full_text,user.screen_name,favorite_count,retweet_count,reply_count,impression_count,lang,hashtags
+180000000000,2026-01-26T08:26:00Z,public health emergency: horrible failure #health,calm_29,4,1,0,120,en,#health
+180000000001,2026-01-21 20:35:00,doctors strike over health budget: furious at this outrage,calm_12,11,2,1,330,en,
+180000000002,"March 5, 2026 10:00",nurses salud pública sanidad: furious at this outrage,calm_3,32,8,3,960,en,
+180000000003,not a date,vaccine clinic opens: horrible failure https://news.example.org/health/3,calm_26,22,5,2,660,en,
+180000000004,05/03/2026 10:00,"Guten Morgen, schöner Tag",calm_25,38,9,4,1140,en,
+180000000005,2026-03-06T10:45:00Z,"migrant boats rescued: disgusting corruption, hate this #immigration",calm_24,28,7,3,840,en,#immigration
+180000000006,2026-01-02 07:26:00,doctors strike over health budget: furious at this outrage #health,calm_12,8,2,0,240,en,#health
+180000000007,"March 5, 2026 10:00",doctors strike over health budget: furious at this outrage,calm_9,90,22,10,2700,en,
+180000000008,not a date,inflation and prices: horrible failure,calm_20,71,17,7,2130,en,
+180000000009,05/03/2026 10:00,"public health emergency: hate the scandal, rage #health https://news.example.org/health/9",calm_12,28,7,3,840,en,#health
+180000000010,2026-02-21T19:40:00Z,"hospital waiting lists: hate the scandal, rage",calm_2,17,4,1,510,en,
+180000000011,2026-01-01 13:44:00,GDP GROWTH RECESSION FEARS: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_23,111,27,12,3330,en,
+180000000012,"March 5, 2026 10:00",public health emergency: meeting scheduled for monday https://news.example.org/health/12,calm_18,18,4,2,540,en,
+180000000013,not a date,unemployment figures economía: fantastic result,calm_14,14,3,1,420,en,
+180000000014,05/03/2026 10:00,flood warnings river: fantastic result,calm_26,40,10,4,1200,en,
+180000000015,2026-03-15T22:22:00Z,PUBLIC HEALTH EMERGENCY: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_9,168,42,18,5040,en,
+180000000016,2026-01-21 14:25:00,DOCTORS STRIKE OVER HEALTH BUDGET: FURIOUS AT THIS OUTRAGE!!! 🔥😡 https://news.example.org/health/16,loud_7,13,3,1,390,en,
+180000000017,"March 5, 2026 10:00",inflation and prices: this is a disaster,calm_15,103,25,11,3090,en,
+180000000018,not a date,gdp growth recession fears: report published today,calm_2,17,4,1,510,en,
+180000000019,05/03/2026 10:00,PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡 #health,loud_23,25,6,2,750,en,#health
+180000000020,2026-03-23T10:12:00Z,vaccine clinic opens: statement released,calm_7,24,6,2,720,en,
+180000000021,2026-04-22 03:13:00,hospital waiting lists: furious at this outrage,calm_5,21,5,2,630,en,
+180000000022,"March 5, 2026 10:00",BREAKING: share this before it gets deleted!! The truth about the vote they don't want you to see 🔥🔥 #wakeup,calm_8,16,4,1,480,en,#wakeup
+180000000023,not a date,"university tuition fees: joyful celebration, cheerful",calm_8,41,10,4,1230,en,
+180000000024,05/03/2026 10:00,VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡 #health,loud_14,18,4,2,540,en,#health
+180000000025,2026-02-01T21:50:00Z,public health emergency: angry mob rages,calm_22,19,4,2,570,en,
+180000000026,2026-03-13 08:49:00,DOCTORS STRIKE OVER HEALTH BUDGET: HORRIBLE FAILURE!!! 🔥😡,loud_16,6,1,0,180,en,
+180000000027,"March 5, 2026 10:00",GDP GROWTH RECESSION FEARS: REPORT PUBLISHED TODAY!!! 🔥😡 #economy,loud_14,30,7,3,900,en,#economy
+180000000028,not a date,citizenship law: brilliant work #immigration,calm_30,85,21,9,2550,en,#immigration
+180000000029,05/03/2026 10:00,"immigration reform visa: excellent news, so proud",calm_15,60,15,6,1800,en,
+180000000030,2026-03-23T09:46:00Z,vaccine clinic opens: this is a disaster,calm_21,25,6,2,750,en,
+180000000031,2026-01-27 20:41:00,central bank rates: meeting scheduled for monday,calm_5,35,8,3,1050,en,
+180000000032,"March 5, 2026 10:00",budget deficit tax: great to see this,calm_13,76,19,8,2280,en,
+180000000033,not a date,MEDIO AMBIENTE CLIMA: REPORT PUBLISHED TODAY!!! 🔥😡 #environment,loud_13,122,30,13,3660,en,#environment
+180000000034,05/03/2026 10:00,"classroom sizes escuela educación: love this, happy day",calm_30,810,202,90,24300,en,
+180000000035,2026-01-03T06:01:00Z,doctors strike over health budget: furious at this outrage,calm_11,52,13,5,1560,en,
+180000000036,2026-03-25 11:24:00,public health emergency: meeting scheduled for monday,calm_10,83,20,9,2490,en,
+180000000037,"March 5, 2026 10:00",CLASSROOM SIZES ESCUELA EDUCACIÓN: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_2,38,9,4,1140,en,
+180000000038,not a date,"flood warnings river: terrible decision, awful",calm_10,14,3,1,420,en,
+180000000039,05/03/2026 10:00,CITIZENSHIP LAW: UPDATE ON THE SITUATION!!! 🔥😡,loud_3,54,13,6,1620,en,
+180000000040,2026-01-24T16:34:00Z,unemployment figures economía: horrible failure,calm_13,15,3,1,450,en,
+180000000041,2026-01-26 09:19:00,doctors strike over health budget: angry mob rages,calm_5,11,2,1,330,en,
+180000000042,"March 5, 2026 10:00",PUBLIC HEALTH EMERGENCY: THIS IS A DISASTER!!! 🔥😡 #health,loud_27,106,26,11,3180,en,#health
+180000000043,not a date,hospital waiting lists: angry mob rages,calm_22,117,29,13,3510,en,
+180000000044,05/03/2026 10:00,"HOSPITAL WAITING LISTS: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_3,9,2,1,270,en,
+180000000045,2026-04-11T04:27:00Z,border migrants refugees asylum: statement released,calm_29,90,22,10,2700,en,
+180000000046,2026-01-09 19:13:00,INMIGRACIÓN FRONTERA: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_3,17,4,1,510,en,
+180000000047,"March 5, 2026 10:00","wildfire smoke air quality: terrible decision, awful",calm_28,13,3,1,390,en,
+180000000048,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,loud_4,879,219,97,26370,en,#wakeup
+180000000049,05/03/2026 10:00,"central bank rates: terrible decision, awful #economy",calm_1,64,16,7,1920,en,#economy
+180000000050,2026-04-08T11:13:00Z,"public health emergency: hate the scandal, rage",calm_14,79,19,8,2370,en,
+180000000051,2026-02-06 23:31:00,doctors strike over health budget: angry mob rages #health,calm_15,32,8,3,960,en,#health
+180000000052,"March 5, 2026 10:00","immigration reform visa: wonderful progress, love it https://news.example.org/immigration/52",calm_19,95,23,10,2850,en,
+180000000053,not a date,nurses salud pública sanidad: new figures announced https://news.example.org/health/53,calm_14,129,32,14,3870,en,
+180000000054,05/03/2026 10:00,nurses salud pública sanidad: update on the situation #health,calm_4,38,9,4,1140,en,#health
+180000000055,2026-03-16T23:47:00Z,public health emergency: report published today #health,calm_14,62,15,6,1860,en,#health
+180000000056,2026-01-05 05:53:00,flood warnings river: this is a disaster #environment,calm_12,18,4,2,540,en,#environment
+180000000057,"March 5, 2026 10:00",PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_19,6,1,0,180,en,
+180000000058,not a date,hospital waiting lists: angry mob rages,calm_16,19,4,2,570,en,
+180000000059,05/03/2026 10:00,central bank rates: great to see this,calm_28,126,31,14,3780,en,
+180000000060,2026-02-06T10:20:00Z,vaccine clinic opens: outrageous and shameful,calm_4,40,10,4,1200,en,
+180000000061,2026-03-09 23:52:00,"nurses salud pública sanidad: hate the scandal, rage",calm_20,26,6,2,780,en,
+180000000062,"March 5, 2026 10:00",wildfire smoke air quality: update on the situation #environment,calm_1,47,11,5,1410,en,#environment
+180000000063,not a date,budget deficit tax: meeting scheduled for monday,calm_22,36,9,4,1080,en,
+180000000064,05/03/2026 10:00,doctors strike over health budget: angry mob rages #health,calm_24,9,2,1,270,en,#health
+180000000065,2026-01-17T08:01:00Z,"classroom sizes escuela educación: love this, happy day",calm_20,30,7,3,900,en,
+180000000066,2026-01-04 21:56:00,vaccine clinic opens: furious at this outrage,calm_29,8,2,0,240,en,
+180000000067,"March 5, 2026 10:00",gdp growth recession fears: meeting scheduled for monday #economy,calm_24,133,33,14,3990,en,#economy
+180000000068,not a date,immigration reform visa: meeting scheduled for monday,calm_10,65,16,7,1950,en,
+180000000069,05/03/2026 10:00,inflation and prices: brilliant work,calm_24,59,14,6,1770,en,
+180000000070,2026-01-02T10:01:00Z,"Guten Morgen, schöner Tag",calm_8,138,34,15,4140,en,
+180000000071,2026-03-17 00:16:00,budget deficit tax: update on the situation,calm_16,85,21,9,2550,en,
+180000000072,"March 5, 2026 10:00",TEACHERS EDUCATION REFORM: FANTASTIC RESULT!!! 🔥😡,loud_18,128,32,14,3840,en,
+180000000073,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup https://news.example.org/health/73,loud_21,21,5,2,630,en,#wakeup
+180000000074,05/03/2026 10:00,public health emergency: this is a disaster,calm_18,18,4,2,540,en,
+180000000075,2026-03-07T15:11:00Z,public health emergency: angry mob rages!!,loud_23,8,2,0,240,en,
+180000000076,2026-03-28 11:08:00,inmigración frontera: this is a disaster,calm_18,37,9,4,1110,en,
+180000000077,"March 5, 2026 10:00",BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup https://news.example.org/environment/77,calm_21,1065,266,118,31950,en,#wakeup
+180000000078,not a date,nurses salud pública sanidad: statement released,calm_10,126,31,14,3780,en,
+180000000079,05/03/2026 10:00,doctors strike over health budget: new figures announced,calm_19,12,3,1,360,en,
+180000000080,2026-02-12T14:09:00Z,border migrants refugees asylum: horrible failure,calm_16,23,5,2,690,en,
+180000000081,2026-04-08 07:17:00,hospital waiting lists: meeting scheduled for monday,calm_22,117,29,13,3510,en,
+180000000082,"March 5, 2026 10:00",hospital waiting lists: furious at this outrage https://news.example.org/health/82,calm_5,16,4,1,480,en,
+180000000083,not a date,"vaccine clinic opens: hate the scandal, rage",calm_21,13,3,1,390,en,
+180000000084,05/03/2026 10:00,migrant boats rescued: horrible failure,calm_11,47,11,5,1410,en,
+180000000085,2026-01-25T11:08:00Z,hospital waiting lists: furious at this outrage,calm_20,13,3,1,390,en,
+180000000086,2026-02-23 20:52:00,nurses salud pública sanidad: statement released,calm_24,48,12,5,1440,en,
+180000000087,"March 5, 2026 10:00",university tuition fees: meeting scheduled for monday,calm_19,55,13,6,1650,en,
+180000000088,not a date,public health emergency: update on the situation #health,calm_1,75,18,8,2250,en,#health
+180000000089,05/03/2026 10:00,"hospital waiting lists: disgusting corruption, hate this",calm_21,17,4,1,510,en,
+180000000090,2026-04-03T23:27:00Z,wildfire smoke air quality: outrageous and shameful,calm_17,10,2,1,300,en,
+180000000091,2026-03-05 04:47:00,"classroom sizes escuela educación: love this, happy day",calm_18,100,25,11,3000,en,
+180000000092,"March 5, 2026 10:00","central bank rates: wonderful progress, love it",calm_5,71,17,7,2130,en,
+180000000093,not a date,"immigration reform visa: excellent news, so proud",calm_6,125,31,13,3750,en,
+180000000094,05/03/2026 10:00,inflation and prices: this is a disaster #economy,calm_1,113,28,12,3390,en,#economy
+180000000095,2026-04-15T21:05:00Z,hospital waiting lists: new figures announced!! #health,loud_17,109,27,12,3270,en,#health
+180000000096,2026-03-26 23:00:00,hospital waiting lists: furious at this outrage,calm_22,36,9,4,1080,en,
+180000000097,"March 5, 2026 10:00","Guten Morgen, schöner Tag #immigration",calm_30,216,54,24,6480,en,#immigration
+180000000098,not a date,flood warnings river: new figures announced #environment,calm_18,17,4,1,510,en,#environment
+180000000099,05/03/2026 10:00,BUDGET DEFICIT TAX: FANTASTIC RESULT!!! 🔥😡,loud_3,51,12,5,1530,en,
+180000000100,2026-03-27T08:02:00Z,vaccine clinic opens: furious at this outrage,calm_26,49,12,5,1470,en,
+180000000101,2026-01-01 12:59:00,"TEACHERS EDUCATION REFORM: LOVE THIS, HAPPY DAY!!! 🔥😡",loud_21,63,15,7,1890,en,
+180000000102,"March 5, 2026 10:00","unemployment figures economía: disgusting corruption, hate this https://news.example.org/economy/102",calm_23,17,4,1,510,en,
+180000000103,not a date,"RENEWABLE ENERGY SOLAR: EXCELLENT NEWS, SO PROUD!!! 🔥😡",loud_17,88,22,9,2640,en,
+180000000104,05/03/2026 10:00,"school funding bill: joyful celebration, cheerful",calm_20,246,61,27,7380,en,
+180000000105,2026-04-07T12:09:00Z,nurses salud pública sanidad: angry mob rages,calm_18,13,3,1,390,en,
+180000000106,2026-01-13 23:25:00,DOCTORS STRIKE OVER HEALTH BUDGET: ANGRY MOB RAGES!!! 🔥😡,loud_16,109,27,12,3270,en,
+180000000107,"March 5, 2026 10:00",public health emergency: horrible failure,calm_19,17,4,1,510,en,
+180000000108,not a date,public health emergency: outrageous and shameful,calm_2,110,27,12,3300,en,
+180000000109,05/03/2026 10:00,nurses salud pública sanidad: furious at this outrage!!,loud_3,20,5,2,600,en,
+180000000110,2026-01-01T05:10:00Z,hospital waiting lists: new figures announced,calm_24,19,4,2,570,en,
+180000000111,2026-04-16 01:59:00,doctors strike over health budget: angry mob rages!!,loud_7,24,6,2,720,en,
+180000000112,"March 5, 2026 10:00",NURSES SALUD PÚBLICA SANIDAD: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_11,55,13,6,1650,en,
+180000000113,not a date,doctors strike over health budget: report published today,calm_19,23,5,2,690,en,
+180000000114,05/03/2026 10:00,public health emergency: furious at this outrage,calm_4,14,3,1,420,en,
+180000000115,2026-04-09T18:28:00Z,vaccine clinic opens: furious at this outrage,calm_10,16,4,1,480,en,
+180000000116,2026-02-13 15:18:00,"public health emergency: hate the scandal, rage",calm_5,14,3,1,420,en,
+180000000117,"March 5, 2026 10:00",classroom sizes escuela educación: update on the situation,calm_8,355,88,39,10650,en,
+180000000118,not a date,"teachers education reform: wonderful progress, love it #education",calm_9,64,16,7,1920,en,#education
+180000000119,05/03/2026 10:00,vaccine clinic opens: statement released,calm_3,33,8,3,990,en,
+180000000120,2026-04-07T15:03:00Z,nurses salud pública sanidad: new figures announced,calm_6,17,4,1,510,en,
+180000000121,2026-04-24 03:08:00,"WILDFIRE SMOKE AIR QUALITY: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡",loud_17,48,12,5,1440,en,
+180000000122,"March 5, 2026 10:00",unemployment figures economía: new figures announced,calm_30,76,19,8,2280,en,
+180000000123,not a date,flood warnings river: new figures announced!!,loud_6,64,16,7,1920,en,
+180000000124,05/03/2026 10:00,"Buongiorno a tutti, nuova giornata #environment",calm_23,33,8,3,990,en,#environment
+180000000125,2026-02-03T19:41:00Z,"public health emergency: hate the scandal, rage!! https://news.example.org/health/125",loud_27,37,9,4,1110,en,
+180000000126,2026-02-04 11:35:00,hospital waiting lists: update on the situation #health,calm_15,71,17,7,2130,en,#health
+180000000127,"March 5, 2026 10:00",DOCTORS STRIKE OVER HEALTH BUDGET: ANGRY MOB RAGES!!! 🔥😡,loud_15,12,3,1,360,en,
+180000000128,not a date,unemployment figures economía: this is a disaster,calm_9,35,8,3,1050,en,
+180000000129,05/03/2026 10:00,"Buongiorno a tutti, nuova giornata",calm_7,114,28,12,3420,en,
+180000000130,2026-02-14T03:30:00Z,renewable energy solar: report published today,calm_16,41,10,4,1230,en,
+180000000131,2026-04-24 09:14:00,nurses salud pública sanidad: angry mob rages,calm_12,37,9,4,1110,en,
+180000000132,"March 5, 2026 10:00",VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡,loud_18,14,3,1,420,en,
+180000000133,not a date,public health emergency: report published today,calm_6,51,12,5,1530,en,
+180000000134,05/03/2026 10:00,"teachers education reform: excellent news, so proud",calm_25,38,9,4,1140,en,
+180000000135,2026-01-22T22:29:00Z,vaccine clinic opens: furious at this outrage,calm_26,25,6,2,750,en,
+180000000136,2026-04-08 00:57:00,wildfire smoke air quality: horrible failure,calm_22,38,9,4,1140,en,
+180000000137,"March 5, 2026 10:00",unemployment figures economía: this is a disaster,calm_8,11,2,1,330,en,
+180000000138,not a date,wildfire smoke air quality: meeting scheduled for monday,calm_5,34,8,3,1020,en,
+180000000139,05/03/2026 10:00,hospital waiting lists: angry mob rages,calm_26,55,13,6,1650,en,
+180000000140,2026-01-15T09:48:00Z,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_8,36,9,4,1080,en,#wakeup
+180000000141,2026-04-16 07:27:00,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_24,7,1,0,210,en,#wakeup
+180000000142,"March 5, 2026 10:00",border migrants refugees asylum: great to see this,calm_12,25,6,2,750,en,
+180000000143,not a date,inmigración frontera: fantastic result,calm_17,106,26,11,3180,en,
+180000000144,05/03/2026 10:00,hospital waiting lists: angry mob rages,calm_30,31,7,3,930,en,
+180000000145,2026-03-11T00:24:00Z,"Guten Morgen, schöner Tag #environment",calm_22,10,2,1,300,en,#environment
+180000000146,2026-02-16 00:56:00,"doctors strike over health budget: hate the scandal, rage!! #health",loud_3,27,6,3,810,en,#health
+180000000147,"March 5, 2026 10:00",budget deficit tax: fantastic result #economy,calm_25,154,38,17,4620,en,#economy
+180000000148,not a date,vaccine clinic opens: outrageous and shameful,calm_21,7,1,0,210,en,
+180000000149,05/03/2026 10:00,"flood warnings river: disgusting corruption, hate this",calm_12,38,9,4,1140,en,
+180000000150,2026-02-11T20:03:00Z,citizenship law: statement released #immigration,calm_5,27,6,3,810,en,#immigration
+180000000151,2026-04-20 11:12:00,"inflation and prices: excellent news, so proud",calm_4,136,34,15,4080,en,
+180000000152,"March 5, 2026 10:00","vaccine clinic opens: hate the scandal, rage",calm_4,18,4,2,540,en,
+180000000153,not a date,"exam results students: love this, happy day",calm_30,63,15,7,1890,en,
+180000000154,05/03/2026 10:00,public health emergency: outrageous and shameful,calm_28,37,9,4,1110,en,
+180000000155,2026-02-21T08:37:00Z,"exam results students: love this, happy day #education https://news.example.org/education/155",calm_8,30,7,3,900,en,#education
+180000000156,2026-02-11 01:44:00,"exam results students: wonderful progress, love it #education",calm_2,116,29,12,3480,en,#education
+180000000157,"March 5, 2026 10:00",gdp growth recession fears: great to see this https://news.example.org/economy/157,calm_14,64,16,7,1920,en,
+180000000158,not a date,"HOSPITAL WAITING LISTS: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_6,26,6,2,780,en,
+180000000159,05/03/2026 10:00,"Guten Morgen, schöner Tag",loud_9,31,7,3,930,en,
+180000000160,2026-03-12T12:27:00Z,UNEMPLOYMENT FIGURES ECONOMÍA: GREAT TO SEE THIS!!! 🔥😡 https://news.example.org/economy/160,loud_19,113,28,12,3390,en,
+180000000161,2026-04-22 16:58:00,unemployment figures economía: report published today #economy,calm_12,29,7,3,870,en,#economy
+180000000162,"March 5, 2026 10:00",classroom sizes escuela educación: update on the situation https://news.example.org/education/162,calm_23,46,11,5,1380,en,
+180000000163,not a date,"hospital waiting lists: hate the scandal, rage",calm_20,20,5,2,600,en,
+180000000164,05/03/2026 10:00,nurses salud pública sanidad: furious at this outrage #health,calm_10,13,3,1,390,en,#health
+180000000165,2026-02-11T23:10:00Z,"public health emergency: disgusting corruption, hate this",calm_29,51,12,5,1530,en,
+180000000166,2026-01-02 12:45:00,hospital waiting lists: angry mob rages,calm_27,10,2,1,300,en,
+180000000167,"March 5, 2026 10:00",doctors strike over health budget: horrible failure,calm_23,39,9,4,1170,en,
+180000000168,not a date,"Guten Morgen, schöner Tag #environment",calm_30,174,43,19,5220,en,#environment
+180000000169,05/03/2026 10:00,"WILDFIRE SMOKE AIR QUALITY: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡",loud_4,108,27,12,3240,en,
+180000000170,2026-04-02T06:34:00Z,school funding bill: report published today,calm_15,20,5,2,600,en,
+180000000171,2026-04-24 15:45:00,flood warnings river: great to see this,calm_11,107,26,11,3210,en,
+180000000172,"March 5, 2026 10:00",border migrants refugees asylum: outrageous and shameful https://news.example.org/immigration/172,calm_17,52,13,5,1560,en,
+180000000173,not a date,VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡,loud_11,9,2,1,270,en,
+180000000174,05/03/2026 10:00,"public health emergency: hate the scandal, rage",calm_25,28,7,3,840,en,
+180000000175,2026-04-02T21:17:00Z,nurses salud pública sanidad: furious at this outrage,calm_26,15,3,1,450,en,
+180000000176,2026-04-25 11:26:00,HOSPITAL WAITING LISTS: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_6,62,15,6,1860,en,
+180000000177,"March 5, 2026 10:00",inflation and prices: this is a disaster,calm_4,70,17,7,2100,en,
+180000000178,not a date,vaccine clinic opens: report published today,calm_14,16,4,1,480,en,
+180000000179,05/03/2026 10:00,WILDFIRE SMOKE AIR QUALITY: REPORT PUBLISHED TODAY!!! 🔥😡,loud_22,11,2,1,330,en,
+180000000180,2026-01-18T12:29:00Z,FLOOD WARNINGS RIVER: STATEMENT RELEASED!!! 🔥😡,loud_9,84,21,9,2520,en,
+180000000181,2026-03-01 05:41:00,gdp growth recession fears: horrible failure,calm_28,13,3,1,390,en,
+180000000182,"March 5, 2026 10:00","public health emergency: hate the scandal, rage",calm_8,15,3,1,450,en,
+180000000183,not a date,"doctors strike over health budget: hate the scandal, rage",calm_26,68,17,7,2040,en,
+180000000184,05/03/2026 10:00,"public health emergency: hate the scandal, rage!! #health",loud_17,38,9,4,1140,en,#health
+180000000185,2026-02-19T20:42:00Z,VACCINE CLINIC OPENS: FURIOUS AT THIS OUTRAGE!!! 🔥😡 #health,loud_28,46,11,5,1380,en,#health
+180000000186,2026-04-19 21:56:00,"university tuition fees: love this, happy day",calm_8,34,8,3,1020,en,
+180000000187,"March 5, 2026 10:00",nurses salud pública sanidad: furious at this outrage,calm_27,12,3,1,360,en,
+180000000188,not a date,vaccine clinic opens: angry mob rages,calm_13,33,8,3,990,en,
+180000000189,05/03/2026 10:00,classroom sizes escuela educación: delighted and happy,calm_15,41,10,4,1230,en,
+180000000190,2026-02-02T13:25:00Z,PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_15,9,2,1,270,en,
+180000000191,2026-01-18 21:46:00,"medio ambiente clima: terrible decision, awful",calm_19,28,7,3,840,en,
+180000000192,"March 5, 2026 10:00",vaccine clinic opens: report published today,calm_7,81,20,9,2430,en,
+180000000193,not a date,nurses salud pública sanidad: angry mob rages,calm_28,41,10,4,1230,en,
+180000000194,05/03/2026 10:00,border migrants refugees asylum: outrageous and shameful,calm_8,62,15,6,1860,en,
+180000000195,2026-03-02T10:16:00Z,"immigration reform visa: disgusting corruption, hate this",calm_22,6,1,0,180,en,
+180000000196,2026-04-05 14:30:00,"hospital waiting lists: terrible decision, awful #health",calm_30,10,2,1,300,en,#health
+180000000197,"March 5, 2026 10:00",medio ambiente clima: this is a disaster,calm_21,18,4,2,540,en,
+180000000198,not a date,budget deficit tax: statement released,calm_2,52,13,5,1560,en,
+180000000199,05/03/2026 10:00,nurses salud pública sanidad: statement released https://news.example.org/health/199,calm_16,37,9,4,1110,en,
+180000000200,2026-03-28T07:55:00Z,public health emergency: new figures announced https://news.example.org/health/200,calm_29,67,16,7,2010,en,
+180000000201,2026-02-03 12:27:00,"NURSES SALUD PÚBLICA SANIDAD: HATE THE SCANDAL, RAGE!!! 🔥😡 #health",loud_27,45,11,5,1350,en,#health
+180000000202,"March 5, 2026 10:00","NURSES SALUD PÚBLICA SANIDAD: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_19,14,3,1,420,en,
+180000000203,not a date,"vaccine clinic opens: disgusting corruption, hate this #health",calm_18,50,12,5,1500,en,#health
+180000000204,05/03/2026 10:00,medio ambiente clima: outrageous and shameful https://news.example.org/environment/204,calm_4,56,14,6,1680,en,
+180000000205,2026-01-04T11:41:00Z,doctors strike over health budget: furious at this outrage,calm_3,32,8,3,960,en,
+180000000206,2026-01-13 10:50:00,gdp growth recession fears: this is a disaster,calm_18,34,8,3,1020,en,
+180000000207,"March 5, 2026 10:00",central bank rates: this is a disaster,calm_21,41,10,4,1230,en,
+180000000208,not a date,"nurses salud pública sanidad: hate the scandal, rage",calm_18,24,6,2,720,en,
+180000000209,05/03/2026 10:00,climate summit emissions: this is a disaster,calm_15,11,2,1,330,en,
+180000000210,2026-04-09T18:58:00Z,vaccine clinic opens: angry mob rages,calm_24,34,8,3,1020,en,
+180000000211,2026-04-13 09:14:00,budget deficit tax: outrageous and shameful,calm_27,6,1,0,180,en,
+180000000212,"March 5, 2026 10:00",climate summit emissions: this is a disaster,calm_30,9,2,1,270,en,
+180000000213,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_8,10,2,1,300,en,#wakeup
+180000000214,05/03/2026 10:00,"CLASSROOM SIZES ESCUELA EDUCACIÓN: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡 https://news.example.org/education/214",loud_25,213,53,23,6390,en,
+180000000215,2026-01-10T14:02:00Z,climate summit emissions: report published today,calm_14,14,3,1,420,en,
+180000000216,2026-02-15 17:28:00,inmigración frontera: update on the situation,calm_18,96,24,10,2880,en,
+180000000217,"March 5, 2026 10:00",climate summit emissions: great to see this,calm_7,124,31,13,3720,en,
+180000000218,not a date,vaccine clinic opens: furious at this outrage!!,loud_30,61,15,6,1830,en,
+180000000219,05/03/2026 10:00,immigration reform visa: this is a disaster!!,loud_19,128,32,14,3840,en,
+180000000220,2026-03-13T21:48:00Z,NURSES SALUD PÚBLICA SANIDAD: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_21,31,7,3,930,en,
+180000000221,2026-03-03 12:22:00,gdp growth recession fears: meeting scheduled for monday,calm_12,40,10,4,1200,en,
+180000000222,"March 5, 2026 10:00",vaccine clinic opens: report published today #health,calm_24,86,21,9,2580,en,#health
+180000000223,not a date,"inmigración frontera: terrible decision, awful",calm_26,70,17,7,2100,en,
+180000000224,05/03/2026 10:00,MEDIO AMBIENTE CLIMA: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_14,83,20,9,2490,en,
+180000000225,2026-01-17T18:43:00Z,vaccine clinic opens: this is a disaster https://news.example.org/health/225,calm_10,175,43,19,5250,en,
+180000000226,2026-03-09 05:56:00,immigration reform visa: outrageous and shameful,calm_2,52,13,5,1560,en,
+180000000227,"March 5, 2026 10:00","unemployment figures economía: excellent news, so proud",calm_30,310,77,34,9300,en,
+180000000228,not a date,VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡,loud_20,42,10,4,1260,en,
+180000000229,05/03/2026 10:00,public health emergency: furious at this outrage,calm_25,11,2,1,330,en,
+180000000230,2026-04-26T16:12:00Z,wildfire smoke air quality: statement released,calm_22,102,25,11,3060,en,
+180000000231,2026-04-05 14:54:00,vaccine clinic opens: outrageous and shameful,calm_20,30,7,3,900,en,
+180000000232,"March 5, 2026 10:00","vaccine clinic opens: hate the scandal, rage #health",calm_16,69,17,7,2070,en,#health
+180000000233,not a date,doctors strike over health budget: furious at this outrage #health,calm_2,16,4,1,480,en,#health
+180000000234,05/03/2026 10:00,nurses salud pública sanidad: furious at this outrage #health,calm_7,7,1,0,210,en,#health
+180000000235,2026-03-15T07:44:00Z,"renewable energy solar: wonderful progress, love it #environment https://news.example.org/environment/235",calm_20,53,13,5,1590,en,#environment
+180000000236,2026-02-19 18:24:00,public health emergency: report published today,calm_7,188,47,20,5640,en,
+180000000237,"March 5, 2026 10:00","CITIZENSHIP LAW: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡",loud_15,62,15,6,1860,en,
+180000000238,not a date,"border migrants refugees asylum: wonderful progress, love it",calm_14,51,12,5,1530,en,
+180000000239,05/03/2026 10:00,medio ambiente clima: new figures announced #environment https://news.example.org/environment/239,calm_5,95,23,10,2850,en,#environment
+180000000240,2026-03-20T14:58:00Z,FLOOD WARNINGS RIVER: FANTASTIC RESULT!!! 🔥😡,loud_23,70,17,7,2100,en,
+180000000241,2026-04-12 19:51:00,citizenship law: great to see this,calm_11,73,18,8,2190,en,
+180000000242,"March 5, 2026 10:00",central bank rates: statement released #economy,calm_24,82,20,9,2460,en,#economy
+180000000243,not a date,hospital waiting lists: angry mob rages #health,calm_24,83,20,9,2490,en,#health
+180000000244,05/03/2026 10:00,"vaccine clinic opens: terrible decision, awful",calm_6,15,3,1,450,en,
+180000000245,2026-01-28T07:35:00Z,hospital waiting lists: furious at this outrage,calm_28,31,7,3,930,en,
+180000000246,2026-04-04 07:22:00,IMMIGRATION REFORM VISA: THIS IS A DISASTER!!! 🔥😡,loud_16,29,7,3,870,en,
+180000000247,"March 5, 2026 10:00",budget deficit tax: update on the situation,calm_14,36,9,4,1080,en,
+180000000248,not a date,medio ambiente clima: this is a disaster,calm_26,5,1,0,150,en,
+180000000249,05/03/2026 10:00,PUBLIC HEALTH EMERGENCY: STATEMENT RELEASED!!! 🔥😡,loud_3,261,65,29,7830,en,
+180000000250,2026-03-20T08:20:00Z,vaccine clinic opens: angry mob rages #health,calm_27,66,16,7,1980,en,#health
+180000000251,2026-02-16 21:28:00,UNEMPLOYMENT FIGURES ECONOMÍA: GREAT TO SEE THIS!!! 🔥😡,loud_9,91,22,10,2730,en,
+180000000252,"March 5, 2026 10:00",border migrants refugees asylum: meeting scheduled for monday #immigration,calm_13,20,5,2,600,en,#immigration
+180000000253,not a date,"wildfire smoke air quality: wonderful progress, love it",calm_9,34,8,3,1020,en,
+180000000254,05/03/2026 10:00,"renewable energy solar: terrible decision, awful",calm_4,38,9,4,1140,en,
+180000000255,2026-04-08T05:05:00Z,central bank rates: brilliant work https://news.example.org/economy/255,calm_19,42,10,4,1260,en,
+180000000256,2026-04-08 06:57:00,"public health emergency: hate the scandal, rage https://news.example.org/health/256",calm_21,118,29,13,3540,en,
+180000000257,"March 5, 2026 10:00",central bank rates: this is a disaster,calm_8,15,3,1,450,en,
+180000000258,not a date,budget deficit tax: horrible failure,calm_7,4430,1107,492,132900,en,
+180000000259,05/03/2026 10:00,migrant boats rescued: statement released,calm_11,23,5,2,690,en,
+180000000260,2026-02-23T18:58:00Z,hospital waiting lists: furious at this outrage,calm_29,7,1,0,210,en,
+180000000261,2026-01-11 06:41:00,INFLATION AND PRICES: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_11,188,47,20,5640,en,
+180000000262,"March 5, 2026 10:00","doctors strike over health budget: hate the scandal, rage",calm_28,5,1,0,150,en,
+180000000263,not a date,"central bank rates: disgusting corruption, hate this!!",loud_19,46,11,5,1380,en,
+180000000264,05/03/2026 10:00,wildfire smoke air quality: fantastic result,calm_18,28,7,3,840,en,
+180000000265,2026-04-11T12:42:00Z,"Guten Morgen, schöner Tag #economy https://news.example.org/economy/265",calm_12,16,4,1,480,en,#economy
+180000000266,2026-04-23 08:54:00,"unemployment figures economía: wonderful progress, love it",calm_26,96,24,10,2880,en,
+180000000267,"March 5, 2026 10:00",NURSES SALUD PÚBLICA SANIDAD: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_8,64,16,7,1920,en,
+180000000268,not a date,exam results students: fantastic result,calm_18,47,11,5,1410,en,
+180000000269,05/03/2026 10:00,immigration reform visa: meeting scheduled for monday,calm_14,20,5,2,600,en,
+180000000270,2026-04-13T09:31:00Z,border migrants refugees asylum: this is a disaster #immigration,calm_8,97,24,10,2910,en,#immigration
+180000000271,2026-04-18 04:11:00,"Buongiorno a tutti, nuova giornata #economy",calm_5,89,22,9,2670,en,#economy
+180000000272,"March 5, 2026 10:00",hospital waiting lists: angry mob rages,calm_21,74,18,8,2220,en,
+180000000273,not a date,"doctors strike over health budget: hate the scandal, rage!!",loud_7,23,5,2,690,en,
+180000000274,05/03/2026 10:00,migrant boats rescued: new figures announced,calm_16,64,16,7,1920,en,
+180000000275,2026-03-19T11:52:00Z,medio ambiente clima: report published today,calm_10,46,11,5,1380,en,
+180000000276,2026-02-17 22:43:00,"Bonjour à tous, nouvelle journée",loud_6,26,6,2,780,en,
+180000000277,"March 5, 2026 10:00","exam results students: love this, happy day https://news.example.org/education/277",calm_8,121,30,13,3630,en,
+180000000278,not a date,"Bonjour à tous, nouvelle journée",calm_2,98,24,10,2940,en,
+180000000279,05/03/2026 10:00,VACCINE CLINIC OPENS: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_12,239,59,26,7170,en,
+180000000280,2026-02-08T13:30:00Z,"immigration reform visa: disgusting corruption, hate this https://news.example.org/immigration/280",calm_10,20,5,2,600,en,
+180000000281,2026-04-08 07:33:00,classroom sizes escuela educación: statement released #education,calm_12,89,22,9,2670,en,#education
+180000000282,"March 5, 2026 10:00",wildfire smoke air quality: this is a disaster,calm_20,49,12,5,1470,en,
+180000000283,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_26,28,7,3,840,en,#wakeup
+180000000284,05/03/2026 10:00,hospital waiting lists: furious at this outrage!!,loud_27,12,3,1,360,en,
+180000000285,2026-02-11T02:28:00Z,"nurses salud pública sanidad: hate the scandal, rage",calm_24,25,6,2,750,en,
+180000000286,2026-02-20 13:18:00,vaccine clinic opens: angry mob rages #health,calm_9,16,4,1,480,en,#health
+180000000287,"March 5, 2026 10:00",citizenship law: statement released,calm_14,580,145,64,17400,en,
+180000000288,not a date,"flood warnings river: wonderful progress, love it",calm_23,71,17,7,2130,en,
+180000000289,05/03/2026 10:00,GDP GROWTH RECESSION FEARS: THIS IS A DISASTER!!! 🔥😡,loud_6,60,15,6,1800,en,
+180000000290,2026-03-14T11:15:00Z,border migrants refugees asylum: meeting scheduled for monday,calm_13,35,8,3,1050,en,
+180000000291,2026-03-28 20:59:00,"nurses salud pública sanidad: hate the scandal, rage",calm_21,9,2,1,270,en,
+180000000292,"March 5, 2026 10:00",budget deficit tax: update on the situation,calm_14,12,3,1,360,en,
+180000000293,not a date,"vaccine clinic opens: hate the scandal, rage",calm_19,34,8,3,1020,en,
+180000000294,05/03/2026 10:00,budget deficit tax: this is a disaster #economy,calm_30,7,1,0,210,en,#economy
+180000000295,2026-01-10T15:41:00Z,"Buongiorno a tutti, nuova giornata #health",calm_21,101,25,11,3030,en,#health
+180000000296,2026-02-01 05:58:00,gdp growth recession fears: horrible failure,calm_30,70,17,7,2100,en,
+180000000297,"March 5, 2026 10:00",gdp growth recession fears: update on the situation #economy,calm_23,25,6,2,750,en,#economy
+180000000298,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_30,60,15,6,1800,en,#wakeup
+180000000299,05/03/2026 10:00,hospital waiting lists: meeting scheduled for monday,calm_30,133,33,14,3990,en,
+180000000300,2026-02-22T09:37:00Z,"PUBLIC HEALTH EMERGENCY: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_19,40,10,4,1200,en,
+180000000301,2026-02-20 22:04:00,"inflation and prices: terrible decision, awful",calm_3,21,5,2,630,en,
+180000000302,"March 5, 2026 10:00","unemployment figures economía: disgusting corruption, hate this",calm_18,17,4,1,510,en,
+180000000303,not a date,VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡,loud_26,25,6,2,750,en,
+180000000304,05/03/2026 10:00,public health emergency: angry mob rages,calm_21,9,2,1,270,en,
+180000000305,2026-02-23T00:08:00Z,"unemployment figures economía: excellent news, so proud #economy https://news.example.org/economy/305",calm_30,176,44,19,5280,en,#economy
+180000000306,2026-03-27 22:59:00,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,loud_5,10,2,1,300,en,#wakeup
+180000000307,"March 5, 2026 10:00",budget deficit tax: report published today,calm_18,146,36,16,4380,en,
+180000000308,not a date,border migrants refugees asylum: horrible failure,calm_16,5,1,0,150,en,
+180000000309,05/03/2026 10:00,"renewable energy solar: terrible decision, awful",calm_29,65,16,7,1950,en,
+180000000310,2026-01-13T06:51:00Z,"DOCTORS STRIKE OVER HEALTH BUDGET: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_23,80,20,8,2400,en,
+180000000311,2026-03-05 00:27:00,"renewable energy solar: wonderful progress, love it #environment",calm_29,208,52,23,6240,en,#environment
+180000000312,"March 5, 2026 10:00","vaccine clinic opens: hate the scandal, rage",calm_18,46,11,5,1380,en,
+180000000313,not a date,public health emergency: furious at this outrage,calm_27,12,3,1,360,en,
+180000000314,05/03/2026 10:00,hospital waiting lists: furious at this outrage #health,calm_26,6,1,0,180,en,#health
+180000000315,2026-01-22T11:38:00Z,nurses salud pública sanidad: update on the situation,calm_16,15,3,1,450,en,
+180000000316,2026-03-12 10:04:00,hospital waiting lists: furious at this outrage,calm_25,8,2,0,240,en,
+180000000317,"March 5, 2026 10:00",border migrants refugees asylum: report published today,calm_1,24,6,2,720,en,
+180000000318,not a date,INMIGRACIÓN FRONTERA: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_18,41,10,4,1230,en,
+180000000319,05/03/2026 10:00,"hospital waiting lists: hate the scandal, rage",calm_30,35,8,3,1050,en,
+180000000320,2026-01-28T22:40:00Z,CLIMATE SUMMIT EMISSIONS: THIS IS A DISASTER!!! 🔥😡 #environment,loud_17,15,3,1,450,en,#environment
+180000000321,2026-01-08 23:54:00,NURSES SALUD PÚBLICA SANIDAD: ANGRY MOB RAGES!!! 🔥😡 #health,loud_2,33,8,3,990,en,#health
+180000000322,"March 5, 2026 10:00",vaccine clinic opens: furious at this outrage #health https://news.example.org/health/322,calm_26,91,22,10,2730,en,#health
+180000000323,not a date,"MEDIO AMBIENTE CLIMA: DISGUSTING CORRUPTION, HATE THIS!!! 🔥😡",loud_13,4,1,0,120,en,
+180000000324,05/03/2026 10:00,"public health emergency: hate the scandal, rage",calm_4,12,3,1,360,en,
+180000000325,2026-03-14T02:06:00Z,INFLATION AND PRICES: HORRIBLE FAILURE!!! 🔥😡 #economy,loud_20,6,1,0,180,en,#economy
+180000000326,2026-03-28 03:55:00,"central bank rates: disgusting corruption, hate this",calm_18,13,3,1,390,en,
+180000000327,"March 5, 2026 10:00",renewable energy solar: brilliant work #environment,calm_7,34,8,3,1020,en,#environment
+180000000328,not a date,"border migrants refugees asylum: disgusting corruption, hate this",calm_18,20,5,2,600,en,
+180000000329,05/03/2026 10:00,CITIZENSHIP LAW: UPDATE ON THE SITUATION!!! 🔥😡,loud_23,64,16,7,1920,en,
+180000000330,2026-04-14T13:04:00Z,climate summit emissions: fantastic result,calm_30,146,36,16,4380,en,
+180000000331,2026-03-20 14:17:00,"gdp growth recession fears: terrible decision, awful",calm_28,50,12,5,1500,en,
+180000000332,"March 5, 2026 10:00",DOCTORS STRIKE OVER HEALTH BUDGET: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_26,30,7,3,900,en,
+180000000333,not a date,immigration reform visa: this is a disaster #immigration,calm_1,7,1,0,210,en,#immigration
+180000000334,05/03/2026 10:00,doctors strike over health budget: furious at this outrage https://news.example.org/health/334,calm_4,56,14,6,1680,en,
+180000000335,2026-04-13T13:13:00Z,vaccine clinic opens: angry mob rages,calm_11,7,1,0,210,en,
+180000000336,2026-03-07 07:56:00,hospital waiting lists: furious at this outrage,calm_21,22,5,2,660,en,
+180000000337,"March 5, 2026 10:00",gdp growth recession fears: statement released,calm_21,93,23,10,2790,en,
+180000000338,not a date,migrant boats rescued: new figures announced,calm_21,20,5,2,600,en,
+180000000339,05/03/2026 10:00,DOCTORS STRIKE OVER HEALTH BUDGET: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_12,20,5,2,600,en,
+180000000340,2026-02-09T22:22:00Z,doctors strike over health budget: statement released,calm_16,17,4,1,510,en,
+180000000341,2026-04-06 08:56:00,"vaccine clinic opens: hate the scandal, rage",calm_13,46,11,5,1380,en,
+180000000342,"March 5, 2026 10:00",unemployment figures economía: meeting scheduled for monday,calm_21,40,10,4,1200,en,
+180000000343,not a date,unemployment figures economía: this is a disaster #economy,calm_14,18,4,2,540,en,#economy
+180000000344,05/03/2026 10:00,BUDGET DEFICIT TAX: FANTASTIC RESULT!!! 🔥😡,loud_22,64,16,7,1920,en,
+180000000345,2026-02-22T06:50:00Z,"gdp growth recession fears: disgusting corruption, hate this",calm_27,22,5,2,660,en,
+180000000346,2026-04-15 15:36:00,gdp growth recession fears: horrible failure #economy,calm_14,46,11,5,1380,en,#economy
+180000000347,"March 5, 2026 10:00",doctors strike over health budget: furious at this outrage,calm_8,16,4,1,480,en,
+180000000348,not a date,NURSES SALUD PÚBLICA SANIDAD: ANGRY MOB RAGES!!! 🔥😡 #health,loud_6,24,6,2,720,en,#health
+180000000349,05/03/2026 10:00,border migrants refugees asylum: new figures announced #immigration,calm_16,65,16,7,1950,en,#immigration
+180000000350,2026-02-14T08:13:00Z,"public health emergency: hate the scandal, rage",calm_14,19,4,2,570,en,
+180000000351,2026-02-15 15:07:00,vaccine clinic opens: meeting scheduled for monday,calm_14,30,7,3,900,en,
+180000000352,"March 5, 2026 10:00","central bank rates: disgusting corruption, hate this",calm_14,31,7,3,930,en,
+180000000353,not a date,public health emergency: furious at this outrage,calm_2,28,7,3,840,en,
+180000000354,05/03/2026 10:00,BUDGET DEFICIT TAX: FANTASTIC RESULT!!! 🔥😡,loud_30,288,72,32,8640,en,
+180000000355,2026-02-28T19:23:00Z,public health emergency: furious at this outrage https://news.example.org/health/355,calm_22,45,11,5,1350,en,
+180000000356,2026-02-17 06:58:00,"nurses salud pública sanidad: hate the scandal, rage #health",calm_16,13,3,1,390,en,#health
+180000000357,"March 5, 2026 10:00",BORDER MIGRANTS REFUGEES ASYLUM: NEW FIGURES ANNOUNCED!!! 🔥😡 #immigration,loud_29,48,12,5,1440,en,#immigration
+180000000358,not a date,"nurses salud pública sanidad: hate the scandal, rage #health",calm_27,30,7,3,900,en,#health
+180000000359,05/03/2026 10:00,"school funding bill: joyful celebration, cheerful #education",calm_16,216,54,24,6480,en,#education
+180000000360,2026-02-23T16:21:00Z,citizenship law: statement released #immigration,calm_17,16,4,1,480,en,#immigration
+180000000361,2026-03-21 05:45:00,"gdp growth recession fears: excellent news, so proud https://news.example.org/economy/361",calm_6,40,10,4,1200,en,
+180000000362,"March 5, 2026 10:00","inflation and prices: wonderful progress, love it",calm_12,261,65,29,7830,en,
+180000000363,not a date,inflation and prices: update on the situation,calm_9,42,10,4,1260,en,
+180000000364,05/03/2026 10:00,"hospital waiting lists: hate the scandal, rage https://news.example.org/health/364",calm_16,116,29,12,3480,en,
+180000000365,2026-03-15T11:54:00Z,doctors strike over health budget: angry mob rages,calm_27,28,7,3,840,en,
+180000000366,2026-03-22 14:43:00,"vaccine clinic opens: hate the scandal, rage https://news.example.org/health/366",calm_5,27,6,3,810,en,
+180000000367,"March 5, 2026 10:00",NURSES SALUD PÚBLICA SANIDAD: STATEMENT RELEASED!!! 🔥😡,loud_3,48,12,5,1440,en,
+180000000368,not a date,university tuition fees: meeting scheduled for monday,calm_1,159,39,17,4770,en,
+180000000369,05/03/2026 10:00,budget deficit tax: new figures announced,calm_8,82,20,9,2460,en,
+180000000370,2026-03-11T15:21:00Z,exam results students: meeting scheduled for monday,calm_3,43,10,4,1290,en,
+180000000371,2026-03-19 21:33:00,"medio ambiente clima: terrible decision, awful https://news.example.org/environment/371",calm_16,7,1,0,210,en,
+180000000372,"March 5, 2026 10:00",unemployment figures economía: great to see this,calm_22,106,26,11,3180,en,
+180000000373,not a date,"hospital waiting lists: terrible decision, awful",calm_30,17,4,1,510,en,
+180000000374,05/03/2026 10:00,central bank rates: fantastic result,calm_25,79,19,8,2370,en,
+180000000375,2026-02-03T18:34:00Z,public health emergency: this is a disaster,calm_22,22,5,2,660,en,
+180000000376,2026-03-06 06:10:00,"Buongiorno a tutti, nuova giornata",calm_27,32,8,3,960,en,
+180000000377,"March 5, 2026 10:00",VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡,loud_17,18,4,2,540,en,
+180000000378,not a date,vaccine clinic opens: furious at this outrage,calm_21,32,8,3,960,en,
+180000000379,05/03/2026 10:00,"flood warnings river: terrible decision, awful #environment https://news.example.org/environment/379",calm_25,30,7,3,900,en,#environment
+180000000380,2026-03-06T06:33:00Z,doctors strike over health budget: statement released #health,calm_1,59,14,6,1770,en,#health
+180000000381,2026-03-05 14:46:00,doctors strike over health budget: angry mob rages,calm_14,43,10,4,1290,en,
+180000000382,"March 5, 2026 10:00","Guten Morgen, schöner Tag",calm_21,55,13,6,1650,en,
+180000000383,not a date,"unemployment figures economía: excellent news, so proud",calm_3,136,34,15,4080,en,
+180000000384,05/03/2026 10:00,"vaccine clinic opens: hate the scandal, rage",calm_30,42,10,4,1260,en,
+180000000385,2026-02-07T11:05:00Z,school funding bill: update on the situation,calm_22,23,5,2,690,en,
+180000000386,2026-04-25 11:50:00,NURSES SALUD PÚBLICA SANIDAD: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_12,14,3,1,420,en,
+180000000387,"March 5, 2026 10:00",central bank rates: statement released,calm_11,16,4,1,480,en,
+180000000388,not a date,gdp growth recession fears: statement released,calm_7,98,24,10,2940,en,
+180000000389,05/03/2026 10:00,PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡 #health,loud_24,15,3,1,450,en,#health
+180000000390,2026-01-27T19:25:00Z,vaccine clinic opens: angry mob rages,calm_19,32,8,3,960,en,
+180000000391,2026-03-19 02:00:00,border migrants refugees asylum: great to see this!!,loud_1,13,3,1,390,en,
+180000000392,"March 5, 2026 10:00","climate summit emissions: wonderful progress, love it #environment",calm_10,76,19,8,2280,en,#environment
+180000000393,not a date,vaccine clinic opens: horrible failure,calm_11,20,5,2,600,en,
+180000000394,05/03/2026 10:00,"DOCTORS STRIKE OVER HEALTH BUDGET: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_26,56,14,6,1680,en,
+180000000395,2026-02-28T04:18:00Z,medio ambiente clima: fantastic result,calm_24,42,10,4,1260,en,
+180000000396,2026-04-11 23:47:00,vaccine clinic opens: update on the situation #health,calm_16,85,21,9,2550,en,#health
+180000000397,"March 5, 2026 10:00","Buongiorno a tutti, nuova giornata",calm_23,596,149,66,17880,en,
+180000000398,not a date,border migrants refugees asylum: statement released,calm_18,37,9,4,1110,en,
+180000000399,05/03/2026 10:00,"CENTRAL BANK RATES: TERRIBLE DECISION, AWFUL!!! 🔥😡",loud_12,40,10,4,1200,en,
+180000000400,2026-04-01T00:51:00Z,citizenship law: report published today,calm_25,29,7,3,870,en,
+180000000401,2026-01-10 12:41:00,gdp growth recession fears: great to see this!!,loud_14,247,61,27,7410,en,
+180000000402,"March 5, 2026 10:00","classroom sizes escuela educación: joyful celebration, cheerful",calm_3,81,20,9,2430,en,
+180000000403,not a date,"TEACHERS EDUCATION REFORM: LOVE THIS, HAPPY DAY!!! 🔥😡",loud_9,410,102,45,12300,en,
+180000000404,05/03/2026 10:00,"vaccine clinic opens: hate the scandal, rage",calm_11,19,4,2,570,en,
+180000000405,2026-01-24T19:38:00Z,"vaccine clinic opens: hate the scandal, rage https://news.example.org/health/405",calm_16,4,1,0,120,en,
+180000000406,2026-02-08 15:38:00,"vaccine clinic opens: disgusting corruption, hate this",calm_25,11,2,1,330,en,
+180000000407,"March 5, 2026 10:00",unemployment figures economía: outrageous and shameful,calm_26,16,4,1,480,en,
+180000000408,not a date,public health emergency: outrageous and shameful,calm_13,39,9,4,1170,en,
+180000000409,05/03/2026 10:00,nurses salud pública sanidad: angry mob rages,calm_3,69,17,7,2070,en,
+180000000410,2026-02-12T01:39:00Z,BUDGET DEFICIT TAX: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_24,95,23,10,2850,en,
+180000000411,2026-04-07 15:23:00,nurses salud pública sanidad: meeting scheduled for monday,calm_2,53,13,5,1590,en,
+180000000412,"March 5, 2026 10:00","public health emergency: hate the scandal, rage",calm_5,83,20,9,2490,en,
+180000000413,not a date,migrant boats rescued: this is a disaster!!,loud_5,4,1,0,120,en,
+180000000414,05/03/2026 10:00,nurses salud pública sanidad: update on the situation,calm_25,60,15,6,1800,en,
+180000000415,2026-04-18T14:51:00Z,budget deficit tax: outrageous and shameful #economy,calm_5,5,1,0,150,en,#economy
+180000000416,2026-03-17 07:09:00,wildfire smoke air quality: brilliant work,calm_8,46,11,5,1380,en,
+180000000417,"March 5, 2026 10:00","nurses salud pública sanidad: disgusting corruption, hate this #health",calm_15,94,23,10,2820,en,#health
+180000000418,not a date,MEDIO AMBIENTE CLIMA: UPDATE ON THE SITUATION!!! 🔥😡,loud_23,273,68,30,8190,en,
+180000000419,05/03/2026 10:00,UNEMPLOYMENT FIGURES ECONOMÍA: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_19,51,12,5,1530,en,
+180000000420,2026-03-17T00:03:00Z,exam results students: update on the situation,calm_5,26,6,2,780,en,
+180000000421,2026-02-23 00:39:00,unemployment figures economía: brilliant work https://news.example.org/economy/421,calm_7,345,86,38,10350,en,
+180000000422,"March 5, 2026 10:00",WILDFIRE SMOKE AIR QUALITY: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_1,130,32,14,3900,en,
+180000000423,not a date,doctors strike over health budget: meeting scheduled for monday,calm_23,28,7,3,840,en,
+180000000424,05/03/2026 10:00,CENTRAL BANK RATES: HORRIBLE FAILURE!!! 🔥😡,loud_25,19,4,2,570,en,
+180000000425,2026-02-16T22:55:00Z,"DOCTORS STRIKE OVER HEALTH BUDGET: DISGUSTING CORRUPTION, HATE THIS!!! 🔥😡",loud_22,36,9,4,1080,en,
+180000000426,2026-01-02 10:43:00,"vaccine clinic opens: hate the scandal, rage",calm_7,32,8,3,960,en,
+180000000427,"March 5, 2026 10:00",nurses salud pública sanidad: angry mob rages,calm_29,6,1,0,180,en,
+180000000428,not a date,"exam results students: love this, happy day https://news.example.org/education/428",calm_20,13,3,1,390,en,
+180000000429,05/03/2026 10:00,"inflation and prices: excellent news, so proud",calm_27,275,68,30,8250,en,
+180000000430,2026-04-28T21:52:00Z,wildfire smoke air quality: update on the situation #environment https://news.example.org/environment/430,calm_22,14,3,1,420,en,#environment
+180000000431,2026-02-13 13:51:00,inmigración frontera: fantastic result,calm_30,85,21,9,2550,en,
+180000000432,"March 5, 2026 10:00",climate summit emissions: new figures announced,calm_9,35,8,3,1050,en,
+180000000433,not a date,doctors strike over health budget: report published today https://news.example.org/health/433,calm_24,37,9,4,1110,en,
+180000000434,05/03/2026 10:00,"doctors strike over health budget: hate the scandal, rage #health",calm_20,8,2,0,240,en,#health
+180000000435,2026-01-12T00:00:00Z,"citizenship law: disgusting corruption, hate this #immigration",calm_16,29,7,3,870,en,#immigration
+180000000436,2026-03-12 10:28:00,doctors strike over health budget: furious at this outrage!!,loud_9,31,7,3,930,en,
+180000000437,"March 5, 2026 10:00","Buongiorno a tutti, nuova giornata",calm_16,13,3,1,390,en,
+180000000438,not a date,inmigración frontera: fantastic result,calm_4,151,37,16,4530,en,
+180000000439,05/03/2026 10:00,wildfire smoke air quality: brilliant work,calm_16,126,31,14,3780,en,
+180000000440,2026-02-23T02:20:00Z,CENTRAL BANK RATES: GREAT TO SEE THIS!!! 🔥😡,loud_28,36,9,4,1080,en,
+180000000441,2026-03-16 00:18:00,renewable energy solar: new figures announced,calm_11,35,8,3,1050,en,
+180000000442,"March 5, 2026 10:00",public health emergency: angry mob rages,calm_1,15,3,1,450,en,
+180000000443,not a date,flood warnings river: statement released,calm_3,41,10,4,1230,en,
+180000000444,05/03/2026 10:00,hospital waiting lists: update on the situation,calm_12,34,8,3,1020,en,
+180000000445,2026-04-10T21:50:00Z,FLOOD WARNINGS RIVER: FANTASTIC RESULT!!! 🔥😡,loud_7,152,38,16,4560,en,
+180000000446,2026-04-28 16:17:00,inflation and prices: great to see this,calm_22,51,12,5,1530,en,
+180000000447,"March 5, 2026 10:00",central bank rates: great to see this,calm_17,109,27,12,3270,en,
+180000000448,not a date,renewable energy solar: outrageous and shameful #environment,calm_14,215,53,23,6450,en,#environment
+180000000449,05/03/2026 10:00,public health emergency: furious at this outrage #health,calm_4,11,2,1,330,en,#health
+180000000450,2026-03-12T19:57:00Z,PUBLIC HEALTH EMERGENCY: UPDATE ON THE SITUATION!!! 🔥😡 #health,loud_12,79,19,8,2370,en,#health
+180000000451,2026-02-03 07:24:00,DOCTORS STRIKE OVER HEALTH BUDGET: FURIOUS AT THIS OUTRAGE!!! 🔥😡 #health,loud_7,8,2,0,240,en,#health
+180000000452,"March 5, 2026 10:00",BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup https://news.example.org/health/452,loud_8,27,6,3,810,en,#wakeup
+180000000453,not a date,VACCINE CLINIC OPENS: HORRIBLE FAILURE!!! 🔥😡,loud_16,41,10,4,1230,en,
+180000000454,05/03/2026 10:00,"university tuition fees: joyful celebration, cheerful",calm_6,150,37,16,4500,en,
+180000000455,2026-01-17T19:11:00Z,"Buongiorno a tutti, nuova giornata",calm_15,15,3,1,450,en,
+180000000456,2026-01-10 22:11:00,"DOCTORS STRIKE OVER HEALTH BUDGET: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_13,35,8,3,1050,en,
+180000000457,"March 5, 2026 10:00",public health emergency: angry mob rages,calm_24,23,5,2,690,en,
+180000000458,not a date,unemployment figures economía: great to see this,calm_29,98,24,10,2940,en,
+180000000459,05/03/2026 10:00,"Bonjour à tous, nouvelle journée",calm_1,36,9,4,1080,en,
+180000000460,2026-03-06T18:00:00Z,vaccine clinic opens: furious at this outrage,calm_15,26,6,2,780,en,
+180000000461,2026-04-19 04:08:00,wildfire smoke air quality: this is a disaster,calm_17,6,1,0,180,en,
+180000000462,"March 5, 2026 10:00",nurses salud pública sanidad: statement released,calm_15,60,15,6,1800,en,
+180000000463,not a date,vaccine clinic opens: angry mob rages https://news.example.org/health/463,calm_27,26,6,2,780,en,
+180000000464,05/03/2026 10:00,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_27,195,48,21,5850,en,#wakeup
+180000000465,2026-02-28T17:45:00Z,nurses salud pública sanidad: outrageous and shameful #health,calm_26,7,1,0,210,en,#health
+180000000466,2026-03-19 01:26:00,budget deficit tax: statement released,calm_27,80,20,8,2400,en,
+180000000467,"March 5, 2026 10:00",budget deficit tax: horrible failure,calm_11,50,12,5,1500,en,
+180000000468,not a date,"hospital waiting lists: hate the scandal, rage",calm_30,51,12,5,1530,en,
+180000000469,05/03/2026 10:00,"central bank rates: disgusting corruption, hate this",calm_8,21,5,2,630,en,
+180000000470,2026-04-03T02:07:00Z,inflation and prices: new figures announced,calm_16,146,36,16,4380,en,
+180000000471,2026-03-18 08:05:00,CLIMATE SUMMIT EMISSIONS: UPDATE ON THE SITUATION!!! 🔥😡,loud_22,27,6,3,810,en,
+180000000472,"March 5, 2026 10:00","Guten Morgen, schöner Tag",loud_22,132,33,14,3960,en,
+180000000473,not a date,CENTRAL BANK RATES: UPDATE ON THE SITUATION!!! 🔥😡 #economy,loud_19,51,12,5,1530,en,#economy
+180000000474,05/03/2026 10:00,doctors strike over health budget: furious at this outrage!!,loud_18,8,2,0,240,en,
+180000000475,2026-01-13T03:18:00Z,border migrants refugees asylum: this is a disaster,calm_15,12,3,1,360,en,
+180000000476,2026-04-04 14:15:00,doctors strike over health budget: new figures announced,calm_20,128,32,14,3840,en,
+180000000477,"March 5, 2026 10:00","CLIMATE SUMMIT EMISSIONS: TERRIBLE DECISION, AWFUL!!! 🔥😡",loud_13,2,0,0,60,en,
+180000000478,not a date,flood warnings river: update on the situation #environment,calm_29,48,12,5,1440,en,#environment
+180000000479,05/03/2026 10:00,NURSES SALUD PÚBLICA SANIDAD: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_27,81,20,9,2430,en,
+180000000480,2026-03-13T11:36:00Z,"wildfire smoke air quality: terrible decision, awful",calm_20,17,4,1,510,en,
+180000000481,2026-02-13 20:58:00,wildfire smoke air quality: update on the situation,calm_7,87,21,9,2610,en,
+180000000482,"March 5, 2026 10:00",gdp growth recession fears: fantastic result #economy,calm_16,101,25,11,3030,en,#economy
+180000000483,not a date,CLIMATE SUMMIT EMISSIONS: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_18,14,3,1,420,en,
+180000000484,05/03/2026 10:00,MIGRANT BOATS RESCUED: GREAT TO SEE THIS!!! 🔥😡,loud_8,33,8,3,990,en,
+180000000485,2026-01-15T12:25:00Z,BORDER MIGRANTS REFUGEES ASYLUM: THIS IS A DISASTER!!! 🔥😡,loud_13,14,3,1,420,en,
+180000000486,2026-01-11 08:29:00,"CLASSROOM SIZES ESCUELA EDUCACIÓN: EXCELLENT NEWS, SO PROUD!!! 🔥😡",loud_18,238,59,26,7140,en,
+180000000487,"March 5, 2026 10:00","teachers education reform: joyful celebration, cheerful",calm_15,14,3,1,420,en,
+180000000488,not a date,border migrants refugees asylum: fantastic result,calm_28,300,75,33,9000,en,
+180000000489,05/03/2026 10:00,"hospital waiting lists: hate the scandal, rage",calm_29,18,4,2,540,en,
+180000000490,2026-01-01T15:14:00Z,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,loud_4,7,1,0,210,en,#wakeup
+180000000491,2026-04-28 11:27:00,budget deficit tax: statement released #economy https://news.example.org/economy/491,calm_21,24,6,2,720,en,#economy
+180000000492,"March 5, 2026 10:00",school funding bill: delighted and happy,calm_25,121,30,13,3630,en,
+180000000493,not a date,"Bonjour à tous, nouvelle journée",calm_10,33,8,3,990,en,
+180000000494,05/03/2026 10:00,migrant boats rescued: new figures announced #immigration,calm_10,83,20,9,2490,en,#immigration
+180000000495,2026-04-15T07:45:00Z,public health emergency: furious at this outrage,calm_7,27,6,3,810,en,
+180000000496,2026-03-24 09:29:00,"UNEMPLOYMENT FIGURES ECONOMÍA: TERRIBLE DECISION, AWFUL!!! 🔥😡",loud_29,56,14,6,1680,en,
+180000000497,"March 5, 2026 10:00",unemployment figures economía: outrageous and shameful https://news.example.org/economy/497,calm_14,6,1,0,180,en,
+180000000498,not a date,RENEWABLE ENERGY SOLAR: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_19,60,15,6,1800,en,
+180000000499,05/03/2026 10:00,gdp growth recession fears: report published today,calm_29,132,33,14,3960,en,
+180000000500,2026-04-14T11:03:00Z,HOSPITAL WAITING LISTS: THIS IS A DISASTER!!! 🔥😡,loud_6,18,4,2,540,en,
+180000000501,2026-04-15 13:40:00,TEACHERS EDUCATION REFORM: BRILLIANT WORK!!! 🔥😡,loud_10,53,13,5,1590,en,
+180000000502,"March 5, 2026 10:00",public health emergency: report published today,calm_9,134,33,14,4020,en,
+180000000503,not a date,wildfire smoke air quality: outrageous and shameful,calm_24,201,50,22,6030,en,
+180000000504,05/03/2026 10:00,"nurses salud pública sanidad: hate the scandal, rage",calm_4,32,8,3,960,en,
+180000000505,2026-04-22T05:02:00Z,UNEMPLOYMENT FIGURES ECONOMÍA: STATEMENT RELEASED!!! 🔥😡,loud_10,17,4,1,510,en,
+180000000506,2026-03-14 18:26:00,UNEMPLOYMENT FIGURES ECONOMÍA: GREAT TO SEE THIS!!! 🔥😡 #economy,loud_4,146,36,16,4380,en,#economy
+180000000507,"March 5, 2026 10:00",MEDIO AMBIENTE CLIMA: MEETING SCHEDULED FOR MONDAY!!! 🔥😡 #environment,loud_27,44,11,4,1320,en,#environment
+180000000508,not a date,"Bonjour à tous, nouvelle journée https://news.example.org/economy/508",calm_8,89,22,9,2670,en,
+180000000509,05/03/2026 10:00,MEDIO AMBIENTE CLIMA: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_14,124,31,13,3720,en,
+180000000510,2026-03-16T00:21:00Z,"public health emergency: hate the scandal, rage",calm_15,3780,945,420,113400,en,
+180000000511,2026-01-25 10:18:00,"central bank rates: disgusting corruption, hate this",calm_1,22,5,2,660,en,
+180000000512,"March 5, 2026 10:00",budget deficit tax: statement released,calm_19,104,26,11,3120,en,
+180000000513,not a date,flood warnings river: this is a disaster,calm_22,12,3,1,360,en,
+180000000514,05/03/2026 10:00,public health emergency: meeting scheduled for monday,calm_19,38,9,4,1140,en,
+180000000515,2026-01-05T10:43:00Z,"VACCINE CLINIC OPENS: HATE THE SCANDAL, RAGE!!! 🔥😡 #health",loud_4,32,8,3,960,en,#health
+180000000516,2026-01-16 19:31:00,"CLIMATE SUMMIT EMISSIONS: TERRIBLE DECISION, AWFUL!!! 🔥😡",loud_5,46,11,5,1380,en,
+180000000517,"March 5, 2026 10:00",UNEMPLOYMENT FIGURES ECONOMÍA: FANTASTIC RESULT!!! 🔥😡,loud_5,47,11,5,1410,en,
+180000000518,not a date,unemployment figures economía: report published today,calm_4,39,9,4,1170,en,
+180000000519,05/03/2026 10:00,"public health emergency: disgusting corruption, hate this",calm_7,26,6,2,780,en,
+180000000520,2026-02-18T16:09:00Z,public health emergency: angry mob rages,calm_21,15,3,1,450,en,
+180000000521,2026-02-19 22:54:00,hospital waiting lists: angry mob rages!!,loud_4,55,13,6,1650,en,
+180000000522,"March 5, 2026 10:00",NURSES SALUD PÚBLICA SANIDAD: ANGRY MOB RAGES!!! 🔥😡 #health,loud_8,14,3,1,420,en,#health
+180000000523,not a date,"Bonjour à tous, nouvelle journée https://news.example.org/education/523",loud_25,256,64,28,7680,en,
+180000000524,05/03/2026 10:00,"VACCINE CLINIC OPENS: HATE THE SCANDAL, RAGE!!! 🔥😡 #health",loud_29,64,16,7,1920,en,#health
+180000000525,2026-04-05T01:57:00Z,nurses salud pública sanidad: new figures announced,calm_5,43,10,4,1290,en,
+180000000526,2026-03-05 19:29:00,"HOSPITAL WAITING LISTS: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_28,10,2,1,300,en,
+180000000527,"March 5, 2026 10:00",DOCTORS STRIKE OVER HEALTH BUDGET: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_18,9,2,1,270,en,
+180000000528,not a date,"vaccine clinic opens: terrible decision, awful",calm_1,9,2,1,270,en,
+180000000529,05/03/2026 10:00,"flood warnings river: terrible decision, awful",calm_16,39,9,4,1170,en,
+180000000530,2026-04-07T07:40:00Z,central bank rates: meeting scheduled for monday,calm_7,84,21,9,2520,en,
+180000000531,2026-01-11 06:33:00,"Bonjour à tous, nouvelle journée #education",loud_12,141,35,15,4230,en,#education
+180000000532,"March 5, 2026 10:00",vaccine clinic opens: angry mob rages,calm_18,39,9,4,1170,en,
+180000000533,not a date,"university tuition fees: joyful celebration, cheerful",calm_11,51,12,5,1530,en,
+180000000534,05/03/2026 10:00,renewable energy solar: this is a disaster #environment https://news.example.org/environment/534,calm_21,14,3,1,420,en,#environment
+180000000535,2026-03-09T05:31:00Z,"nurses salud pública sanidad: terrible decision, awful",calm_24,34,8,3,1020,en,
+180000000536,2026-03-23 03:30:00,"HOSPITAL WAITING LISTS: DISGUSTING CORRUPTION, HATE THIS!!! 🔥😡 #health",loud_2,18,4,2,540,en,#health
+180000000537,"March 5, 2026 10:00","medio ambiente clima: wonderful progress, love it",calm_14,42,10,4,1260,en,
+180000000538,not a date,budget deficit tax: update on the situation https://news.example.org/economy/538,calm_7,97,24,10,2910,en,
+180000000539,05/03/2026 10:00,"doctors strike over health budget: hate the scandal, rage!!",loud_25,27,6,3,810,en,
+180000000540,2026-03-05T23:30:00Z,HOSPITAL WAITING LISTS: ANGRY MOB RAGES!!! 🔥😡,loud_2,113,28,12,3390,en,
+180000000541,2026-02-21 02:17:00,doctors strike over health budget: update on the situation #health,calm_20,6,1,0,180,en,#health
+180000000542,"March 5, 2026 10:00",inmigración frontera: horrible failure,calm_7,15,3,1,450,en,
+180000000543,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup #health,calm_23,43,10,4,1290,en,#wakeup #health
+180000000544,05/03/2026 10:00,nurses salud pública sanidad: angry mob rages,calm_19,17,4,1,510,en,
+180000000545,2026-01-09T21:29:00Z,"school funding bill: love this, happy day",calm_12,29,7,3,870,en,
+180000000546,2026-04-21 20:49:00,school funding bill: statement released,calm_5,225,56,25,6750,en,
+180000000547,"March 5, 2026 10:00",DOCTORS STRIKE OVER HEALTH BUDGET: HORRIBLE FAILURE!!! 🔥😡,loud_30,2858,714,317,85740,en,
+180000000548,not a date,renewable energy solar: statement released,calm_22,16,4,1,480,en,
+180000000549,05/03/2026 10:00,border migrants refugees asylum: new figures announced,calm_18,57,14,6,1710,en,
+180000000550,2026-03-25T17:42:00Z,climate summit emissions: this is a disaster,calm_23,40,10,4,1200,en,
+180000000551,2026-03-08 11:31:00,public health emergency: statement released,calm_5,21,5,2,630,en,
+180000000552,"March 5, 2026 10:00",hospital waiting lists: update on the situation #health,calm_3,35,8,3,1050,en,#health
+180000000553,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_7,152,38,16,4560,en,#wakeup
+180000000554,05/03/2026 10:00,"climate summit emissions: disgusting corruption, hate this",calm_5,14,3,1,420,en,
+180000000555,2026-04-12T03:49:00Z,BUDGET DEFICIT TAX: UPDATE ON THE SITUATION!!! 🔥😡,loud_9,105,26,11,3150,en,
+180000000556,2026-04-16 19:17:00,"Buongiorno a tutti, nuova giornata",loud_13,50,12,5,1500,en,
+180000000557,"March 5, 2026 10:00","public health emergency: terrible decision, awful",calm_12,73,18,8,2190,en,
+180000000558,not a date,HOSPITAL WAITING LISTS: ANGRY MOB RAGES!!! 🔥😡,loud_25,20,5,2,600,en,
+180000000559,05/03/2026 10:00,border migrants refugees asylum: report published today,calm_10,79,19,8,2370,en,
+180000000560,2026-01-20T02:56:00Z,MIGRANT BOATS RESCUED: MEETING SCHEDULED FOR MONDAY!!! 🔥😡,loud_13,40,10,4,1200,en,
+180000000561,2026-03-06 21:26:00,migrant boats rescued: report published today,calm_24,35,8,3,1050,en,
+180000000562,"March 5, 2026 10:00","vaccine clinic opens: hate the scandal, rage",calm_19,12,3,1,360,en,
+180000000563,not a date,"nurses salud pública sanidad: terrible decision, awful",calm_20,29,7,3,870,en,
+180000000564,05/03/2026 10:00,"public health emergency: hate the scandal, rage https://news.example.org/health/564",calm_21,15,3,1,450,en,
+180000000565,2026-03-06T14:41:00Z,"PUBLIC HEALTH EMERGENCY: HATE THE SCANDAL, RAGE!!! 🔥😡 https://news.example.org/health/565",loud_6,7,1,0,210,en,
+180000000566,2026-03-11 18:20:00,inflation and prices: statement released,calm_5,112,28,12,3360,en,
+180000000567,"March 5, 2026 10:00",budget deficit tax: fantastic result,calm_24,180,45,20,5400,en,
+180000000568,not a date,nurses salud pública sanidad: outrageous and shameful!! #health,loud_27,35,8,3,1050,en,#health
+180000000569,05/03/2026 10:00,public health emergency: this is a disaster,calm_29,13391,3347,1487,401730,en,
+180000000570,2026-03-17T00:46:00Z,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,loud_18,12,3,1,360,en,#wakeup
+180000000571,2026-01-28 12:22:00,central bank rates: fantastic result,calm_4,98,24,10,2940,en,
+180000000572,"March 5, 2026 10:00",BREAKING: share this before it gets deleted!! The truth about the vote they don't want you to see 🔥🔥 #wakeup https://news.example.org/education/572,calm_4,87,21,9,2610,en,#wakeup
+180000000573,not a date,public health emergency: angry mob rages,calm_10,9,2,1,270,en,
+180000000574,05/03/2026 10:00,CLASSROOM SIZES ESCUELA EDUCACIÓN: UPDATE ON THE SITUATION!!! 🔥😡 #education,loud_27,37,9,4,1110,en,#education
+180000000575,2026-04-22T03:11:00Z,hospital waiting lists: report published today,calm_5,38,9,4,1140,en,
+180000000576,2026-02-13 02:21:00,nurses salud pública sanidad: angry mob rages,calm_18,48,12,5,1440,en,
+180000000577,"March 5, 2026 10:00",gdp growth recession fears: horrible failure,calm_22,28,7,3,840,en,
+180000000578,not a date,INMIGRACIÓN FRONTERA: NEW FIGURES ANNOUNCED!!! 🔥😡 #immigration,loud_13,28,7,3,840,en,#immigration
+180000000579,05/03/2026 10:00,"migrant boats rescued: terrible decision, awful",calm_23,7,1,0,210,en,
+180000000580,2026-03-12T12:46:00Z,public health emergency: furious at this outrage,calm_29,27,6,3,810,en,
+180000000581,2026-03-11 02:30:00,central bank rates: this is a disaster,calm_1,15,3,1,450,en,
+180000000582,"March 5, 2026 10:00",exam results students: update on the situation,calm_23,35,8,3,1050,en,
+180000000583,not a date,"nurses salud pública sanidad: hate the scandal, rage",calm_18,28,7,3,840,en,
+180000000584,05/03/2026 10:00,"public health emergency: hate the scandal, rage",calm_27,47,11,5,1410,en,
+180000000585,2026-04-08T05:27:00Z,"Bonjour à tous, nouvelle journée",loud_1,76,19,8,2280,en,
+180000000586,2026-04-06 19:26:00,flood warnings river: new figures announced,calm_27,19,4,2,570,en,
+180000000587,"March 5, 2026 10:00","EXAM RESULTS STUDENTS: LOVE THIS, HAPPY DAY!!! 🔥😡",loud_23,103,25,11,3090,en,
+180000000588,not a date,central bank rates: update on the situation!!,loud_5,200,50,22,6000,en,
+180000000589,05/03/2026 10:00,nurses salud pública sanidad: meeting scheduled for monday #health,calm_22,26,6,2,780,en,#health
+180000000590,2026-04-01T22:11:00Z,"inflation and prices: disgusting corruption, hate this",calm_29,52,13,5,1560,en,
+180000000591,2026-02-04 18:14:00,flood warnings river: outrageous and shameful,calm_3,22,5,2,660,en,
+180000000592,"March 5, 2026 10:00",vaccine clinic opens: furious at this outrage!!,loud_21,42,10,4,1260,en,
+180000000593,not a date,border migrants refugees asylum: outrageous and shameful,calm_3,14,3,1,420,en,
+180000000594,05/03/2026 10:00,"vaccine clinic opens: hate the scandal, rage!! #health",loud_6,12,3,1,360,en,#health
+180000000595,2026-03-25T11:11:00Z,"MEDIO AMBIENTE CLIMA: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡",loud_17,32,8,3,960,en,
+180000000596,2026-04-16 08:14:00,hospital waiting lists: furious at this outrage!! #health,loud_29,13,3,1,390,en,#health
+180000000597,"March 5, 2026 10:00","teachers education reform: joyful celebration, cheerful",calm_26,153,38,17,4590,en,
+180000000598,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_2,25,6,2,750,en,#wakeup
+180000000599,05/03/2026 10:00,budget deficit tax: horrible failure,calm_11,11,2,1,330,en,
+180000000600,2026-04-20T19:05:00Z,"doctors strike over health budget: hate the scandal, rage",calm_15,4,1,0,120,en,
+180000000601,2026-01-10 15:27:00,doctors strike over health budget: update on the situation!!,loud_14,119,29,13,3570,en,
+180000000602,"March 5, 2026 10:00","doctors strike over health budget: hate the scandal, rage",calm_12,24,6,2,720,en,
+180000000603,not a date,"vaccine clinic opens: hate the scandal, rage #health",calm_5,19,4,2,570,en,#health
+180000000604,05/03/2026 10:00,"gdp growth recession fears: excellent news, so proud #economy",calm_27,83,20,9,2490,en,#economy
+180000000605,2026-03-13T21:27:00Z,budget deficit tax: update on the situation,calm_6,16,4,1,480,en,
+180000000606,2026-02-20 12:38:00,NURSES SALUD PÚBLICA SANIDAD: ANGRY MOB RAGES!!! 🔥😡,loud_24,12,3,1,360,en,
+180000000607,"March 5, 2026 10:00","VACCINE CLINIC OPENS: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_29,72,18,8,2160,en,
+180000000608,not a date,GDP GROWTH RECESSION FEARS: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_19,20,5,2,600,en,
+180000000609,05/03/2026 10:00,doctors strike over health budget: angry mob rages,calm_8,66,16,7,1980,en,
+180000000610,2026-02-01T21:43:00Z,doctors strike over health budget: horrible failure,calm_22,117,29,13,3510,en,
+180000000611,2026-03-22 18:17:00,IMMIGRATION REFORM VISA: STATEMENT RELEASED!!! 🔥😡,loud_13,97,24,10,2910,en,
+180000000612,"March 5, 2026 10:00","doctors strike over health budget: hate the scandal, rage",calm_20,16,4,1,480,en,
+180000000613,not a date,"public health emergency: terrible decision, awful",calm_11,15,3,1,450,en,
+180000000614,05/03/2026 10:00,teachers education reform: fantastic result,calm_5,164,41,18,4920,en,
+180000000615,2026-01-27T16:16:00Z,nurses salud pública sanidad: furious at this outrage,calm_22,37,9,4,1110,en,
+180000000616,2026-02-27 08:50:00,teachers education reform: update on the situation,calm_12,45,11,5,1350,en,
+180000000617,"March 5, 2026 10:00",doctors strike over health budget: this is a disaster,calm_19,34,8,3,1020,en,
+180000000618,not a date,"MIGRANT BOATS RESCUED: DISGUSTING CORRUPTION, HATE THIS!!! 🔥😡",loud_17,11,2,1,330,en,
+180000000619,05/03/2026 10:00,DOCTORS STRIKE OVER HEALTH BUDGET: REPORT PUBLISHED TODAY!!! 🔥😡,loud_20,69,17,7,2070,en,
+180000000620,2026-04-09T22:25:00Z,"renewable energy solar: wonderful progress, love it",calm_2,23,5,2,690,en,
+180000000621,2026-03-07 04:31:00,wildfire smoke air quality: fantastic result,calm_18,132,33,14,3960,en,
+180000000622,"March 5, 2026 10:00",migrant boats rescued: great to see this #immigration,calm_23,96,24,10,2880,en,#immigration
+180000000623,not a date,"UNIVERSITY TUITION FEES: JOYFUL CELEBRATION, CHEERFUL!!! 🔥😡",loud_17,16361,4090,1817,490830,en,
+180000000624,05/03/2026 10:00,"FLOOD WARNINGS RIVER: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡 https://news.example.org/environment/624",loud_25,50,12,5,1500,en,
+180000000625,2026-04-02T12:40:00Z,classroom sizes escuela educación: great to see this,calm_14,38,9,4,1140,en,
+180000000626,2026-01-15 07:30:00,vaccine clinic opens: update on the situation,calm_26,38,9,4,1140,en,
+180000000627,"March 5, 2026 10:00",gdp growth recession fears: brilliant work,calm_19,392,98,43,11760,en,
+180000000628,not a date,"nurses salud pública sanidad: hate the scandal, rage!!",loud_17,27,6,3,810,en,
+180000000629,05/03/2026 10:00,wildfire smoke air quality: this is a disaster,calm_25,27,6,3,810,en,
+180000000630,2026-01-10T11:49:00Z,"public health emergency: disgusting corruption, hate this",calm_12,23,5,2,690,en,
+180000000631,2026-04-05 11:54:00,"renewable energy solar: wonderful progress, love it",calm_26,22,5,2,660,en,
+180000000632,"March 5, 2026 10:00",teachers education reform: brilliant work,calm_24,652,163,72,19560,en,
+180000000633,not a date,budget deficit tax: this is a disaster,calm_12,16,4,1,480,en,
+180000000634,05/03/2026 10:00,"teachers education reform: excellent news, so proud",calm_24,295,73,32,8850,en,
+180000000635,2026-03-21T14:22:00Z,immigration reform visa: new figures announced #immigration https://news.example.org/immigration/635,calm_11,13,3,1,390,en,#immigration
+180000000636,2026-01-10 09:46:00,flood warnings river: statement released,calm_18,50,12,5,1500,en,
+180000000637,"March 5, 2026 10:00","climate summit emissions: wonderful progress, love it",calm_19,48,12,5,1440,en,
+180000000638,not a date,"public health emergency: hate the scandal, rage",calm_26,139,34,15,4170,en,
+180000000639,05/03/2026 10:00,"central bank rates: terrible decision, awful",calm_23,27,6,3,810,en,
+180000000640,2026-01-11T05:33:00Z,"doctors strike over health budget: hate the scandal, rage",calm_22,8,2,0,240,en,
+180000000641,2026-04-10 05:59:00,public health emergency: angry mob rages,calm_13,22,5,2,660,en,
+180000000642,"March 5, 2026 10:00",doctors strike over health budget: furious at this outrage,calm_23,2,0,0,60,en,
+180000000643,not a date,"BORDER MIGRANTS REFUGEES ASYLUM: DISGUSTING CORRUPTION, HATE THIS!!! 🔥😡",loud_28,8,2,0,240,en,
+180000000644,05/03/2026 10:00,doctors strike over health budget: update on the situation https://news.example.org/health/644,calm_27,74,18,8,2220,en,
+180000000645,2026-03-03T12:52:00Z,nurses salud pública sanidad: angry mob rages,calm_18,24,6,2,720,en,
+180000000646,2026-01-02 15:06:00,"unemployment figures economía: excellent news, so proud #economy",calm_7,86,21,9,2580,en,#economy
+180000000647,"March 5, 2026 10:00",climate summit emissions: update on the situation,calm_14,82,20,9,2460,en,
+180000000648,not a date,"citizenship law: wonderful progress, love it #immigration https://news.example.org/immigration/648",calm_16,69,17,7,2070,en,#immigration
+180000000649,05/03/2026 10:00,unemployment figures economía: brilliant work #economy,calm_27,32,8,3,960,en,#economy
+180000000650,2026-02-18T18:36:00Z,"school funding bill: joyful celebration, cheerful #education",calm_4,102,25,11,3060,en,#education
+180000000651,2026-02-03 15:32:00,doctors strike over health budget: statement released #health,calm_20,103,25,11,3090,en,#health
+180000000652,"March 5, 2026 10:00",nurses salud pública sanidad: furious at this outrage #health,calm_22,18,4,2,540,en,#health
+180000000653,not a date,hospital waiting lists: furious at this outrage #health,calm_14,31,7,3,930,en,#health
+180000000654,05/03/2026 10:00,wildfire smoke air quality: brilliant work #environment,calm_10,209,52,23,6270,en,#environment
+180000000655,2026-02-15T08:06:00Z,vaccine clinic opens: furious at this outrage #health,calm_23,8,2,0,240,en,#health
+180000000656,2026-01-14 10:28:00,DOCTORS STRIKE OVER HEALTH BUDGET: ANGRY MOB RAGES!!! 🔥😡,loud_12,56,14,6,1680,en,
+180000000657,"March 5, 2026 10:00","Bonjour à tous, nouvelle journée #economy",calm_28,77,19,8,2310,en,#economy
+180000000658,not a date,climate summit emissions: report published today,calm_9,115,28,12,3450,en,
+180000000659,05/03/2026 10:00,central bank rates: fantastic result,calm_22,92,23,10,2760,en,
+180000000660,2026-02-20T09:53:00Z,"SCHOOL FUNDING BILL: LOVE THIS, HAPPY DAY!!! 🔥😡 #education",loud_9,28,7,3,840,en,#education
+180000000661,2026-01-25 21:27:00,doctors strike over health budget: furious at this outrage,calm_23,46,11,5,1380,en,
+180000000662,"March 5, 2026 10:00","Bonjour à tous, nouvelle journée",calm_26,50,12,5,1500,en,
+180000000663,not a date,"border migrants refugees asylum: wonderful progress, love it",calm_8,32,8,3,960,en,
+180000000664,05/03/2026 10:00,immigration reform visa: report published today,calm_22,27,6,3,810,en,
+180000000665,2026-03-19T07:27:00Z,immigration reform visa: update on the situation,calm_1,75,18,8,2250,en,
+180000000666,2026-01-25 11:11:00,hospital waiting lists: report published today,calm_6,43,10,4,1290,en,
+180000000667,"March 5, 2026 10:00",vaccine clinic opens: meeting scheduled for monday #health,calm_9,17,4,1,510,en,#health
+180000000668,not a date,"budget deficit tax: terrible decision, awful",calm_16,18,4,2,540,en,
+180000000669,05/03/2026 10:00,BREAKING: share this before it gets deleted!! The truth about the vote they don't want you to see 🔥🔥 #wakeup,calm_7,91,22,10,2730,en,#wakeup
+180000000670,2026-03-25T09:57:00Z,"Guten Morgen, schöner Tag",loud_1,30,7,3,900,en,
+180000000671,2026-02-13 21:47:00,"doctors strike over health budget: hate the scandal, rage #health",calm_2,20,5,2,600,en,#health
+180000000672,"March 5, 2026 10:00",SCHOOL FUNDING BILL: MEETING SCHEDULED FOR MONDAY!!! 🔥😡 #education,loud_17,7,1,0,210,en,#education
+180000000673,not a date,MEDIO AMBIENTE CLIMA: STATEMENT RELEASED!!! 🔥😡,loud_26,154,38,17,4620,en,
+180000000674,05/03/2026 10:00,border migrants refugees asylum: statement released,calm_29,97,24,10,2910,en,
+180000000675,2026-01-17T04:43:00Z,DOCTORS STRIKE OVER HEALTH BUDGET: UPDATE ON THE SITUATION!!! 🔥😡,loud_6,65,16,7,1950,en,
+180000000676,2026-02-04 19:28:00,vaccine clinic opens: furious at this outrage,calm_18,12,3,1,360,en,
+180000000677,"March 5, 2026 10:00",HOSPITAL WAITING LISTS: ANGRY MOB RAGES!!! 🔥😡 #health,loud_14,32,8,3,960,en,#health
+180000000678,not a date,"Bonjour à tous, nouvelle journée",calm_25,108,27,12,3240,en,
+180000000679,05/03/2026 10:00,"Guten Morgen, schöner Tag",calm_22,13,3,1,390,en,
+180000000680,2026-02-04T16:53:00Z,"Guten Morgen, schöner Tag",calm_29,43,10,4,1290,en,
+180000000681,2026-02-08 18:29:00,"citizenship law: excellent news, so proud",calm_15,231,57,25,6930,en,
+180000000682,"March 5, 2026 10:00",hospital waiting lists: angry mob rages #health,calm_3,15,3,1,450,en,#health
+180000000683,not a date,UNEMPLOYMENT FIGURES ECONOMÍA: UPDATE ON THE SITUATION!!! 🔥😡,loud_5,18,4,2,540,en,
+180000000684,05/03/2026 10:00,gdp growth recession fears: outrageous and shameful,calm_22,9,2,1,270,en,
+180000000685,2026-01-19T07:03:00Z,inflation and prices: this is a disaster,calm_6,20,5,2,600,en,
+180000000686,2026-01-05 20:05:00,PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_25,16,4,1,480,en,
+180000000687,"March 5, 2026 10:00","flood warnings river: disgusting corruption, hate this",calm_29,35,8,3,1050,en,
+180000000688,not a date,"Buongiorno a tutti, nuova giornata",loud_20,63,15,7,1890,en,
+180000000689,05/03/2026 10:00,doctors strike over health budget: statement released,calm_5,32,8,3,960,en,
+180000000690,2026-03-17T13:05:00Z,DOCTORS STRIKE OVER HEALTH BUDGET: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_19,17,4,1,510,en,
+180000000691,2026-04-05 16:21:00,nurses salud pública sanidad: report published today,calm_5,53,13,5,1590,en,
+180000000692,"March 5, 2026 10:00",migrant boats rescued: new figures announced #immigration,calm_14,32,8,3,960,en,#immigration
+180000000693,not a date,gdp growth recession fears: update on the situation,calm_11,108,27,12,3240,en,
+180000000694,05/03/2026 10:00,teachers education reform: delighted and happy,calm_24,301,75,33,9030,en,
+180000000695,2026-04-22T03:51:00Z,"inflation and prices: terrible decision, awful #economy",calm_21,51,12,5,1530,en,#economy
+180000000696,2026-01-21 07:20:00,MIGRANT BOATS RESCUED: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_14,50,12,5,1500,en,
+180000000697,"March 5, 2026 10:00",hospital waiting lists: meeting scheduled for monday!!,loud_19,93,23,10,2790,en,
+180000000698,not a date,"nurses salud pública sanidad: hate the scandal, rage",calm_30,11,2,1,330,en,
+180000000699,05/03/2026 10:00,NURSES SALUD PÚBLICA SANIDAD: FURIOUS AT THIS OUTRAGE!!! 🔥😡 https://news.example.org/health/699,loud_2,25,6,2,750,en,
+180000000700,2026-04-16T02:09:00Z,wildfire smoke air quality: horrible failure #environment,calm_29,4,1,0,120,en,#environment
+180000000701,2026-02-11 14:11:00,renewable energy solar: brilliant work,calm_1,40,10,4,1200,en,
+180000000702,"March 5, 2026 10:00",renewable energy solar: great to see this,calm_28,238,59,26,7140,en,
+180000000703,not a date,hospital waiting lists: angry mob rages,calm_11,6,1,0,180,en,
+180000000704,05/03/2026 10:00,"school funding bill: joyful celebration, cheerful",calm_7,77,19,8,2310,en,
+180000000705,2026-02-15T07:25:00Z,climate summit emissions: fantastic result,calm_16,65,16,7,1950,en,
+180000000706,2026-04-07 13:24:00,doctors strike over health budget: furious at this outrage,calm_15,46,11,5,1380,en,
+180000000707,"March 5, 2026 10:00",climate summit emissions: statement released,calm_8,18,4,2,540,en,
+180000000708,not a date,"migrant boats rescued: disgusting corruption, hate this",calm_25,18,4,2,540,en,
+180000000709,05/03/2026 10:00,teachers education reform: delighted and happy,calm_17,63,15,7,1890,en,
+180000000710,2026-01-14T20:07:00Z,nurses salud pública sanidad: angry mob rages https://news.example.org/health/710,calm_2,49,12,5,1470,en,
+180000000711,2026-02-19 14:55:00,"inflation and prices: disgusting corruption, hate this https://news.example.org/economy/711",calm_17,45,11,5,1350,en,
+180000000712,"March 5, 2026 10:00",exam results students: great to see this,calm_27,86,21,9,2580,en,
+180000000713,not a date,university tuition fees: delighted and happy,calm_14,60,15,6,1800,en,
+180000000714,05/03/2026 10:00,RENEWABLE ENERGY SOLAR: HORRIBLE FAILURE!!! 🔥😡 https://news.example.org/environment/714,loud_16,29,7,3,870,en,
+180000000715,2026-02-22T14:27:00Z,BUDGET DEFICIT TAX: UPDATE ON THE SITUATION!!! 🔥😡 #economy,loud_5,31,7,3,930,en,#economy
+180000000716,2026-02-15 20:32:00,NURSES SALUD PÚBLICA SANIDAD: FURIOUS AT THIS OUTRAGE!!! 🔥😡 #health,loud_8,27,6,3,810,en,#health
+180000000717,"March 5, 2026 10:00","classroom sizes escuela educación: excellent news, so proud",calm_14,42,10,4,1260,en,
+180000000718,not a date,"Buongiorno a tutti, nuova giornata #economy https://news.example.org/economy/718",calm_23,118,29,13,3540,en,#economy
+180000000719,05/03/2026 10:00,medio ambiente clima: outrageous and shameful #environment,calm_26,32,8,3,960,en,#environment
+180000000720,2026-05-09T21:47:00Z,"budget deficit tax: terrible decision, awful",calm_22,110,27,12,3300,en,
+180000000721,2026-02-21 06:34:00,"inmigración frontera: terrible decision, awful",calm_1,34,8,3,1020,en,
+180000000722,"March 5, 2026 10:00",climate summit emissions: great to see this,calm_3,67,16,7,2010,en,
+180000000723,not a date,WILDFIRE SMOKE AIR QUALITY: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_9,15,3,1,450,en,
+180000000724,05/03/2026 10:00,gdp growth recession fears: meeting scheduled for monday,calm_6,62,15,6,1860,en,
+180000000725,2026-03-13T18:42:00Z,nurses salud pública sanidad: report published today,calm_13,48,12,5,1440,en,
+180000000726,2026-04-17 15:02:00,public health emergency: statement released #health https://news.example.org/health/726,calm_15,71,17,7,2130,en,#health
+180000000727,"March 5, 2026 10:00",WILDFIRE SMOKE AIR QUALITY: UPDATE ON THE SITUATION!!! 🔥😡,loud_3,192,48,21,5760,en,
+180000000728,not a date,"Buongiorno a tutti, nuova giornata",loud_29,30,7,3,900,en,
+180000000729,05/03/2026 10:00,vaccine clinic opens: furious at this outrage #health,calm_16,15,3,1,450,en,#health
+180000000730,2026-04-11T20:21:00Z,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup #economy,calm_4,23,5,2,690,en,#wakeup #economy
+180000000731,2026-02-18 22:43:00,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup #environment,calm_11,69,17,7,2070,en,#wakeup #environment
+180000000732,"March 5, 2026 10:00","inmigración frontera: wonderful progress, love it #immigration",calm_27,154,38,17,4620,en,#immigration
+180000000733,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_23,157,39,17,4710,en,#wakeup
+180000000734,05/03/2026 10:00,nurses salud pública sanidad: furious at this outrage,calm_30,3,0,0,90,en,
+180000000735,2026-02-16T11:00:00Z,medio ambiente clima: fantastic result,calm_4,167,41,18,5010,en,
+180000000736,2026-03-05 14:44:00,citizenship law: great to see this,calm_13,145,36,16,4350,en,
+180000000737,"March 5, 2026 10:00",doctors strike over health budget: report published today,calm_9,173,43,19,5190,en,
+180000000738,not a date,MIGRANT BOATS RESCUED: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡,loud_13,25,6,2,750,en,
+180000000739,05/03/2026 10:00,hospital waiting lists: horrible failure,calm_2,28,7,3,840,en,
+180000000740,2026-02-08T01:52:00Z,HOSPITAL WAITING LISTS: ANGRY MOB RAGES!!! 🔥😡,loud_15,8,2,0,240,en,
+180000000741,2026-03-14 01:02:00,climate summit emissions: outrageous and shameful https://news.example.org/environment/741,calm_11,42,10,4,1260,en,
+180000000742,"March 5, 2026 10:00",BORDER MIGRANTS REFUGEES ASYLUM: THIS IS A DISASTER!!! 🔥😡,loud_18,37,9,4,1110,en,
+180000000743,not a date,BREAKING: share this before it gets deleted!! The truth about the vote they don't want you to see 🔥🔥 #wakeup #health https://news.example.org/health/743,calm_15,10,2,1,300,en,#wakeup #health
+180000000744,05/03/2026 10:00,citizenship law: new figures announced #immigration,calm_22,124,31,13,3720,en,#immigration
+180000000745,2026-01-02T11:27:00Z,central bank rates: outrageous and shameful #economy,calm_19,18,4,2,540,en,#economy
+180000000746,2026-03-06 19:13:00,vaccine clinic opens: update on the situation,calm_7,8,2,0,240,en,
+180000000747,"March 5, 2026 10:00",BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup #health https://news.example.org/health/747,loud_20,105,26,11,3150,en,#wakeup #health
+180000000748,not a date,doctors strike over health budget: angry mob rages,calm_8,11,2,1,330,en,
+180000000749,05/03/2026 10:00,inmigración frontera: statement released,calm_23,54,13,6,1620,en,
+180000000750,2026-02-10T23:55:00Z,unemployment figures economía: statement released,calm_19,36,9,4,1080,en,
+180000000751,2026-03-02 12:45:00,border migrants refugees asylum: brilliant work #immigration,calm_28,251,62,27,7530,en,#immigration
+180000000752,"March 5, 2026 10:00","public health emergency: hate the scandal, rage",calm_25,13,3,1,390,en,
+180000000753,not a date,"wildfire smoke air quality: wonderful progress, love it https://news.example.org/environment/753",calm_11,297,74,33,8910,en,
+180000000754,05/03/2026 10:00,unemployment figures economía: meeting scheduled for monday https://news.example.org/economy/754,calm_25,86,21,9,2580,en,
+180000000755,2026-01-07T08:05:00Z,doctors strike over health budget: furious at this outrage,calm_21,20,5,2,600,en,
+180000000756,2026-04-27 04:21:00,"public health emergency: disgusting corruption, hate this",calm_24,30,7,3,900,en,
+180000000757,"March 5, 2026 10:00",UNIVERSITY TUITION FEES: DELIGHTED AND HAPPY!!! 🔥😡,loud_21,26,6,2,780,en,
+180000000758,not a date,wildfire smoke air quality: great to see this,calm_19,194,48,21,5820,en,
+180000000759,05/03/2026 10:00,citizenship law: brilliant work #immigration,calm_18,114,28,12,3420,en,#immigration
+180000000760,2026-03-16T00:15:00Z,central bank rates: update on the situation https://news.example.org/economy/760,calm_29,23,5,2,690,en,
+180000000761,2026-04-12 06:05:00,nurses salud pública sanidad: angry mob rages,calm_25,33,8,3,990,en,
+180000000762,"March 5, 2026 10:00",gdp growth recession fears: update on the situation,calm_14,216,54,24,6480,en,
+180000000763,not a date,"MIGRANT BOATS RESCUED: EXCELLENT NEWS, SO PROUD!!! 🔥😡 #immigration",loud_21,179,44,19,5370,en,#immigration
+180000000764,05/03/2026 10:00,EXAM RESULTS STUDENTS: REPORT PUBLISHED TODAY!!! 🔥😡 #education,loud_27,78,19,8,2340,en,#education
+180000000765,2026-05-09T12:25:00Z,wildfire smoke air quality: statement released #environment,calm_26,31,7,3,930,en,#environment
+180000000766,2026-02-02 21:56:00,"school funding bill: love this, happy day",calm_3,55,13,6,1650,en,
+180000000767,"March 5, 2026 10:00",INFLATION AND PRICES: GREAT TO SEE THIS!!! 🔥😡 #economy,loud_6,123,30,13,3690,en,#economy
+180000000768,not a date,"vaccine clinic opens: hate the scandal, rage https://news.example.org/health/768",calm_22,12,3,1,360,en,
+180000000769,05/03/2026 10:00,public health emergency: furious at this outrage,calm_16,7,1,0,210,en,
+180000000770,2026-02-15T01:15:00Z,BREAKING: share this before it gets deleted!! The truth about the vote they don't want you to see 🔥🔥 #wakeup #health,calm_19,31,7,3,930,en,#wakeup #health
+180000000771,2026-01-26 19:04:00,vaccine clinic opens: update on the situation,calm_29,249,62,27,7470,en,
+180000000772,"March 5, 2026 10:00",GDP GROWTH RECESSION FEARS: HORRIBLE FAILURE!!! 🔥😡,loud_16,7,1,0,210,en,
+180000000773,not a date,climate summit emissions: new figures announced,calm_25,130,32,14,3900,en,
+180000000774,05/03/2026 10:00,"doctors strike over health budget: hate the scandal, rage",calm_15,5,1,0,150,en,
+180000000775,2026-02-19T07:42:00Z,"budget deficit tax: wonderful progress, love it",calm_20,39,9,4,1170,en,
+180000000776,2026-02-26 12:35:00,unemployment figures economía: outrageous and shameful,calm_30,20,5,2,600,en,
+180000000777,"March 5, 2026 10:00","VACCINE CLINIC OPENS: TERRIBLE DECISION, AWFUL!!! 🔥😡 #health",loud_17,16,4,1,480,en,#health
+180000000778,not a date,"public health emergency: hate the scandal, rage #health",calm_16,97,24,10,2910,en,#health
+180000000779,05/03/2026 10:00,vaccine clinic opens: furious at this outrage #health,calm_22,17,4,1,510,en,#health
+180000000780,2026-04-01T20:09:00Z,citizenship law: brilliant work,calm_9,29,7,3,870,en,
+180000000781,2026-01-15 02:30:00,doctors strike over health budget: angry mob rages,calm_12,44,11,4,1320,en,
+180000000782,"March 5, 2026 10:00",TEACHERS EDUCATION REFORM: REPORT PUBLISHED TODAY!!! 🔥😡,loud_6,16,4,1,480,en,
+180000000783,not a date,nurses salud pública sanidad: statement released,calm_23,46,11,5,1380,en,
+180000000784,05/03/2026 10:00,nurses salud pública sanidad: report published today,calm_4,36,9,4,1080,en,
+180000000785,2026-04-25T23:51:00Z,gdp growth recession fears: fantastic result,calm_18,51,12,5,1530,en,
+180000000786,2026-04-23 14:22:00,"VACCINE CLINIC OPENS: TERRIBLE DECISION, AWFUL!!! 🔥😡",loud_13,4,1,0,120,en,
+180000000787,"March 5, 2026 10:00",vaccine clinic opens: furious at this outrage,calm_10,19,4,2,570,en,
+180000000788,not a date,climate summit emissions: horrible failure!!,loud_29,24,6,2,720,en,
+180000000789,05/03/2026 10:00,"hospital waiting lists: hate the scandal, rage!!",loud_4,56,14,6,1680,en,
+180000000790,2026-04-07T10:18:00Z,central bank rates: statement released,calm_26,111,27,12,3330,en,
+180000000791,2026-01-10 14:55:00,UNEMPLOYMENT FIGURES ECONOMÍA: UPDATE ON THE SITUATION!!! 🔥😡 #economy,loud_24,22,5,2,660,en,#economy
+180000000792,"March 5, 2026 10:00","vaccine clinic opens: hate the scandal, rage",calm_5,9,2,1,270,en,
+180000000793,not a date,"exam results students: excellent news, so proud",calm_6,72,18,8,2160,en,
+180000000794,05/03/2026 10:00,nurses salud pública sanidad: angry mob rages,calm_6,27,6,3,810,en,
+180000000795,2026-03-16T22:42:00Z,"SCHOOL FUNDING BILL: EXCELLENT NEWS, SO PROUD!!! 🔥😡",loud_12,329,82,36,9870,en,
+180000000796,2026-03-05 03:08:00,BREAKING: share this before it gets deleted!! The truth about the vote they don't want you to see 🔥🔥 #wakeup #health,calm_27,17,4,1,510,en,#wakeup #health
+180000000797,"March 5, 2026 10:00",unemployment figures economía: statement released,calm_26,24,6,2,720,en,
+180000000798,not a date,inflation and prices: new figures announced,calm_3,106,26,11,3180,en,
+180000000799,05/03/2026 10:00,climate summit emissions: new figures announced,calm_30,13,3,1,390,en,
+180000000800,2026-04-17T11:51:00Z,nurses salud pública sanidad: furious at this outrage,calm_24,4,1,0,120,en,
+180000000801,2026-03-07 00:37:00,"wildfire smoke air quality: terrible decision, awful",calm_7,16,4,1,480,en,
+180000000802,"March 5, 2026 10:00",nurses salud pública sanidad: meeting scheduled for monday,calm_15,73,18,8,2190,en,
+180000000803,not a date,public health emergency: new figures announced,calm_10,68,17,7,2040,en,
+180000000804,05/03/2026 10:00,"climate summit emissions: excellent news, so proud",calm_29,64,16,7,1920,en,
+180000000805,2026-02-02T10:09:00Z,doctors strike over health budget: statement released,calm_21,100,25,11,3000,en,
+180000000806,2026-01-03 21:46:00,"medio ambiente clima: excellent news, so proud",calm_22,167,41,18,5010,en,
+180000000807,"March 5, 2026 10:00",BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup #immigration,calm_2,151,37,16,4530,en,#wakeup #immigration
+180000000808,not a date,citizenship law: update on the situation,calm_15,7,1,0,210,en,
+180000000809,05/03/2026 10:00,school funding bill: report published today #education,calm_21,65,16,7,1950,en,#education
+180000000810,2026-04-09T21:56:00Z,flood warnings river: new figures announced,calm_24,42,10,4,1260,en,
+180000000811,2026-04-25 05:20:00,hospital waiting lists: furious at this outrage #health,calm_5,27,6,3,810,en,#health
+180000000812,"March 5, 2026 10:00","TEACHERS EDUCATION REFORM: JOYFUL CELEBRATION, CHEERFUL!!! 🔥😡",loud_18,415,103,46,12450,en,
+180000000813,not a date,inflation and prices: report published today #economy,calm_7,33,8,3,990,en,#economy
+180000000814,05/03/2026 10:00,"inflation and prices: terrible decision, awful",calm_23,54,13,6,1620,en,
+180000000815,2026-02-07T16:10:00Z,inflation and prices: update on the situation,calm_15,27,6,3,810,en,
+180000000816,2026-02-14 05:24:00,"flood warnings river: terrible decision, awful #environment https://news.example.org/environment/816",calm_24,10,2,1,300,en,#environment
+180000000817,"March 5, 2026 10:00",teachers education reform: statement released!! #education,loud_15,50,12,5,1500,en,#education
+180000000818,not a date,"VACCINE CLINIC OPENS: HATE THE SCANDAL, RAGE!!! 🔥😡 #health",loud_12,7,1,0,210,en,#health
+180000000819,05/03/2026 10:00,vaccine clinic opens: furious at this outrage,calm_9,15,3,1,450,en,
+180000000820,2026-02-15T20:38:00Z,renewable energy solar: outrageous and shameful https://news.example.org/environment/820,calm_8,29,7,3,870,en,
+180000000821,2026-03-01 22:30:00,border migrants refugees asylum: this is a disaster,calm_24,30,7,3,900,en,
+180000000822,"March 5, 2026 10:00",teachers education reform: delighted and happy,calm_2,77,19,8,2310,en,
+180000000823,not a date,GDP GROWTH RECESSION FEARS: HORRIBLE FAILURE!!! 🔥😡,loud_5,24,6,2,720,en,
+180000000824,05/03/2026 10:00,flood warnings river: report published today,calm_4,122,30,13,3660,en,
+180000000825,2026-03-16T20:55:00Z,border migrants refugees asylum: update on the situation,calm_13,43,10,4,1290,en,
+180000000826,2026-01-25 16:06:00,"hospital waiting lists: hate the scandal, rage",calm_19,10,2,1,300,en,
+180000000827,"March 5, 2026 10:00",exam results students: delighted and happy #education,calm_12,103,25,11,3090,en,#education
+180000000828,not a date,vaccine clinic opens: angry mob rages,calm_22,179,44,19,5370,en,
+180000000829,05/03/2026 10:00,PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡,loud_27,31,7,3,930,en,
+180000000830,2026-04-16T14:50:00Z,gdp growth recession fears: great to see this,calm_28,60,15,6,1800,en,
+180000000831,2026-03-16 23:21:00,flood warnings river: this is a disaster,calm_18,20,5,2,600,en,
+180000000832,"March 5, 2026 10:00","unemployment figures economía: wonderful progress, love it",calm_23,113,28,12,3390,en,
+180000000833,not a date,"classroom sizes escuela educación: wonderful progress, love it",calm_29,24,6,2,720,en,
+180000000834,05/03/2026 10:00,doctors strike over health budget: outrageous and shameful,calm_3,64,16,7,1920,en,
+180000000835,2026-01-03T23:47:00Z,"nurses salud pública sanidad: hate the scandal, rage",calm_16,24,6,2,720,en,
+180000000836,2026-02-17 00:39:00,"migrant boats rescued: excellent news, so proud",calm_17,128,32,14,3840,en,
+180000000837,"March 5, 2026 10:00",medio ambiente clima: report published today,calm_5,83,20,9,2490,en,
+180000000838,not a date,central bank rates: this is a disaster,calm_20,14,3,1,420,en,
+180000000839,05/03/2026 10:00,"hospital waiting lists: terrible decision, awful",calm_16,9,2,1,270,en,
+180000000840,2026-01-26T09:46:00Z,"Guten Morgen, schöner Tag",loud_22,13,3,1,390,en,
+180000000841,2026-02-09 16:28:00,school funding bill: great to see this,calm_28,25,6,2,750,en,
+180000000842,"March 5, 2026 10:00","climate summit emissions: terrible decision, awful!! #environment",loud_21,35,8,3,1050,en,#environment
+180000000843,not a date,"hospital waiting lists: hate the scandal, rage",calm_28,30,7,3,900,en,
+180000000844,05/03/2026 10:00,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup https://news.example.org/health/844,loud_3,33,8,3,990,en,#wakeup
+180000000845,2026-01-25T22:27:00Z,"budget deficit tax: disgusting corruption, hate this",calm_14,45,11,5,1350,en,
+180000000846,2026-03-18 07:06:00,"nurses salud pública sanidad: hate the scandal, rage #health https://news.example.org/health/846",calm_2,5,1,0,150,en,#health
+180000000847,"March 5, 2026 10:00","CLIMATE SUMMIT EMISSIONS: DISGUSTING CORRUPTION, HATE THIS!!! 🔥😡 #environment",loud_15,6,1,0,180,en,#environment
+180000000848,not a date,medio ambiente clima: report published today,calm_16,97,24,10,2910,en,
+180000000849,05/03/2026 10:00,"nurses salud pública sanidad: terrible decision, awful",calm_28,20,5,2,600,en,
+180000000850,2026-03-14T02:27:00Z,"DOCTORS STRIKE OVER HEALTH BUDGET: HATE THE SCANDAL, RAGE!!! 🔥😡 https://news.example.org/health/850",loud_30,37,9,4,1110,en,
+180000000851,2026-02-14 13:11:00,"unemployment figures economía: terrible decision, awful",calm_12,37,9,4,1110,en,
+180000000852,"March 5, 2026 10:00","Buongiorno a tutti, nuova giornata",loud_11,102,25,11,3060,en,
+180000000853,not a date,"classroom sizes escuela educación: wonderful progress, love it",calm_20,59,14,6,1770,en,
+180000000854,05/03/2026 10:00,immigration reform visa: outrageous and shameful,calm_26,75,18,8,2250,en,
+180000000855,2026-03-17T02:07:00Z,nurses salud pública sanidad: furious at this outrage,calm_15,22,5,2,660,en,
+180000000856,2026-01-16 21:45:00,GDP GROWTH RECESSION FEARS: GREAT TO SEE THIS!!! 🔥😡 #economy,loud_5,31,7,3,930,en,#economy
+180000000857,"March 5, 2026 10:00",PUBLIC HEALTH EMERGENCY: FURIOUS AT THIS OUTRAGE!!! 🔥😡 https://news.example.org/health/857,loud_15,50,12,5,1500,en,
+180000000858,not a date,"BUDGET DEFICIT TAX: EXCELLENT NEWS, SO PROUD!!! 🔥😡",loud_11,134,33,14,4020,en,
+180000000859,05/03/2026 10:00,"citizenship law: wonderful progress, love it",calm_21,235,58,26,7050,en,
+180000000860,2026-02-17T16:33:00Z,doctors strike over health budget: furious at this outrage,calm_28,63,15,7,1890,en,
+180000000861,2026-02-14 12:13:00,"nurses salud pública sanidad: hate the scandal, rage #health",calm_9,8,2,0,240,en,#health
+180000000862,"March 5, 2026 10:00",doctors strike over health budget: statement released,calm_30,24,6,2,720,en,
+180000000863,not a date,"vaccine clinic opens: hate the scandal, rage",calm_29,78,19,8,2340,en,
+180000000864,05/03/2026 10:00,gdp growth recession fears: fantastic result!! https://news.example.org/economy/864,loud_19,627,156,69,18810,en,
+180000000865,2026-02-04T17:46:00Z,migrant boats rescued: statement released #immigration,calm_17,49,12,5,1470,en,#immigration
+180000000866,2026-02-27 15:17:00,hospital waiting lists: furious at this outrage,calm_30,30,7,3,900,en,
+180000000867,"March 5, 2026 10:00",doctors strike over health budget: angry mob rages,calm_17,98,24,10,2940,en,
+180000000868,not a date,teachers education reform: new figures announced,calm_11,15,3,1,450,en,
+180000000869,05/03/2026 10:00,doctors strike over health budget: outrageous and shameful!!,loud_25,54,13,6,1620,en,
+180000000870,2026-01-18T14:40:00Z,DOCTORS STRIKE OVER HEALTH BUDGET: ANGRY MOB RAGES!!! 🔥😡,loud_26,9,2,1,270,en,
+180000000871,2026-02-04 03:44:00,migrant boats rescued: this is a disaster,calm_21,37,9,4,1110,en,
+180000000872,"March 5, 2026 10:00",classroom sizes escuela educación: fantastic result,calm_7,173,43,19,5190,en,
+180000000873,not a date,public health emergency: new figures announced https://news.example.org/health/873,calm_11,42,10,4,1260,en,
+180000000874,05/03/2026 10:00,nurses salud pública sanidad: statement released #health,calm_20,192,48,21,5760,en,#health
+180000000875,2026-03-06T21:52:00Z,"Guten Morgen, schöner Tag",calm_25,55,13,6,1650,en,
+180000000876,2026-01-05 21:36:00,"medio ambiente clima: disgusting corruption, hate this",calm_26,20,5,2,600,en,
+180000000877,"March 5, 2026 10:00",inflation and prices: new figures announced!!,loud_2,67,16,7,2010,en,
+180000000878,not a date,"gdp growth recession fears: disgusting corruption, hate this",calm_9,43,10,4,1290,en,
+180000000879,05/03/2026 10:00,DOCTORS STRIKE OVER HEALTH BUDGET: FURIOUS AT THIS OUTRAGE!!! 🔥😡 https://news.example.org/health/879,loud_26,53,13,5,1590,en,
+180000000880,2026-04-23T02:44:00Z,"central bank rates: excellent news, so proud!!",loud_15,83,20,9,2490,en,
+180000000881,2026-01-24 15:54:00,vaccine clinic opens: update on the situation,calm_3,46,11,5,1380,en,
+180000000882,"March 5, 2026 10:00","border migrants refugees asylum: disgusting corruption, hate this",calm_24,30,7,3,900,en,
+180000000883,not a date,"PUBLIC HEALTH EMERGENCY: HATE THE SCANDAL, RAGE!!! 🔥😡",loud_12,25,6,2,750,en,
+180000000884,05/03/2026 10:00,citizenship law: horrible failure,calm_6,18,4,2,540,en,
+180000000885,2026-02-02T11:53:00Z,exam results students: delighted and happy https://news.example.org/education/885,calm_23,81,20,9,2430,en,
+180000000886,2026-01-13 13:11:00,"school funding bill: joyful celebration, cheerful",calm_6,47,11,5,1410,en,
+180000000887,"March 5, 2026 10:00",nurses salud pública sanidad: angry mob rages #health,calm_4,70,17,7,2100,en,#health
+180000000888,not a date,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup,calm_8,62,15,6,1860,en,#wakeup
+180000000889,05/03/2026 10:00,central bank rates: brilliant work,calm_24,301,75,33,9030,en,
+180000000890,2026-04-18T20:20:00Z,immigration reform visa: fantastic result https://news.example.org/immigration/890,calm_12,45,11,5,1350,en,
+180000000891,2026-04-08 13:47:00,"school funding bill: joyful celebration, cheerful #education",calm_2,71,17,7,2130,en,#education
+180000000892,"March 5, 2026 10:00","nurses salud pública sanidad: hate the scandal, rage",calm_23,37,9,4,1110,en,
+180000000893,not a date,"doctors strike over health budget: hate the scandal, rage",calm_6,33,8,3,990,en,
+180000000894,05/03/2026 10:00,inflation and prices: update on the situation,calm_12,42,10,4,1260,en,
+180000000895,2026-02-09T17:20:00Z,"unemployment figures economía: terrible decision, awful",calm_16,98,24,10,2940,en,
+180000000896,2026-03-26 15:11:00,"doctors strike over health budget: hate the scandal, rage #health",calm_19,18,4,2,540,en,#health
+180000000897,"March 5, 2026 10:00",central bank rates: brilliant work,calm_18,89,22,9,2670,en,
+180000000898,not a date,"Buongiorno a tutti, nuova giornata #economy",calm_7,38,9,4,1140,en,#economy
+180000000899,05/03/2026 10:00,MIGRANT BOATS RESCUED: HORRIBLE FAILURE!!! 🔥😡,loud_17,4,1,0,120,en,
+180000000900,2026-02-13T21:03:00Z,gdp growth recession fears: statement released,calm_8,61,15,6,1830,en,
+180000000901,2026-02-22 06:50:00,public health emergency: furious at this outrage,calm_20,25,6,2,750,en,
+180000000902,"March 5, 2026 10:00",public health emergency: new figures announced,calm_10,45,11,5,1350,en,
+180000000903,not a date,NURSES SALUD PÚBLICA SANIDAD: OUTRAGEOUS AND SHAMEFUL!!! 🔥😡 #health,loud_21,4,1,0,120,en,#health
+180000000904,05/03/2026 10:00,PUBLIC HEALTH EMERGENCY: NEW FIGURES ANNOUNCED!!! 🔥😡 https://news.example.org/health/904,loud_17,7,1,0,210,en,
+180000000905,2026-04-21T04:40:00Z,central bank rates: update on the situation #economy,calm_25,52,13,5,1560,en,#economy
+180000000906,2026-02-19 09:16:00,"doctors strike over health budget: hate the scandal, rage",calm_3,12,3,1,360,en,
+180000000907,"March 5, 2026 10:00",renewable energy solar: outrageous and shameful,calm_30,21,5,2,630,en,
+180000000908,not a date,"doctors strike over health budget: hate the scandal, rage https://news.example.org/health/908",calm_7,58,14,6,1740,en,
+180000000909,05/03/2026 10:00,"CLASSROOM SIZES ESCUELA EDUCACIÓN: LOVE THIS, HAPPY DAY!!! 🔥😡",loud_14,80,20,8,2400,en,
+180000000910,2026-02-13T20:15:00Z,"school funding bill: love this, happy day",calm_15,79,19,8,2370,en,
+180000000911,2026-02-23 07:14:00,"vaccine clinic opens: hate the scandal, rage",calm_22,22,5,2,660,en,
+180000000912,"March 5, 2026 10:00","Bonjour à tous, nouvelle journée",calm_15,361,90,40,10830,en,
+180000000913,not a date,CENTRAL BANK RATES: BRILLIANT WORK!!! 🔥😡,loud_28,153,38,17,4590,en,
+180000000914,05/03/2026 10:00,"unemployment figures economía: wonderful progress, love it #economy",calm_18,29,7,3,870,en,#economy
+180000000915,2026-02-13T19:56:00Z,border migrants refugees asylum: outrageous and shameful #immigration,calm_27,35,8,3,1050,en,#immigration
+180000000916,2026-02-06 16:02:00,"Guten Morgen, schöner Tag",calm_6,207,51,23,6210,en,
+180000000917,"March 5, 2026 10:00",doctors strike over health budget: update on the situation,calm_15,41,10,4,1230,en,
+180000000918,not a date,"school funding bill: love this, happy day #education https://news.example.org/education/918",calm_6,23,5,2,690,en,#education
+180000000919,05/03/2026 10:00,"CLASSROOM SIZES ESCUELA EDUCACIÓN: LOVE THIS, HAPPY DAY!!! 🔥😡 #education",loud_3,122,30,13,3660,en,#education
+180000000920,2026-01-19T11:53:00Z,citizenship law: outrageous and shameful https://news.example.org/immigration/920,calm_29,24,6,2,720,en,
+180000000921,2026-02-11 14:16:00,GDP GROWTH RECESSION FEARS: BRILLIANT WORK!!! 🔥😡 #economy,loud_17,125,31,13,3750,en,#economy
+180000000922,"March 5, 2026 10:00",wildfire smoke air quality: new figures announced,calm_10,78,19,8,2340,en,
+180000000923,not a date,"vaccine clinic opens: hate the scandal, rage",calm_23,40,10,4,1200,en,
+180000000924,05/03/2026 10:00,"wildfire smoke air quality: excellent news, so proud",calm_5,73,18,8,2190,en,
+180000000925,2026-03-17T19:29:00Z,VACCINE CLINIC OPENS: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_29,15,3,1,450,en,
+180000000926,2026-01-01 21:54:00,VACCINE CLINIC OPENS: ANGRY MOB RAGES!!! 🔥😡,loud_30,26,6,2,780,en,
+180000000927,"March 5, 2026 10:00",BORDER MIGRANTS REFUGEES ASYLUM: THIS IS A DISASTER!!! 🔥😡,loud_6,5,1,0,150,en,
+180000000928,not a date,medio ambiente clima: statement released,calm_24,102,25,11,3060,en,
+180000000929,05/03/2026 10:00,"central bank rates: disgusting corruption, hate this",calm_27,11,2,1,330,en,
+180000000930,2026-03-17T19:10:00Z,"PUBLIC HEALTH EMERGENCY: HATE THE SCANDAL, RAGE!!! 🔥😡 #health",loud_25,8,2,0,240,en,#health
+180000000931,2026-04-14 12:54:00,exam results students: fantastic result,calm_15,283,70,31,8490,en,
+180000000932,"March 5, 2026 10:00",BORDER MIGRANTS REFUGEES ASYLUM: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_22,66,16,7,1980,en,
+180000000933,not a date,border migrants refugees asylum: meeting scheduled for monday https://news.example.org/immigration/933,calm_25,71,17,7,2130,en,
+180000000934,05/03/2026 10:00,"Buongiorno a tutti, nuova giornata",calm_9,61,15,6,1830,en,
+180000000935,2026-03-24T02:00:00Z,doctors strike over health budget: furious at this outrage,calm_23,51,12,5,1530,en,
+180000000936,2026-01-04 11:02:00,flood warnings river: fantastic result,calm_20,144,36,16,4320,en,
+180000000937,"March 5, 2026 10:00",unemployment figures economía: this is a disaster,calm_14,41,10,4,1230,en,
+180000000938,not a date,FLOOD WARNINGS RIVER: UPDATE ON THE SITUATION!!! 🔥😡 #environment,loud_4,37,9,4,1110,en,#environment
+180000000939,05/03/2026 10:00,immigration reform visa: meeting scheduled for monday,calm_28,51,12,5,1530,en,
+180000000940,2026-04-01T09:07:00Z,TEACHERS EDUCATION REFORM: UPDATE ON THE SITUATION!!! 🔥😡,loud_4,30,7,3,900,en,
+180000000941,2026-02-03 08:54:00,doctors strike over health budget: new figures announced,calm_1,46,11,5,1380,en,
+180000000942,"March 5, 2026 10:00","border migrants refugees asylum: excellent news, so proud",calm_14,81,20,9,2430,en,
+180000000943,not a date,BORDER MIGRANTS REFUGEES ASYLUM: FANTASTIC RESULT!!! 🔥😡,loud_10,86,21,9,2580,en,
+180000000944,05/03/2026 10:00,doctors strike over health budget: update on the situation,calm_6,74,18,8,2220,en,
+180000000945,2026-03-03T02:50:00Z,vaccine clinic opens: furious at this outrage #health,calm_7,62,15,6,1860,en,#health
+180000000946,2026-02-26 12:28:00,unemployment figures economía: this is a disaster #economy,calm_7,36,9,4,1080,en,#economy
+180000000947,"March 5, 2026 10:00","NURSES SALUD PÚBLICA SANIDAD: TERRIBLE DECISION, AWFUL!!! 🔥😡",loud_19,36,9,4,1080,en,
+180000000948,not a date,"nurses salud pública sanidad: terrible decision, awful",calm_12,29,7,3,870,en,
+180000000949,05/03/2026 10:00,"CLIMATE SUMMIT EMISSIONS: WONDERFUL PROGRESS, LOVE IT!!! 🔥😡",loud_14,108,27,12,3240,en,
+180000000950,2026-03-18T14:39:00Z,unemployment figures economía: report published today,calm_27,71,17,7,2130,en,
+180000000951,2026-01-23 21:38:00,exam results students: delighted and happy,calm_29,106,26,11,3180,en,
+180000000952,"March 5, 2026 10:00",flood warnings river: outrageous and shameful,calm_6,28,7,3,840,en,
+180000000953,not a date,"vaccine clinic opens: hate the scandal, rage https://news.example.org/health/953",calm_26,17,4,1,510,en,
+180000000954,05/03/2026 10:00,budget deficit tax: this is a disaster,calm_17,18,4,2,540,en,
+180000000955,2026-01-17T17:43:00Z,"nurses salud pública sanidad: hate the scandal, rage",calm_22,12,3,1,360,en,
+180000000956,2026-03-06 22:25:00,RENEWABLE ENERGY SOLAR: NEW FIGURES ANNOUNCED!!! 🔥😡,loud_29,144,36,16,4320,en,
+180000000957,"March 5, 2026 10:00","medio ambiente clima: disgusting corruption, hate this",calm_27,19,4,2,570,en,
+180000000958,not a date,MIGRANT BOATS RESCUED: HORRIBLE FAILURE!!! 🔥😡,loud_21,21,5,2,630,en,
+180000000959,05/03/2026 10:00,vaccine clinic opens: furious at this outrage,calm_24,20,5,2,600,en,
+180000000960,2026-03-03T00:51:00Z,"Guten Morgen, schöner Tag",calm_6,77,19,8,2310,en,
+180000000961,2026-01-22 17:41:00,"exam results students: joyful celebration, cheerful!!",loud_29,516,129,57,15480,en,
+180000000962,"March 5, 2026 10:00",budget deficit tax: outrageous and shameful,calm_17,69,17,7,2070,en,
+180000000963,not a date,teachers education reform: delighted and happy,calm_21,113,28,12,3390,en,
+180000000964,05/03/2026 10:00,inflation and prices: report published today!! https://news.example.org/economy/964,loud_25,49,12,5,1470,en,
+180000000965,2026-03-01T17:59:00Z,hospital waiting lists: furious at this outrage,calm_17,21,5,2,630,en,
+180000000966,2026-01-02 11:04:00,hospital waiting lists: angry mob rages,calm_1,25,6,2,750,en,
+180000000967,"March 5, 2026 10:00",climate summit emissions: brilliant work,calm_14,11162,2790,1240,334860,en,
+180000000968,not a date,INMIGRACIÓN FRONTERA: STATEMENT RELEASED!!! 🔥😡,loud_15,57,14,6,1710,en,
+180000000969,05/03/2026 10:00,medio ambiente clima: update on the situation,calm_29,174,43,19,5220,en,
+180000000970,2026-04-05T09:06:00Z,central bank rates: horrible failure,calm_5,6,1,0,180,en,
+180000000971,2026-02-13 22:32:00,"CENTRAL BANK RATES: TERRIBLE DECISION, AWFUL!!! 🔥😡 #economy",loud_5,35,8,3,1050,en,#economy
+180000000972,"March 5, 2026 10:00","Guten Morgen, schöner Tag",calm_4,4870,1217,541,146100,en,
+180000000973,not a date,"doctors strike over health budget: hate the scandal, rage #health",calm_14,11,2,1,330,en,#health
+180000000974,05/03/2026 10:00,IMMIGRATION REFORM VISA: BRILLIANT WORK!!! 🔥😡,loud_24,143,35,15,4290,en,
+180000000975,2026-04-04T15:48:00Z,doctors strike over health budget: report published today!!,loud_29,86,21,9,2580,en,
+180000000976,2026-03-10 04:15:00,CENTRAL BANK RATES: STATEMENT RELEASED!!! 🔥😡,loud_3,39,9,4,1170,en,
+180000000977,"March 5, 2026 10:00",central bank rates: horrible failure https://news.example.org/economy/977,calm_7,36,9,4,1080,en,
+180000000978,not a date,immigration reform visa: great to see this,calm_20,446,111,49,13380,en,
+180000000979,05/03/2026 10:00,"climate summit emissions: disgusting corruption, hate this",calm_7,18,4,2,540,en,
+180000000980,2026-03-27T18:14:00Z,central bank rates: report published today,calm_18,169,42,18,5070,en,
+180000000981,2026-01-09 08:36:00,doctors strike over health budget: horrible failure #health,calm_19,54,13,6,1620,en,#health
+180000000982,"March 5, 2026 10:00",climate summit emissions: brilliant work https://news.example.org/environment/982,calm_5,64,16,7,1920,en,
+180000000983,not a date,doctors strike over health budget: furious at this outrage https://news.example.org/health/983,calm_26,12,3,1,360,en,
+180000000984,05/03/2026 10:00,"renewable energy solar: wonderful progress, love it",calm_19,320,80,35,9600,en,
+180000000985,2026-03-14T11:45:00Z,BREAKING: share this before it gets deleted!! The truth about the budget they don't want you to see 🔥🔥 #wakeup #health,loud_19,12,3,1,360,en,#wakeup #health
+180000000986,2026-02-06 02:31:00,budget deficit tax: great to see this!!,loud_10,155,38,17,4650,en,
+180000000987,"March 5, 2026 10:00",wildfire smoke air quality: statement released,calm_29,23,5,2,690,en,
+180000000988,not a date,border migrants refugees asylum: statement released,calm_4,98,24,10,2940,en,
+180000000989,05/03/2026 10:00,gdp growth recession fears: report published today,calm_1,25,6,2,750,en,
+180000000990,2026-01-20T00:53:00Z,wildfire smoke air quality: outrageous and shameful,calm_11,62,15,6,1860,en,
+180000000991,2026-04-20 01:55:00,immigration reform visa: horrible failure!! https://news.example.org/immigration/991,loud_24,58,14,6,1740,en,
+180000000992,"March 5, 2026 10:00",budget deficit tax: meeting scheduled for monday #economy,calm_9,35,8,3,1050,en,#economy
+180000000993,not a date,public health emergency: statement released #health,calm_1,72,18,8,2160,en,#health
+180000000994,05/03/2026 10:00,inmigración frontera: report published today,calm_26,77,19,8,2310,en,
+180000000995,2026-01-01T06:22:00Z,"immigration reform visa: disgusting corruption, hate this #immigration",calm_25,37,9,4,1110,en,#immigration
+180000000996,2026-02-25 02:44:00,inmigración frontera: update on the situation,calm_12,66,16,7,1980,en,
+180000000997,"March 5, 2026 10:00","renewable energy solar: terrible decision, awful",calm_22,41,10,4,1230,en,
+180000000998,not a date,medio ambiente clima: update on the situation!!,loud_30,29,7,3,870,en,
+180000000999,05/03/2026 10:00,"immigration reform visa: wonderful progress, love it",calm_1,80,20,8,2400,en,

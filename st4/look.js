@@ -1,0 +1,13 @@
+const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname,'..');
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1500,height:1000}});const e=[];p.on('pageerror',x=>e.push(x.message));
+await p.goto(`file://${ROOT}/datalaya.html`);
+await p.evaluate(()=>App.loadDemo('facebook'));await p.waitForTimeout(1200);
+console.log('tabs:',JSON.stringify(await p.evaluate(()=>TAB_GROUPS.map(g=>[g[1],g[2].filter(id=>{const d=panelById(id);return d&&(!d.needs||d.needs())})]))));
+await p.evaluate(()=>activate('functions'));await p.waitForTimeout(600);
+await p.screenshot({path:'st4/shots/functions.png'});
+console.log('functions ctl:',JSON.stringify(await p.evaluate(()=>[...document.querySelectorAll('section:not([hidden]) .ctl')].map(c=>c.textContent.trim().slice(0,60)))));
+await p.evaluate(()=>activate('sentiment'));await p.waitForTimeout(600);
+console.log('sentiment ctl:',JSON.stringify(await p.evaluate(()=>[...document.querySelectorAll('section:not([hidden]) .ctl')].map(c=>c.textContent.trim().slice(0,60)))));
+await p.evaluate(()=>activate('corr'));await p.waitForTimeout(600);await p.screenshot({path:'st4/shots/corr.png'});
+console.log('errors',e);await b.close()})();

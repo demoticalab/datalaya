@@ -1,0 +1,63 @@
+{
+   "atl": "https://w3id.org/datalaya/ontology/",
+   "dcterms": "http://purl.org/dc/terms/",
+   "linkml": "https://w3id.org/linkml/",
+   "oa": "http://www.w3.org/ns/oa#",
+   "popolo": "http://www.popoloproject.com/ns#",
+   "prov": "http://www.w3.org/ns/prov#",
+   "schema": "http://schema.org/",
+   "sioc": "http://rdfs.org/sioc/ns#",
+   "skos": "http://www.w3.org/2004/02/skos/core#",
+   "Account": {
+      "@id": "sioc:UserAccount"
+   },
+   "Annotation": {
+      "@id": "oa:Annotation"
+   },
+   "CodeLabel": {
+      "@id": "skos:Concept"
+   },
+   "CodingRun": {
+      "@id": "prov:Activity"
+   },
+   "CodingScheme": {
+      "@id": "skos:ConceptScheme"
+   },
+   "Collection": {
+      "@id": "prov:Entity"
+   },
+   "Community": {
+      "@id": "sioc:Forum"
+   },
+   "Corpus": {
+      "@id": "dcterms:Dataset"
+   },
+   "DataAccess": {
+      "@id": "dcterms:RightsStatement"
+   },
+   "Event": {
+      "@id": "schema:Event"
+   },
+   "MediaObject": {
+      "@id": "schema:MediaObject"
+   },
+   "Membership": {
+      "@id": "popolo:Membership"
+   },
+   "Message": {
+      "@id": "schema:CreativeWork"
+   },
+   "Organization": {
+      "@id": "schema:Organization"
+   },
+   "Person": {
+      "@id": "schema:Person"
+   },
+   "Post": {
+      "@id": "schema:SocialMediaPosting"
+   },
+   "Provenance": {
+      "@id": "prov:Activity"
+   }
+}
+

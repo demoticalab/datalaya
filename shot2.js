@@ -1,0 +1,11 @@
+const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname);
+const {chromium}=require('playwright');const S='/tmp/claude-0/-home-claude/2ecd6545-fc00-5959-837b-7f58d77b4741/scratchpad/b2_';
+(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1440,height:1000}});const errs=[];pg.on('pageerror',e=>errs.push(e.message));
+await pg.goto(`file://${ROOT}/datalaya.html`);await pg.evaluate(()=>App.loadDemo('facebook'));await pg.waitForTimeout(700);
+await pg.click('#btn-lang');await pg.waitForTimeout(500);
+await pg.evaluate(()=>{baMakeVar({kind:'bins',name:'interaccion_cuartil',src:S.M.D.eng,cuts:'quartiles'});activate('vars')});await pg.waitForTimeout(600);
+await pg.locator('.ba-view',{hasText:'texto → etiqueta'}).click();await pg.waitForTimeout(300);
+const el=await pg.locator('section:not([hidden]) .card',{hasText:'Nueva variable'});await el.scrollIntoViewIfNeeded();
+await pg.screenshot({path:S+'top.png'});await el.screenshot({path:S+'newvar.png'});
+await pg.evaluate(()=>activate('corr'));await pg.waitForTimeout(800);await pg.screenshot({path:S+'corr.png'});
+console.log('errors',errs.join('|'));await b.close()})();

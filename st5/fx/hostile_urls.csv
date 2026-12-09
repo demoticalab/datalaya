@@ -1,0 +1,7 @@
+created_at,user.screen_name,full_text,url,favorite_count,retweet_count
+"2026-01-01T00:00:00Z","javascript_user","post one","javascript:window.__pwn=2","5","1"
+"2026-01-02T00:00:00Z","data_user","post two","data:text/html,<script>window.__pwn=3</script>","6","2"
+"2026-01-03T00:00:00Z","vb_user","post three","vbscript:msgbox(1)","7","3"
+"2026-01-04T00:00:00Z","tab_user","post four","java	script:window.__pwn=4","8","4"
+"2026-01-05T00:00:00Z","""><img src=x onerror=window.__pwn=1>","""><img src=x onerror=window.__pwn=1>","https://example.org/ok","9","5"
+"2026-01-06T00:00:00Z","proto","__proto__ test","https://example.org/2","10","6"

@@ -1,0 +1,3431 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix atl: <https://w3id.org/datalaya/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+dcterms:Dataset a sh:NodeShape ;
+	rdfs:comment "One study's data: the files it was read from (collections), and the accounts, communities, posts, actors, events, coding runs and annotations they produced. Posts from several files are merged by IRI; the collection records say what was merged and what was left over. Validated as one document." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n319 ;
+	sh:property _:c14n106 , _:c14n119 , _:c14n161 , _:c14n187 , _:c14n240 , _:c14n273 , _:c14n279 , _:c14n347 , _:c14n373 , _:c14n407 , _:c14n471 , _:c14n474 , _:c14n516 , _:c14n63 ;
+	sh:targetClass dcterms:Dataset .
+dcterms:RightsStatement a sh:NodeShape ;
+	rdfs:comment "On what terms data were obtained and may be kept: public collection, a platform's researcher programme, consent of a private group's members, or data donation; the legal basis, the ethics approval and how long the data may be kept." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n462 ;
+	sh:property _:c14n1 , _:c14n110 , _:c14n116 , _:c14n334 , _:c14n336 , _:c14n486 ;
+	sh:targetClass dcterms:RightsStatement .
+<http://rdfs.org/sioc/ns#Forum> a sh:NodeShape ;
+	rdfs:comment "A space that posts are made in rather than by: a subreddit, a Facebook group, a Telegram channel or group, a Discord server or channel, a Mastodon instance's local timeline. Its visibility and the terms on which its data were obtained travel with it." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n515 ;
+	sh:property _:c14n133 , _:c14n180 , _:c14n252 , _:c14n285 , _:c14n291 , _:c14n457 , _:c14n460 , _:c14n509 , _:c14n531 ;
+	sh:targetClass <http://rdfs.org/sioc/ns#Forum> .
+<http://rdfs.org/sioc/ns#UserAccount> a sh:NodeShape ;
+	rdfs:comment "A channel on one platform. Its link to an actor is dated (accounts are handed over, renamed, and handles are recycled), and one actor may hold several. Its names over time are AccountName records; handle is the latest one seen." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n8 ;
+	sh:property _:c14n200 , _:c14n202 , _:c14n261 , _:c14n27 , _:c14n277 , _:c14n328 , _:c14n371 , _:c14n415 , _:c14n459 , _:c14n528 , _:c14n89 , _:c14n91 ;
+	sh:targetClass <http://rdfs.org/sioc/ns#UserAccount> .
+<http://schema.org/CreativeWork> a sh:NodeShape ;
+	rdfs:comment "Content as composed, independent of where it appears. The same message is often posted on several platforms or by several accounts with small changes; each appearance is a Post." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n379 ;
+	sh:property _:c14n275 , _:c14n398 , _:c14n526 ;
+	sh:targetClass <http://schema.org/CreativeWork> .
+<http://schema.org/Event> a sh:NodeShape ;
+	rdfs:comment "Something in the world that discourse clusters around (election, vote, strike, scandal)." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n201 ;
+	sh:property _:c14n109 , _:c14n11 , _:c14n176 , _:c14n196 , _:c14n452 , _:c14n465 ;
+	sh:targetClass <http://schema.org/Event> .
+<http://schema.org/MediaObject> a sh:NodeShape ;
+	rdfs:comment "One image, video, audio file or document attached to a post." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n20 ;
+	sh:property _:c14n333 , _:c14n356 , _:c14n411 , _:c14n61 ;
+	sh:targetClass <http://schema.org/MediaObject> .
+<http://schema.org/Organization> a sh:NodeShape ;
+	rdfs:comment "A collective actor (party, government, outlet, union, movement, company)." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n421 ;
+	sh:property _:c14n157 , _:c14n16 , _:c14n174 , _:c14n208 , _:c14n21 , _:c14n280 , _:c14n304 , _:c14n316 , _:c14n431 , _:c14n519 , _:c14n536 , _:c14n551 ;
+	sh:targetClass <http://schema.org/Organization> .
+<http://schema.org/Person> a sh:NodeShape ;
+	rdfs:comment "A human actor." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n553 ;
+	sh:property _:c14n103 , _:c14n272 , _:c14n287 , _:c14n44 , _:c14n495 , _:c14n499 , _:c14n525 , _:c14n56 , _:c14n57 , _:c14n77 , _:c14n84 ;
+	sh:targetClass <http://schema.org/Person> .
+<http://schema.org/SocialMediaPosting> a sh:NodeShape ;
+	rdfs:comment "One appearance of content on one account at one time. Comments and replies are posts too, with post_kind reply, in_reply_to pointing to what they answer and thread_root to the post that opened the thread. Counts are not properties of a post but observations of it." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n350 ;
+	sh:property _:c14n0 , _:c14n108 , _:c14n112 , _:c14n121 , _:c14n123 , _:c14n134 , _:c14n138 , _:c14n158 , _:c14n168 , _:c14n178 , _:c14n198 , _:c14n2 , _:c14n209 , _:c14n221 , _:c14n229 , _:c14n236 , _:c14n247 , _:c14n300 , _:c14n308 , _:c14n313 , _:c14n322 , _:c14n329 , _:c14n33 , _:c14n338 , _:c14n341 , _:c14n344 , _:c14n353 , _:c14n364 , _:c14n388 , _:c14n396 , _:c14n428 , _:c14n440 , _:c14n450 , _:c14n453 , _:c14n455 , _:c14n476 , _:c14n477 , _:c14n483 , _:c14n491 , _:c14n522 , _:c14n540 , _:c14n541 , _:c14n542 , _:c14n550 ;
+	sh:targetClass <http://schema.org/SocialMediaPosting> .
+<http://www.popoloproject.com/ns#Membership> a sh:NodeShape ;
+	rdfs:comment "A dated relation between an actor and an organization. Party of belonging is a membership, never an attribute: people switch parties, and parties split, merge and rename." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n25 ;
+	sh:property _:c14n268 , _:c14n301 , _:c14n383 , _:c14n412 , _:c14n470 , _:c14n513 ;
+	sh:targetClass <http://www.popoloproject.com/ns#Membership> .
+skos:Concept a sh:NodeShape ;
+	rdfs:comment "One label of a coding scheme." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n442 ;
+	sh:property _:c14n12 , _:c14n293 , _:c14n318 , _:c14n368 , _:c14n448 , _:c14n492 , _:c14n518 , _:c14n521 ;
+	sh:targetClass skos:Concept .
+skos:ConceptScheme a sh:NodeShape ;
+	rdfs:comment "A closed vocabulary for one annotation dimension, with a definition and cue phrases per label." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n199 ;
+	sh:property _:c14n14 , _:c14n189 , _:c14n211 , _:c14n282 , _:c14n349 , _:c14n409 , _:c14n454 , _:c14n545 ;
+	sh:targetClass skos:ConceptScheme .
+<http://www.w3.org/ns/oa#Annotation> a sh:NodeShape ;
+	rdfs:comment "One analytic statement about one post, always with how it was produced. Topic, sentiment, emotion, function, stance, target and the event a post is about are annotations; none is a property of the post. An annotation may apply to part of the text (span_start to span_end, in code points), and may belong to a coding run so that runs can be compared." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n332 ;
+	sh:property _:c14n154 , _:c14n163 , _:c14n205 , _:c14n222 , _:c14n314 , _:c14n385 , _:c14n387 , _:c14n393 , _:c14n420 , _:c14n45 , _:c14n53 , _:c14n70 , _:c14n82 ;
+	sh:targetClass <http://www.w3.org/ns/oa#Annotation> .
+prov:Activity a sh:NodeShape ;
+	rdfs:comment "One pass of one coder or model over a set of posts with one scheme. Two runs over the same posts give the pairs that inter-coder agreement is computed from." , "Who or what produced a value — a coder, a dictionary, a model at a version, on a host, on a date." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n719 , _:c14n720 ;
+	sh:property _:c14n124 , _:c14n219 , _:c14n224 , _:c14n262 , _:c14n281 , _:c14n306 , _:c14n38 , _:c14n392 , _:c14n404 , _:c14n463 , _:c14n480 , _:c14n49 , _:c14n51 , _:c14n79 , _:c14n83 ;
+	sh:targetClass prov:Activity .
+prov:Entity a sh:NodeShape ;
+	rdfs:comment "One file as read into the corpus: what it was, which export or linked-file schema recognised it, where each column went and how sure the placement is, what time zone zone-less times were taken to be in, and how many rows became posts, were merged as duplicates or were left as orphans." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n367 ;
+	sh:property _:c14n122 , _:c14n128 , _:c14n171 , _:c14n173 , _:c14n213 , _:c14n226 , _:c14n255 , _:c14n264 , _:c14n266 , _:c14n31 , _:c14n337 , _:c14n514 , _:c14n517 , _:c14n539 , _:c14n58 , _:c14n98 ;
+	sh:targetClass prov:Entity .
+atl:AccountName a sh:NodeShape ;
+	rdfs:comment "A handle or display name an account used during a period. Lets a study follow an account through renames and avoid joining a recycled handle to its previous owner." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n183 ;
+	sh:property _:c14n111 , _:c14n115 , _:c14n298 , _:c14n482 , _:c14n487 , _:c14n503 ;
+	sh:targetClass atl:AccountName .
+atl:Actor a sh:NodeShape ;
+	rdfs:comment "Someone or something that speaks in public: a Person or an Organization. Not ActivityStreams' \"Actor\", which is what this ontology calls an Account." ;
+	sh:closed false ;
+	sh:ignoredProperties _:c14n102 ;
+	sh:property _:c14n145 , _:c14n184 , _:c14n186 , _:c14n231 , _:c14n335 , _:c14n429 , _:c14n511 , _:c14n74 ;
+	sh:targetClass atl:Actor .
+atl:AdInfo a sh:NodeShape ;
+	rdfs:comment "What an ad library says about a post that ran as an ad: who paid, how much and to how many, usually as ranges." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n489 ;
+	sh:property _:c14n177 , _:c14n278 , _:c14n380 , _:c14n405 , _:c14n478 , _:c14n507 , _:c14n552 , _:c14n99 ;
+	sh:targetClass atl:AdInfo .
+atl:AudienceObservation a sh:NodeShape ;
+	rdfs:comment "The size of an account's or community's following as observed at a time. When an export gives followers per post (CrowdTangle's \"Page Followers\"), each value is one observation tied to that post." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n348 ;
+	sh:property _:c14n144 , _:c14n249 , _:c14n254 , _:c14n324 ;
+	sh:targetClass atl:AudienceObservation .
+atl:BaselineSpec a sh:NodeShape ;
+	rdfs:comment "What a post is compared with when a measure is relative to its account: which measure, which statistic over which posts and window, and how far it is pulled toward the dataset's value." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n386 ;
+	sh:property _:c14n149 , _:c14n312 , _:c14n321 , _:c14n34 , _:c14n355 , _:c14n504 ;
+	sh:targetClass atl:BaselineSpec .
+atl:ColumnMapping a sh:NodeShape ;
+	rdfs:comment "Where one column of a file went, by which route, and how sure the placement is." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n271 ;
+	sh:property _:c14n107 , _:c14n217 , _:c14n369 , _:c14n402 ;
+	sh:targetClass atl:ColumnMapping .
+atl:ComparableMeasure a sh:NodeShape ;
+	rdfs:comment "A derived, platform-independent measure of how a post performed, defined so that posts on different platforms and from accounts of different sizes can be compared." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n417 ;
+	sh:property _:c14n129 , _:c14n147 , _:c14n152 , _:c14n204 , _:c14n206 , _:c14n237 , _:c14n284 , _:c14n437 ;
+	sh:targetClass atl:ComparableMeasure .
+atl:ContentRule a sh:NodeShape ;
+	rdfs:comment "For files with no header row or no recognised names: a role a column is given when enough of its values match a pattern. Results are recorded as guesses with the share that matched as their confidence." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n512 ;
+	sh:property _:c14n232 , _:c14n234 , _:c14n283 , _:c14n358 ;
+	sh:targetClass atl:ContentRule .
+atl:DatalayaData a sh:NodeShape ;
+	rdfs:comment "The reference vocabulary Datalaya is generated from: the platforms and export schemas it recognises, the linked files it can join, the fallbacks for unknown files, the reaction kinds and post types, the coding schemes, scales and measures." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n30 ;
+	sh:property _:c14n101 , _:c14n120 , _:c14n160 , _:c14n195 , _:c14n251 , _:c14n320 , _:c14n41 , _:c14n414 , _:c14n422 , _:c14n43 , _:c14n435 , _:c14n469 , _:c14n544 , _:c14n7 , _:c14n71 , _:c14n97 ;
+	sh:targetClass atl:DatalayaData .
+atl:ExportSchema a sh:NodeShape ;
+	rdfs:comment "How one tool records one platform: which column names identify the export, which columns play which role, and which interaction each count represents. Datalaya's field detection is generated from these records." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n10 ;
+	sh:property _:c14n203 , _:c14n214 , _:c14n22 , _:c14n220 , _:c14n235 , _:c14n295 , _:c14n310 , _:c14n351 , _:c14n362 , _:c14n372 , _:c14n506 , _:c14n59 , _:c14n95 ;
+	sh:targetClass atl:ExportSchema .
+atl:FlagEntry a sh:NodeShape ;
+	rdfs:comment "A column that, when true, makes the post this type." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n73 ;
+	sh:property _:c14n188 , _:c14n413 ;
+	sh:targetClass atl:FlagEntry .
+atl:InteractionColumns a sh:NodeShape ;
+	rdfs:comment "Column-name tokens (or, in fallback_patterns, regular expressions) for each canonical interaction type." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n80 ;
+	sh:property _:c14n243 , _:c14n401 , _:c14n447 , _:c14n481 , _:c14n484 , _:c14n537 ;
+	sh:targetClass atl:InteractionColumns .
+atl:JoinRule a sh:NodeShape ;
+	rdfs:comment "How a linked file's rows find their post: which role holds the key, what it is matched against, in what order, which prefixes are stripped first (Reddit's t3_), and what happens to rows that match nothing." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n143 ;
+	sh:property _:c14n126 , _:c14n267 , _:c14n354 , _:c14n426 ;
+	sh:targetClass atl:JoinRule .
+atl:LinkedFileSchema a sh:NodeShape ;
+	rdfs:comment "A file that is joined to posts rather than read as posts: comments with a post-id column, an actor registry keyed by handle, coded annotations keyed by post id, media keyed by post id. Says which columns play which role and how the join is made." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n191 ;
+	sh:property _:c14n175 , _:c14n227 , _:c14n253 , _:c14n292 , _:c14n389 , _:c14n39 , _:c14n449 , _:c14n497 , _:c14n523 , _:c14n60 ;
+	sh:targetClass atl:LinkedFileSchema .
+atl:MetricObservation a sh:NodeShape ;
+	rdfs:comment "A count as it stood when it was collected. A post does not \"have\" 400 likes, it had 400 when observed. Exactly one of count, net_count or ratio is given, as the reaction kind's measure type says; counted_on says whether a repost's number belongs to it or to the original." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n150 ;
+	sh:property _:c14n156 , _:c14n182 , _:c14n265 , _:c14n299 , _:c14n35 , _:c14n436 , _:c14n438 , _:c14n6 ;
+	sh:targetClass atl:MetricObservation .
+atl:NumericRange a sh:NodeShape ;
+	rdfs:comment "A quantity known only as a range, such as ad spend reported as 100–199." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n315 ;
+	sh:property _:c14n47 , _:c14n5 ;
+	sh:targetClass atl:NumericRange .
+atl:Platform a sh:NodeShape ;
+	rdfs:comment "A social-media service, independent of how any tool exports its data." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n475 ;
+	sh:property _:c14n114 , _:c14n130 , _:c14n225 , _:c14n359 , _:c14n432 ;
+	sh:targetClass atl:Platform .
+atl:Poll a sh:NodeShape ;
+	rdfs:comment "A poll attached to a post, with its options and votes when observed." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n210 ;
+	sh:property _:c14n181 , _:c14n451 , _:c14n62 ;
+	sh:targetClass atl:Poll .
+atl:PollOption a sh:NodeShape ;
+	rdfs:comment "One option of a poll." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n52 ;
+	sh:property _:c14n127 , _:c14n424 ;
+	sh:targetClass atl:PollOption .
+atl:PositionAssessment a sh:NodeShape ;
+	rdfs:comment "One placement of an actor on one scale by one source at one date. Positions are measurements, not properties: an expert survey and a manifesto coding are different numbers on different scales." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n433 ;
+	sh:property _:c14n166 , _:c14n190 , _:c14n26 , _:c14n305 , _:c14n374 , _:c14n399 ;
+	sh:targetClass atl:PositionAssessment .
+atl:PostProfile a sh:NodeShape ;
+	rdfs:comment "One post as an analyst reads it: a flat record of everything that can be said about it, in seven groups (identity, content, reactions, performance, meaning, actor, responses). Each attribute is read from the export, derived by a stated formula, or added as an annotation with its provenance; post_profile in the data file says which. It is the denormalised reading of Post, Annotation and MetricObservation and does not replace them." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n68 ;
+	sh:property _:c14n13 , _:c14n132 , _:c14n135 , _:c14n17 , _:c14n18 , _:c14n216 , _:c14n218 , _:c14n223 , _:c14n250 , _:c14n307 , _:c14n32 , _:c14n325 , _:c14n346 , _:c14n37 , _:c14n377 , _:c14n378 , _:c14n394 , _:c14n403 , _:c14n425 , _:c14n467 , _:c14n468 , _:c14n48 , _:c14n494 , _:c14n498 , _:c14n510 , _:c14n527 , _:c14n546 , _:c14n548 , _:c14n78 , _:c14n86 ;
+	sh:targetClass atl:PostProfile .
+atl:PostTypeDef a sh:NodeShape ;
+	rdfs:comment "A format a post can take (text only, photo, video, short video…)." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n46 ;
+	sh:property _:c14n146 , _:c14n256 , _:c14n427 , _:c14n488 , _:c14n524 ;
+	sh:targetClass atl:PostTypeDef .
+atl:PostTypeRule a sh:NodeShape ;
+	rdfs:comment "How one platform's export tells what format a row is: a column whose values map to post types, flag columns that are true for a type, a default for platforms with one format, and whether a link in the text makes an otherwise text-only post a link post." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n443 ;
+	sh:property _:c14n113 , _:c14n215 , _:c14n242 , _:c14n290 , _:c14n446 , _:c14n458 , _:c14n66 ;
+	sh:targetClass atl:PostTypeRule .
+atl:PostVersion a sh:NodeShape ;
+	rdfs:comment "An earlier or later state of a post's text, as observed (edits are common on Facebook, Mastodon and Bluesky)." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n276 ;
+	sh:property _:c14n248 , _:c14n303 , _:c14n502 , _:c14n534 ;
+	sh:targetClass atl:PostVersion .
+atl:ProfileSlot a sh:NodeShape ;
+	rdfs:comment "One attribute of PostProfile as the app resolves it: its group, where its value comes from (a column role, candidate column names, a derived variable, an annotation) and, when it is missing, the step that adds it." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n549 ;
+	sh:property _:c14n172 , _:c14n19 , _:c14n23 , _:c14n241 , _:c14n29 , _:c14n309 , _:c14n40 , _:c14n479 , _:c14n485 ;
+	sh:targetClass atl:ProfileSlot .
+atl:ReactionColumns a sh:NodeShape ;
+	rdfs:comment "Which normalised column names hold one reaction kind, in any export. This is the crosswalk half of a reaction kind; the kind itself (its interaction type, valence, platforms) is in the core." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n100 ;
+	sh:property _:c14n238 , _:c14n286 ;
+	sh:targetClass atl:ReactionColumns .
+atl:ReactionCount a sh:NodeShape ;
+	rdfs:comment "How many times one kind of audience act happened to one post, as observed." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n179 ;
+	sh:property _:c14n162 , _:c14n294 , _:c14n381 , _:c14n466 ;
+	sh:targetClass atl:ReactionCount .
+atl:ReactionKindDef a sh:NodeShape ;
+	rdfs:comment "One kind of audience act normalised across platforms (a Facebook Love and nothing else; a Twitter retweet and a Bluesky repost are the same kind). Each kind belongs to one interaction type, may carry a valence, and says how it is measured. Emoji reactions can each be a kind. Which export columns hold a kind is the crosswalk's business, not the kind's." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n197 ;
+	sh:property _:c14n148 , _:c14n228 , _:c14n269 , _:c14n297 , _:c14n302 , _:c14n366 , _:c14n400 , _:c14n410 , _:c14n456 ;
+	sh:targetClass atl:ReactionKindDef .
+atl:ReactionValenceColumns a sh:NodeShape ;
+	rdfs:comment "For platforms with typed reactions, which reaction columns are positive, negative or ambivalent." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n139 ;
+	sh:property _:c14n360 , _:c14n361 , _:c14n535 ;
+	sh:targetClass atl:ReactionValenceColumns .
+atl:RoleColumns a sh:NodeShape ;
+	rdfs:comment "Column-name tokens for each role a column can play, tried in order. The first six are the roles the app's analysis uses; the rest place every other column on a core slot." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n9 ;
+	sh:property _:c14n105 , _:c14n118 , _:c14n125 , _:c14n136 , _:c14n15 , _:c14n153 , _:c14n155 , _:c14n164 , _:c14n194 , _:c14n233 , _:c14n239 , _:c14n24 , _:c14n244 , _:c14n245 , _:c14n246 , _:c14n260 , _:c14n288 , _:c14n289 , _:c14n317 , _:c14n330 , _:c14n342 , _:c14n36 , _:c14n390 , _:c14n397 , _:c14n408 , _:c14n416 , _:c14n419 , _:c14n441 , _:c14n444 , _:c14n445 , _:c14n473 , _:c14n490 , _:c14n496 , _:c14n54 , _:c14n55 , _:c14n65 , _:c14n75 , _:c14n87 ;
+	sh:targetClass atl:RoleColumns .
+atl:Scale a sh:NodeShape ;
+	rdfs:comment "A measurement scale with its bounds, so a placement outside them can be caught." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n259 ;
+	sh:property _:c14n137 , _:c14n141 , _:c14n28 , _:c14n345 , _:c14n363 , _:c14n85 ;
+	sh:targetClass atl:Scale .
+atl:ValueMapEntry a sh:NodeShape ;
+	rdfs:comment "One normalised column value and the post type it means." ;
+	sh:closed true ;
+	sh:ignoredProperties _:c14n529 ;
+	sh:property _:c14n169 , _:c14n423 ;
+	sh:targetClass atl:ValueMapEntry .
+_:c14n0 sh:description "For replies read from a linked file: whether the post it answers was found." ;
+	sh:in _:c14n64 ;
+	sh:maxCount 1 ;
+	sh:order 21 ;
+	sh:path atl:link_status .
+_:c14n1 sh:datatype xsd:string ;
+	sh:description "What participants consented to, when consent is the basis." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:consent_scope .
+_:c14n10 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n100 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n101 sh:class atl:LinkedFileSchema ;
+	sh:description "Linked-file schemas." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:linked_file_schemas .
+_:c14n102 rdf:first rdf:type ;
+	rdf:rest _:c14n67 .
+_:c14n103 sh:datatype xsd:string ;
+	sh:description "Wikidata QID, e.g. Q10225." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:wikidata_id ;
+	sh:pattern "^Q[0-9]+$" .
+_:c14n104 rdf:first "crosswalk" ;
+	rdf:rest _:c14n331 .
+_:c14n105 sh:datatype xsd:string ;
+	sh:description "The URL slug the url_template is filled with." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 20 ;
+	sh:path atl:short_code .
+_:c14n106 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "Posts, comments and replies." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 7 ;
+	sh:path atl:posts .
+_:c14n107 sh:datatype xsd:string ;
+	sh:description "The slot or role the column went to, e.g. posted_at, observation:like, posted_in, unplaced." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:placed_as .
+_:c14n108 sh:class <http://rdfs.org/sioc/ns#UserAccount> ;
+	sh:description "The account that posted." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 3 ;
+	sh:path atl:account .
+_:c14n109 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n11 sh:datatype xsd:string ;
+	sh:description "Wikidata QID, e.g. Q10225." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:wikidata_id ;
+	sh:pattern "^Q[0-9]+$" .
+_:c14n110 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <http://schema.org/description> .
+_:c14n111 sh:datatype xsd:dateTime ;
+	sh:description "When the value was observed (collected), with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:observed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n112 sh:datatype xsd:dateTime ;
+	sh:description "When availability was checked." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 41 ;
+	sh:path atl:availability_observed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n113 sh:description "Type when nothing else says." ;
+	sh:in _:c14n592 ;
+	sh:maxCount 1 ;
+	sh:order 4 ;
+	sh:path atl:default_type .
+_:c14n114 sh:description "Base address relative URLs from this platform are resolved against." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 4 ;
+	sh:path atl:url_base .
+_:c14n115 sh:datatype xsd:dateTime ;
+	sh:description "End of the period, with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:valid_to ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n116 sh:datatype xsd:string ;
+	sh:description "Legal basis for processing, e.g. GDPR art. 6(1)(e) and art. 89." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:legal_basis .
+_:c14n117 rdf:first "mean" ;
+	rdf:rest rdf:nil .
+_:c14n118 sh:datatype xsd:string ;
+	sh:description "Exposure columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:views .
+_:c14n119 sh:class <http://schema.org/CreativeWork> ;
+	sh:description "Messages." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 8 ;
+	sh:path atl:messages .
+_:c14n12 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n120 sh:class atl:PostTypeDef ;
+	sh:description "Post formats." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 13 ;
+	sh:path atl:post_types .
+_:c14n121 sh:class atl:Poll ;
+	sh:description "The poll attached to the post." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 34 ;
+	sh:path atl:poll .
+_:c14n122 sh:class atl:ExportSchema ;
+	sh:description "The export schema that recognised the file." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:export_schema .
+_:c14n123 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "The post this one re-publishes unchanged." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 23 ;
+	sh:path atl:repost_of .
+_:c14n124 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path <http://schema.org/description> .
+_:c14n125 sh:datatype xsd:string ;
+	sh:description "A cell listing emoji with counts (👍:65 ❤️:26); each emoji becomes a reaction kind." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 37 ;
+	sh:path atl:emoji_reactions .
+_:c14n126 sh:description "What happens to rows that match nothing." ;
+	sh:in _:c14n185 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 3 ;
+	sh:path atl:orphan_policy .
+_:c14n127 sh:datatype xsd:string ;
+	sh:description "Text of the option." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:option_label .
+_:c14n128 sh:class atl:ColumnMapping ;
+	sh:description "Where each column went." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 13 ;
+	sh:path atl:column_map .
+_:c14n129 sh:class atl:BaselineSpec ;
+	sh:description "The baseline the measure compares with." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 7 ;
+	sh:path atl:baseline .
+_:c14n13 sh:datatype xsd:float ;
+	sh:description "Affective arousal, 0 calm to 1 excited." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 22 ;
+	sh:path atl:arousal .
+_:c14n130 sh:datatype xsd:string ;
+	sh:description "Wikidata QID, e.g. Q10225." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:wikidata_id ;
+	sh:pattern "^Q[0-9]+$" .
+_:c14n131 rdf:first "actor_registry" ;
+	rdf:rest _:c14n461 .
+_:c14n132 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 1 ;
+	sh:path atl:platform .
+_:c14n133 sh:description "Kind of community." ;
+	sh:in _:c14n296 ;
+	sh:maxCount 1 ;
+	sh:order 4 ;
+	sh:path atl:community_type .
+_:c14n134 sh:datatype xsd:float ;
+	sh:description "Text similarity to the message, 0–1." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 26 ;
+	sh:path atl:similarity_to_message .
+_:c14n135 sh:datatype xsd:float ;
+	sh:description "How far the comments agree in tone with the post." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 29 ;
+	sh:path atl:resonance .
+_:c14n136 sh:datatype xsd:string ;
+	sh:description "In an actor registry: the actor's name." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 30 ;
+	sh:path atl:actor_name .
+_:c14n137 sh:datatype xsd:string ;
+	sh:description "Where the statement comes from: a dataset, an expert survey, a URL." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:source .
+_:c14n138 sh:datatype xsd:integer ;
+	sh:description "Number of links in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 31 ;
+	sh:path atl:url_count .
+_:c14n139 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n14 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n140 rdf:first "ambivalent" ;
+	rdf:rest rdf:nil .
+_:c14n141 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n142 rdf:first "meaning" ;
+	rdf:rest _:c14n538 .
+_:c14n143 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n144 sh:description "What the count counts." ;
+	sh:in _:c14n352 ;
+	sh:maxCount 1 ;
+	sh:order 0 ;
+	sh:path atl:audience_kind .
+_:c14n145 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path <http://schema.org/description> .
+_:c14n146 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path <http://schema.org/description> .
+_:c14n147 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n148 sh:description "Valence of the kind." ;
+	sh:in _:c14n395 ;
+	sh:maxCount 1 ;
+	sh:order 4 ;
+	sh:path atl:reaction_valence .
+_:c14n149 sh:datatype xsd:float ;
+	sh:description "Weight, in posts, of the dataset's value in the baseline." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:shrinkage_weight .
+_:c14n15 sh:datatype xsd:string ;
+	sh:description "In an annotations file: the dimension." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 33 ;
+	sh:path atl:annotation_dimension .
+_:c14n150 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n151 rdf:first "account" ;
+	rdf:rest _:c14n72 .
+_:c14n152 sh:datatype xsd:string ;
+	sh:description "Interaction types the measure needs." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:requires .
+_:c14n153 sh:datatype xsd:string ;
+	sh:description "In an annotations file: the score." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 35 ;
+	sh:path atl:annotation_score .
+_:c14n154 sh:datatype xsd:string ;
+	sh:description "The label, as the scheme's label id." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:label .
+_:c14n155 sh:datatype xsd:string ;
+	sh:description "In an annotations file: the label." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 34 ;
+	sh:path atl:annotation_label .
+_:c14n156 sh:description "Whether the number belongs to this post or to the original it reposts or quotes." ;
+	sh:in _:c14n88 ;
+	sh:maxCount 1 ;
+	sh:order 7 ;
+	sh:path atl:counted_on .
+_:c14n157 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:id .
+_:c14n158 sh:class <http://schema.org/MediaObject> ;
+	sh:description "Media attached to the post." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 33 ;
+	sh:path atl:media .
+_:c14n159 rdf:first "fallback_name" ;
+	rdf:rest _:c14n69 .
+_:c14n16 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path <http://schema.org/description> .
+_:c14n160 sh:class atl:ProfileSlot ;
+	sh:description "The attributes of PostProfile and where each comes from." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 15 ;
+	sh:path atl:post_profile .
+_:c14n161 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path <http://schema.org/description> .
+_:c14n162 sh:class atl:ReactionKindDef ;
+	sh:description "Which kind of audience act was counted." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:reaction_kind .
+_:c14n163 sh:datatype xsd:string ;
+	sh:description "The annotated part of the text, as a check on the span." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:quoted_text .
+_:c14n164 sh:datatype xsd:string ;
+	sh:description "Media details (duration, type)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 19 ;
+	sh:path atl:media_meta .
+_:c14n165 rdf:first "channel" ;
+	rdf:rest _:c14n430 .
+_:c14n166 sh:datatype xsd:string ;
+	sh:description "Where the statement comes from: a dataset, an expert survey, a URL." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:source .
+_:c14n167 rdf:first "researcher_programme" ;
+	rdf:rest _:c14n270 .
+_:c14n168 sh:class <http://rdfs.org/sioc/ns#Forum> ;
+	sh:description "The community the post was made in." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 5 ;
+	sh:path atl:posted_in .
+_:c14n169 sh:datatype xsd:string ;
+	sh:description "Normalised value." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:token .
+_:c14n17 sh:datatype xsd:string ;
+	sh:description "BCP-47 tag." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:language ;
+	sh:pattern "^[a-zA-Z]{2,3}(-[a-zA-Z0-9]+)*$" .
+_:c14n170 rdf:first atl:gender ;
+	rdf:rest _:c14n391 .
+_:c14n171 sh:class prov:Entity ;
+	sh:description "The collection a linked file was joined to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 4 ;
+	sh:path atl:linked_to .
+_:c14n172 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path <http://schema.org/description> .
+_:c14n173 sh:datatype xsd:string ;
+	sh:description "File name as read." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:source_file .
+_:c14n174 sh:class atl:PositionAssessment ;
+	sh:description "Placements of the actor on scales." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 10 ;
+	sh:path atl:positions .
+_:c14n175 sh:datatype xsd:string ;
+	sh:description "The scraper or API the export comes from." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:tool .
+_:c14n176 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n177 sh:datatype xsd:string ;
+	sh:description "Targeting as the ad library describes it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:targeting .
+_:c14n178 sh:datatype xsd:string ;
+	sh:description "The sound or music track used (TikTok music)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 38 ;
+	sh:path atl:audio_track .
+_:c14n179 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n18 sh:datatype xsd:dateTime ;
+	sh:description "When the post was published, with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path <http://schema.org/datePublished> ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n180 sh:class atl:AudienceObservation ;
+	sh:description "Observations of the account's or community's following." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 7 ;
+	sh:path atl:audience .
+_:c14n181 sh:class atl:PollOption ;
+	sh:description "Options of the poll." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 0 ;
+	sh:path atl:options .
+_:c14n182 sh:datatype xsd:string ;
+	sh:description "The platform's own word or the export's column name: like, digg, favourite, upvote." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:native_name .
+_:c14n183 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n184 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n185 rdf:first "keep_flagged" ;
+	rdf:rest _:c14n193 .
+_:c14n186 sh:class <http://rdfs.org/sioc/ns#UserAccount> ;
+	sh:description "Accounts the actor operates." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 7 ;
+	sh:path atl:accounts .
+_:c14n187 sh:class <http://rdfs.org/sioc/ns#Forum> ;
+	sh:description "Communities." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 6 ;
+	sh:path atl:communities .
+_:c14n188 sh:datatype xsd:string ;
+	sh:description "Normalised column name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:column .
+_:c14n189 sh:class skos:Concept ;
+	sh:description "Labels of the scheme." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 7 ;
+	sh:path atl:labels .
+_:c14n19 sh:description "Group of the attribute." ;
+	sh:in _:c14n357 ;
+	sh:maxCount 1 ;
+	sh:order 3 ;
+	sh:path atl:group .
+_:c14n190 sh:datatype xsd:date ;
+	sh:description "Date of the assessment." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:assessed_on .
+_:c14n191 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n192 rdf:first "media" ;
+	rdf:rest rdf:nil .
+_:c14n193 rdf:first "drop_counted" ;
+	rdf:rest rdf:nil .
+_:c14n194 sh:datatype xsd:string ;
+	sh:description "Hashtag list." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 17 ;
+	sh:path atl:hashtag_list .
+_:c14n195 sh:class atl:ContentRule ;
+	sh:description "Rules that guess a column's role from its values." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 5 ;
+	sh:path atl:content_rules .
+_:c14n196 sh:datatype xsd:date ;
+	sh:description "First day." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:start_date .
+_:c14n197 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n198 sh:datatype xsd:string ;
+	sh:description "The id of the post or comment this one answers, as the export gives it; kept when that post is not in the corpus." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 20 ;
+	sh:path atl:in_reply_to_native_id .
+_:c14n199 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n2 sh:class atl:MetricObservation ;
+	sh:description "Counts observed on the post." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 43 ;
+	sh:path atl:observations .
+_:c14n20 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n200 sh:datatype xsd:date ;
+	sh:description "Until when the actor ran the account." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path atl:operated_until .
+_:c14n201 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n202 sh:datatype xsd:string ;
+	sh:description "The account's handle (username, screen name, page name)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:handle .
+_:c14n203 sh:datatype xsd:boolean ;
+	sh:description "True when an export without an author column holds one account's posts (a channel export): one inferred account stands for the file." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 12 ;
+	sh:path atl:account_from_file .
+_:c14n204 sh:datatype xsd:string ;
+	sh:description "Name in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:name_es .
+_:c14n205 sh:class atl:Actor ;
+	sh:description "Who the post is about, when the annotation has an object (an attack, an endorsement)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 6 ;
+	sh:path atl:target .
+_:c14n206 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path <http://schema.org/description> .
+_:c14n207 rdf:first "median" ;
+	rdf:rest _:c14n117 .
+_:c14n208 sh:datatype xsd:string ;
+	sh:description "ISO 3166-1 alpha-2." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:country ;
+	sh:pattern "^[A-Z]{2}$" .
+_:c14n209 sh:datatype xsd:string ;
+	sh:description "The post's title, where the platform has one (Reddit, YouTube)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path <http://schema.org/headline> .
+_:c14n21 sh:class <http://www.popoloproject.com/ns#Membership> ;
+	sh:description "Dated memberships of the actor." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 9 ;
+	sh:path atl:memberships .
+_:c14n210 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n211 sh:description "What the annotation is about." ;
+	sh:in _:c14n657 ;
+	sh:maxCount 1 ;
+	sh:order 3 ;
+	sh:path atl:dimension .
+_:c14n212 rdf:first "public_collection" ;
+	rdf:rest _:c14n167 .
+_:c14n213 sh:datatype xsd:integer ;
+	sh:description "Rows of a linked file that matched nothing." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:orphans .
+_:c14n214 sh:datatype xsd:string ;
+	sh:description "The scraper or API the export comes from." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:tool .
+_:c14n215 sh:class atl:ValueMapEntry ;
+	sh:description "Values and the types they mean." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 2 ;
+	sh:path atl:value_map .
+_:c14n216 sh:description "Whether the post is original, a reply, a repost or a quote." ;
+	sh:in _:c14n686 ;
+	sh:maxCount 1 ;
+	sh:order 8 ;
+	sh:path atl:post_kind .
+_:c14n217 sh:datatype xsd:string ;
+	sh:description "Normalised column name." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:column .
+_:c14n218 sh:description "The post's format." ;
+	sh:in _:c14n620 ;
+	sh:maxCount 1 ;
+	sh:order 7 ;
+	sh:path atl:post_type .
+_:c14n219 sh:datatype xsd:date ;
+	sh:description "Date the value was produced." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:produced_on .
+_:c14n22 sh:datatype xsd:string ;
+	sh:description "Normalised column names that identify this export on their own." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:signature_strong .
+_:c14n220 sh:class atl:ReactionValenceColumns ;
+	sh:description "Valence of typed reaction columns." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 7 ;
+	sh:path atl:reaction_valence_columns .
+_:c14n221 sh:datatype xsd:integer ;
+	sh:description "Number of mentions in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 30 ;
+	sh:path atl:mention_count .
+_:c14n222 sh:datatype xsd:float ;
+	sh:description "The producer's confidence, 0–1." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:confidence .
+_:c14n223 sh:datatype xsd:float ;
+	sh:description "log2 of engagement over the account's baseline." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 17 ;
+	sh:path atl:overperformance .
+_:c14n224 sh:datatype xsd:string ;
+	sh:description "The coder, script or dictionary that produced the value." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:agent .
+_:c14n225 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n226 sh:datatype xsd:dateTime ;
+	sh:description "When the data were collected, with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:collected_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n227 sh:datatype xsd:string ;
+	sh:description "Normalised column names that identify this export on their own." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:signature_strong .
+_:c14n228 sh:description "Which of the canonical interaction types the act belongs to." ;
+	sh:in _:c14n673 ;
+	sh:maxCount 1 ;
+	sh:order 3 ;
+	sh:path atl:interaction_type .
+_:c14n229 sh:datatype xsd:string ;
+	sh:description "BCP-47 tag." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 11 ;
+	sh:path atl:language ;
+	sh:pattern "^[a-zA-Z]{2,3}(-[a-zA-Z0-9]+)*$" .
+_:c14n23 sh:datatype xsd:string ;
+	sh:description "Column roles, derived variable names or candidate column names, tried in order." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:sources .
+_:c14n230 rdf:first "json_flatten" ;
+	rdf:rest _:c14n326 .
+_:c14n231 sh:datatype xsd:string ;
+	sh:description "Wikidata QID, e.g. Q10225." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:wikidata_id ;
+	sh:pattern "^Q[0-9]+$" .
+_:c14n232 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path <http://schema.org/description> .
+_:c14n233 sh:datatype xsd:string ;
+	sh:description "Indexing time." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 21 ;
+	sh:path atl:indexed .
+_:c14n234 sh:datatype xsd:string ;
+	sh:description "The role the column gets (time, text, author, url, post_id, emoji_reactions, a count)." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:role_name .
+_:c14n235 sh:description "Base address relative URLs from this platform are resolved against." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 9 ;
+	sh:path atl:url_base .
+_:c14n236 sh:datatype xsd:string ;
+	sh:description "Longer text accompanying the main text (a video description, a Reddit self-text under a title)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:body .
+_:c14n237 sh:datatype xsd:string ;
+	sh:description "The measure's formula, in words and symbols." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:formula .
+_:c14n238 sh:datatype xsd:string ;
+	sh:description "Normalised column names that hold the kind." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:column_tokens .
+_:c14n239 sh:datatype xsd:string ;
+	sh:description "In an annotations file: who coded." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 36 ;
+	sh:path atl:coder .
+_:c14n24 sh:datatype xsd:string ;
+	sh:description "The export's own interaction total, kept as a cross-check." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 25 ;
+	sh:path atl:declared_total .
+_:c14n240 sh:class atl:ReactionKindDef ;
+	sh:description "Reaction kinds (in a corpus: kinds added for it, such as one per emoji)." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 13 ;
+	sh:path atl:reaction_kinds .
+_:c14n241 sh:datatype xsd:string ;
+	sh:description "Where a missing attribute is added: text analysis, topics, functions, responses, actor registry." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:add_via .
+_:c14n242 sh:description "Type of a post whose text column is empty (on Reddit, a link post)." ;
+	sh:in _:c14n648 ;
+	sh:maxCount 1 ;
+	sh:order 6 ;
+	sh:path atl:empty_text_type .
+_:c14n243 sh:datatype xsd:string ;
+	sh:description "Conversation columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:conversation .
+_:c14n244 sh:datatype xsd:string ;
+	sh:description "In an actor registry: party." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 31 ;
+	sh:path atl:party_name .
+_:c14n245 sh:datatype xsd:string ;
+	sh:description "In a linked file: the address of the post a row belongs to." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 27 ;
+	sh:path atl:post_url .
+_:c14n246 sh:datatype xsd:string ;
+	sh:description "In a comments file: the comment's own id." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 28 ;
+	sh:path atl:comment_id .
+_:c14n247 sh:datatype xsd:integer ;
+	sh:description "Number of emoji in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 32 ;
+	sh:path atl:emoji_count .
+_:c14n248 sh:datatype xsd:dateTime ;
+	sh:description "When the value was observed (collected), with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:observed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n249 sh:datatype xsd:dateTime ;
+	sh:description "When the value was observed (collected), with time zone." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:observed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n25 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n250 sh:datatype xsd:float ;
+	sh:description "Percentile rank of engagement in the dataset." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 100 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 18 ;
+	sh:path atl:engagement_percentile .
+_:c14n251 sh:class atl:ReactionKindDef ;
+	sh:description "Reaction kinds (in a corpus: kinds added for it, such as one per emoji)." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 11 ;
+	sh:path atl:reaction_kinds .
+_:c14n252 sh:description "Who can read the community's posts." ;
+	sh:in _:c14n530 ;
+	sh:maxCount 1 ;
+	sh:order 5 ;
+	sh:path atl:visibility .
+_:c14n253 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n254 sh:datatype xsd:integer ;
+	sh:description "A non-negative count." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:count .
+_:c14n255 sh:datatype xsd:integer ;
+	sh:description "Posts (or annotations, accounts) written from it." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path atl:records_written .
+_:c14n256 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n257 rdf:first "document" ;
+	rdf:rest rdf:nil .
+_:c14n258 rdf:first "data_donation" ;
+	rdf:rest _:c14n721 .
+_:c14n259 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n26 sh:datatype xsd:string ;
+	sh:description "The source's label for the value." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:value_label .
+_:c14n260 sh:datatype xsd:string ;
+	sh:description "Secondary text (description, self-text)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 11 ;
+	sh:path atl:secondary_text .
+_:c14n261 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:platform .
+_:c14n262 sh:datatype xsd:string ;
+	sh:description "Version of the producer." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:version .
+_:c14n263 rdf:first "page_likes" ;
+	rdf:rest _:c14n434 .
+_:c14n264 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n265 sh:datatype xsd:integer ;
+	sh:description "A non-negative count." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:count .
+_:c14n266 sh:datatype xsd:string ;
+	sh:description "IANA zone applied to zone-less times; none when every time had an offset." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 11 ;
+	sh:path atl:time_zone_assumed .
+_:c14n267 sh:datatype xsd:string ;
+	sh:description "Prefixes removed from keys before matching." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:strip_prefixes .
+_:c14n268 sh:class atl:Actor ;
+	sh:description "The actor who is a member." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:member .
+_:c14n269 sh:class atl:Platform ;
+	sh:description "Platforms that offer this kind." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 7 ;
+	sh:path atl:offered_on .
+_:c14n27 sh:datatype xsd:string ;
+	sh:description "The platform's own id for the record, exactly as the export gives it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:native_id .
+_:c14n270 rdf:first "member_consent" ;
+	rdf:rest _:c14n258 .
+_:c14n271 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n272 sh:datatype xsd:integer ;
+	sh:description "Year of birth." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:birth_year .
+_:c14n273 sh:class <http://www.w3.org/ns/oa#Annotation> ;
+	sh:description "Annotations of posts." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 12 ;
+	sh:path atl:annotations .
+_:c14n274 rdf:first "url" ;
+	rdf:rest _:c14n339 .
+_:c14n275 sh:datatype xsd:string ;
+	sh:description "The message's text as first composed." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:canonical_text .
+_:c14n276 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n277 sh:class atl:AccountName ;
+	sh:description "Handles and display names the account has used, with dates." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 5 ;
+	sh:path atl:names .
+_:c14n278 sh:datatype xsd:dateTime ;
+	sh:description "When the ad stopped running." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:ended_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n279 sh:class dcterms:RightsStatement ;
+	sh:description "The terms on which the data were obtained." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 3 ;
+	sh:path atl:data_access .
+_:c14n28 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <http://schema.org/description> .
+_:c14n280 sh:datatype xsd:integer ;
+	sh:description "Year the organization was dissolved." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:dissolved_year .
+_:c14n281 sh:description "Kind of producer." ;
+	sh:in _:c14n712 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 3 ;
+	sh:path atl:method .
+_:c14n282 sh:datatype xsd:string ;
+	sh:description "Name in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:name_es .
+_:c14n283 sh:datatype xsd:float ;
+	sh:description "Share of non-empty values that must match." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:min_share .
+_:c14n284 sh:datatype xsd:string ;
+	sh:description "Description in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:description_es .
+_:c14n285 sh:datatype xsd:string ;
+	sh:description "The platform's own id for the record, exactly as the export gives it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:native_id .
+_:c14n286 sh:class atl:ReactionKindDef ;
+	sh:description "Which kind of audience act was counted." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:reaction_kind .
+_:c14n287 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:id .
+_:c14n288 sh:datatype xsd:string ;
+	sh:description "The platform's own category." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 23 ;
+	sh:path atl:category .
+_:c14n289 sh:datatype xsd:string ;
+	sh:description "Id of the reposted post." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 16 ;
+	sh:path atl:repost_of_id .
+_:c14n29 sh:datatype xsd:string ;
+	sh:description "Description in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path atl:description_es .
+_:c14n290 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:platform .
+_:c14n291 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path <http://schema.org/name> .
+_:c14n292 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path <http://schema.org/description> .
+_:c14n293 sh:datatype xsd:string ;
+	sh:description "Definition in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path skos:definition .
+_:c14n294 sh:datatype xsd:integer ;
+	sh:description "A non-negative count." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:count .
+_:c14n295 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 1 ;
+	sh:path atl:platform .
+_:c14n296 rdf:first "subreddit" ;
+	rdf:rest _:c14n406 .
+_:c14n297 sh:description "How the kind is measured." ;
+	sh:in _:c14n343 ;
+	sh:maxCount 1 ;
+	sh:order 5 ;
+	sh:path atl:measure_type .
+_:c14n298 sh:datatype xsd:string ;
+	sh:description "The account's handle (username, screen name, page name)." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:handle .
+_:c14n299 sh:description "Which of the canonical interaction types the act belongs to." ;
+	sh:in _:c14n677 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 0 ;
+	sh:path atl:interaction_type .
+_:c14n3 rdf:first "exposure" ;
+	rdf:rest _:c14n42 .
+_:c14n30 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n300 sh:class <http://schema.org/CreativeWork> ;
+	sh:description "The message this post is an appearance of." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 25 ;
+	sh:path atl:instantiates .
+_:c14n301 sh:datatype xsd:date ;
+	sh:description "First day." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:start_date .
+_:c14n302 sh:datatype xsd:string ;
+	sh:description "Name in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:name_es .
+_:c14n303 sh:datatype xsd:string ;
+	sh:description "A content identifier for this state of the post (Bluesky CID)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:content_hash .
+_:c14n304 sh:datatype xsd:integer ;
+	sh:description "Year the organization was founded." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:founded_year .
+_:c14n305 sh:datatype xsd:float ;
+	sh:description "The placement, on the scale's own units." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:position_value .
+_:c14n306 sh:datatype xsd:string ;
+	sh:description "Model name, when the producer is a model." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:model .
+_:c14n307 sh:datatype xsd:integer ;
+	sh:description "Number of hashtags in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 11 ;
+	sh:path atl:hashtag_count .
+_:c14n308 sh:datatype xsd:string ;
+	sh:description "Hashtags as the export lists them, without #." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 15 ;
+	sh:path atl:hashtags .
+_:c14n309 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n31 sh:datatype xsd:integer ;
+	sh:description "Rows in the file." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:rows_read .
+_:c14n310 sh:datatype xsd:string ;
+	sh:description "Prefixes removed from ids before they are used (t3_, t1_)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 11 ;
+	sh:path atl:id_strip_prefixes .
+_:c14n311 rdf:first "post_type_rule" ;
+	rdf:rest _:c14n159 .
+_:c14n312 sh:datatype xsd:boolean ;
+	sh:description "Whether the statistic is taken on log(1+x)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:log_scale .
+_:c14n313 sh:class atl:AdInfo ;
+	sh:description "Ad library information when the post ran as an ad." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 35 ;
+	sh:path atl:ad_info .
+_:c14n314 sh:class prov:Activity ;
+	sh:description "The run the annotation belongs to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 11 ;
+	sh:path atl:coding_run .
+_:c14n315 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n316 sh:description "Kind of organization." ;
+	sh:in _:c14n706 ;
+	sh:maxCount 1 ;
+	sh:order 2 ;
+	sh:path atl:org_type .
+_:c14n317 sh:datatype xsd:string ;
+	sh:description "Main text." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:main_text .
+_:c14n318 sh:datatype xsd:string ;
+	sh:description "Phrases (regular expressions, accent-free, lower case) that signal the label in English." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:cues_en .
+_:c14n319 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n32 sh:datatype xsd:integer ;
+	sh:description "Number of words in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:word_count .
+_:c14n320 sh:class atl:PostTypeRule ;
+	sh:description "How each platform's export tells a post's format." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 14 ;
+	sh:path atl:post_type_rules .
+_:c14n321 sh:datatype xsd:integer ;
+	sh:description "Days before the post that count; none means all of the account's posts." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:window_days .
+_:c14n322 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "The post or comment this one answers." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 19 ;
+	sh:path atl:in_reply_to .
+_:c14n323 rdf:first "negative" ;
+	rdf:rest _:c14n140 .
+_:c14n324 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "The post whose export row carried this observation." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 3 ;
+	sh:path atl:observed_with .
+_:c14n325 sh:description "Absolute address of the post." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 4 ;
+	sh:path atl:url ;
+	sh:pattern "^https?://\\S+$" .
+_:c14n326 rdf:first "unplaced" ;
+	rdf:rest rdf:nil .
+_:c14n327 rdf:first "reactions" ;
+	rdf:rest _:c14n93 .
+_:c14n328 sh:datatype xsd:date ;
+	sh:description "Since when the actor runs the account." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:operated_from .
+_:c14n329 sh:class atl:PostVersion ;
+	sh:description "Observed states of the post's text." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 39 ;
+	sh:path atl:versions .
+_:c14n33 sh:datatype xsd:string ;
+	sh:description "The post's main text." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path <http://schema.org/text> .
+_:c14n330 sh:datatype xsd:string ;
+	sh:description "Title." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:headline .
+_:c14n331 rdf:first "reaction_columns" ;
+	rdf:rest _:c14n311 .
+_:c14n332 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n333 sh:description "Kind of media." ;
+	sh:in _:c14n50 ;
+	sh:maxCount 1 ;
+	sh:order 1 ;
+	sh:path atl:media_type .
+_:c14n334 sh:description "How the data were obtained." ;
+	sh:in _:c14n212 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 0 ;
+	sh:path atl:access_type .
+_:c14n335 sh:class atl:PositionAssessment ;
+	sh:description "Placements of the actor on scales." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 6 ;
+	sh:path atl:positions .
+_:c14n336 sh:datatype xsd:date ;
+	sh:description "Date by which the data must be deleted." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:retention_until .
+_:c14n337 sh:datatype xsd:string ;
+	sh:description "The scraper or API the export comes from." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:tool .
+_:c14n338 sh:description "Whether the post is original, a reply, a repost or a quote." ;
+	sh:in _:c14n682 ;
+	sh:maxCount 1 ;
+	sh:order 18 ;
+	sh:path atl:post_kind .
+_:c14n339 rdf:first "handle" ;
+	rdf:rest rdf:nil .
+_:c14n34 sh:description "Which posts form the baseline." ;
+	sh:in _:c14n151 ;
+	sh:maxCount 1 ;
+	sh:order 2 ;
+	sh:path atl:baseline_scope .
+_:c14n340 rdf:first atl:parent_organization ;
+	rdf:rest _:c14n90 .
+_:c14n341 sh:datatype xsd:integer ;
+	sh:description "The export's own total of interactions, kept to cross-check the sum of the observations." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 42 ;
+	sh:path atl:declared_engagement_total .
+_:c14n342 sh:datatype xsd:string ;
+	sh:description "Flag marking ads." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 24 ;
+	sh:path atl:ad_flag .
+_:c14n343 rdf:first "count" ;
+	rdf:rest _:c14n4 .
+_:c14n344 sh:datatype xsd:integer ;
+	sh:description "Highest number of simultaneous viewers of a live broadcast." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 37 ;
+	sh:path atl:live_viewers_peak .
+_:c14n345 sh:datatype xsd:float ;
+	sh:description "Highest value on the scale." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:scale_max .
+_:c14n346 sh:datatype xsd:float ;
+	sh:description "Sentiment, −1 to 1." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive -1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 20 ;
+	sh:path atl:sentiment_score .
+_:c14n347 sh:class <http://rdfs.org/sioc/ns#UserAccount> ;
+	sh:description "Accounts in the corpus." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 5 ;
+	sh:path atl:accounts .
+_:c14n348 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n349 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n35 sh:datatype xsd:dateTime ;
+	sh:description "When the value was observed (collected), with time zone." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:observed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n350 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n351 sh:datatype xsd:string ;
+	sh:description "Normalised column names that support the identification." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:signature_weak .
+_:c14n352 rdf:first "followers" ;
+	rdf:rest _:c14n263 .
+_:c14n353 sh:datatype xsd:string ;
+	sh:description "The platform's own id for the record, exactly as the export gives it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:native_id .
+_:c14n354 sh:description "Ways of matching, tried in order." ;
+	sh:in _:c14n365 ;
+	sh:minCount 1 ;
+	sh:order 1 ;
+	sh:path atl:match_order .
+_:c14n355 sh:class atl:ComparableMeasure ;
+	sh:description "The measure the baseline is computed on." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:of_measure .
+_:c14n356 sh:datatype xsd:float ;
+	sh:description "Duration of audio or video." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:duration_seconds .
+_:c14n357 rdf:first "identity" ;
+	rdf:rest _:c14n418 .
+_:c14n358 sh:datatype xsd:string ;
+	sh:description "Regular expression the values must match." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:value_pattern .
+_:c14n359 sh:datatype xsd:string ;
+	sh:description "What a reaction, a share and a view mean on this platform, in words." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:interaction_semantics .
+_:c14n36 sh:datatype xsd:string ;
+	sh:description "The post's native id." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:post_id .
+_:c14n360 sh:datatype xsd:string ;
+	sh:description "Positive reaction columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:positive .
+_:c14n361 sh:datatype xsd:string ;
+	sh:description "Ambivalent reaction columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:ambivalent .
+_:c14n362 sh:class atl:InteractionColumns ;
+	sh:description "Tokens for each interaction type." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 6 ;
+	sh:path atl:interaction_columns .
+_:c14n363 sh:datatype xsd:float ;
+	sh:description "Lowest value on the scale." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:scale_min .
+_:c14n364 sh:datatype xsd:boolean ;
+	sh:description "Whether the export marks the post as an ad." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 36 ;
+	sh:path atl:is_ad .
+_:c14n365 rdf:first "exact_id" ;
+	rdf:rest _:c14n384 .
+_:c14n366 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n367 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n368 sh:datatype xsd:string ;
+	sh:description "The same for Spanish." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:cues_es .
+_:c14n369 sh:datatype xsd:float ;
+	sh:description "The producer's confidence, 0–1." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:confidence .
+_:c14n37 sh:datatype xsd:string ;
+	sh:description "Topic label." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 19 ;
+	sh:path atl:topic .
+_:c14n370 rdf:first "column" ;
+	rdf:rest _:c14n439 .
+_:c14n371 sh:datatype xsd:boolean ;
+	sh:description "Whether the platform marks the account as verified." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path atl:verified .
+_:c14n372 sh:class atl:RoleColumns ;
+	sh:description "Tokens for each role." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 5 ;
+	sh:path atl:role_columns .
+_:c14n373 sh:class atl:Actor ;
+	sh:description "Actors." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 9 ;
+	sh:path atl:actors .
+_:c14n374 sh:class atl:Actor ;
+	sh:description "The actor the statement is about." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:actor .
+_:c14n375 rdf:first "registry" ;
+	rdf:rest rdf:nil .
+_:c14n376 rdf:first atl:founded_year ;
+	rdf:rest _:c14n170 .
+_:c14n377 sh:datatype xsd:integer ;
+	sh:description "Number of emoji in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 14 ;
+	sh:path atl:emoji_count .
+_:c14n378 sh:class atl:ReactionCount ;
+	sh:description "Counts per reaction kind." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 15 ;
+	sh:path atl:reactions .
+_:c14n379 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n38 sh:datatype xsd:string ;
+	sh:description "Model name, when the producer is a model." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:model .
+_:c14n380 sh:datatype xsd:string ;
+	sh:description "Who paid for the ad, as the library says." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:funded_by .
+_:c14n381 sh:datatype xsd:string ;
+	sh:description "The platform's own word or the export's column name: like, digg, favourite, upvote." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:native_name .
+_:c14n382 rdf:first "available" ;
+	rdf:rest _:c14n543 .
+_:c14n383 sh:datatype xsd:date ;
+	sh:description "Last day." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:end_date .
+_:c14n384 rdf:first "url_tail" ;
+	rdf:rest _:c14n274 .
+_:c14n385 sh:class prov:Activity ;
+	sh:description "How the annotation was produced." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 12 ;
+	sh:path atl:provenance .
+_:c14n386 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n387 sh:class skos:ConceptScheme ;
+	sh:description "The coding scheme the label comes from." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:scheme .
+_:c14n388 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id ;
+	sh:pattern "^[a-z0-9_]+:post/[^\\s]+$" .
+_:c14n389 sh:datatype xsd:string ;
+	sh:description "Normalised column names that support the identification." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:signature_weak .
+_:c14n39 sh:class atl:InteractionColumns ;
+	sh:description "Tokens for each interaction type." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 7 ;
+	sh:path atl:interaction_columns .
+_:c14n390 sh:datatype xsd:string ;
+	sh:description "Address of attached media." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 18 ;
+	sh:path atl:media_link .
+_:c14n391 rdf:first atl:org_type ;
+	rdf:rest _:c14n340 .
+_:c14n392 sh:datatype xsd:string ;
+	sh:description "The coder, script or dictionary that produced the value." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:agent .
+_:c14n393 sh:datatype xsd:float ;
+	sh:description "A numeric value; sentiment scores are between −1 and 1." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:score .
+_:c14n394 sh:datatype xsd:string ;
+	sh:description "The account's handle or page name as the export gives it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:account_handle .
+_:c14n395 rdf:first "positive" ;
+	rdf:rest _:c14n323 .
+_:c14n396 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:platform .
+_:c14n397 sh:datatype xsd:string ;
+	sh:description "Id of the thread's opening post (Twitter conversation_id)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 14 ;
+	sh:path atl:thread_id .
+_:c14n398 sh:datatype xsd:dateTime ;
+	sh:description "When the message was first seen anywhere." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:first_seen ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n399 sh:class atl:Scale ;
+	sh:description "The scale of the placement." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 1 ;
+	sh:path atl:scale .
+_:c14n4 rdf:first "net_count" ;
+	rdf:rest _:c14n472 .
+_:c14n40 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n400 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n401 sh:datatype xsd:string ;
+	sh:description "Audience-size columns (followers, fans, subscribers, members); read as AudienceObservation, never as a count on the post." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:followers .
+_:c14n402 sh:description "How the placement was found." ;
+	sh:in _:c14n104 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 2 ;
+	sh:path atl:route .
+_:c14n403 sh:description "Kind of actor behind the account." ;
+	sh:in _:c14n697 ;
+	sh:maxCount 1 ;
+	sh:order 27 ;
+	sh:path atl:actor_type .
+_:c14n404 sh:datatype xsd:string ;
+	sh:description "Version of the producer." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:version .
+_:c14n405 sh:datatype xsd:dateTime ;
+	sh:description "When the ad started running." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:started_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n406 rdf:first "group" ;
+	rdf:rest _:c14n165 .
+_:c14n407 sh:class prov:Entity ;
+	sh:description "The files the corpus was read from." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 4 ;
+	sh:path atl:collections .
+_:c14n408 sh:datatype xsd:string ;
+	sh:description "The account's native id (Bluesky DID, Telegram from_id)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path atl:account_id .
+_:c14n409 sh:datatype xsd:string ;
+	sh:description "The work the scheme comes from." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:reference .
+_:c14n41 sh:class atl:Platform ;
+	sh:description "Platforms." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:platforms .
+_:c14n410 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path <http://schema.org/description> .
+_:c14n411 sh:datatype xsd:string ;
+	sh:description "Alternative text." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:alt_text .
+_:c14n412 sh:datatype xsd:string ;
+	sh:description "Where the statement comes from: a dataset, an expert survey, a URL." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:source .
+_:c14n413 sh:description "The post's format." ;
+	sh:in _:c14n570 ;
+	sh:maxCount 1 ;
+	sh:order 1 ;
+	sh:path atl:post_type .
+_:c14n414 sh:class atl:RoleColumns ;
+	sh:description "Regular expressions on the normalised column name for roles, used for unknown files." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 4 ;
+	sh:path atl:fallback_role_patterns .
+_:c14n415 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id ;
+	sh:pattern "^[a-z0-9_]+:account/[^\\s]+$" .
+_:c14n416 sh:datatype xsd:string ;
+	sh:description "Columns the app sums as engagement." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:engagement .
+_:c14n417 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n418 rdf:first "content" ;
+	rdf:rest _:c14n327 .
+_:c14n419 sh:datatype xsd:string ;
+	sh:description "In an actor registry: the actor's id (Wikidata QID)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 29 ;
+	sh:path atl:actor_id .
+_:c14n42 rdf:first "audience" ;
+	rdf:rest rdf:nil .
+_:c14n420 sh:description "What the annotation is about." ;
+	sh:in _:c14n665 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 1 ;
+	sh:path atl:dimension .
+_:c14n421 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n422 sh:class atl:ExportSchema ;
+	sh:description "Export schemas." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 1 ;
+	sh:path atl:export_schemas .
+_:c14n423 sh:description "The post's format." ;
+	sh:in _:c14n606 ;
+	sh:maxCount 1 ;
+	sh:order 1 ;
+	sh:path atl:post_type .
+_:c14n424 sh:datatype xsd:integer ;
+	sh:description "Votes for the option." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:votes .
+_:c14n425 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n426 sh:datatype xsd:string ;
+	sh:description "The role whose column holds the key (post_id, post_url, author)." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:key_role .
+_:c14n427 sh:datatype xsd:string ;
+	sh:description "Name in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:name_es .
+_:c14n428 sh:datatype xsd:integer ;
+	sh:description "Number of hashtags in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 29 ;
+	sh:path atl:hashtag_count .
+_:c14n429 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n43 sh:class atl:InteractionColumns ;
+	sh:description "Regular expressions on the normalised column name, used when no platform token matches." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 3 ;
+	sh:path atl:fallback_patterns .
+_:c14n430 rdf:first "server" ;
+	rdf:rest _:c14n493 .
+_:c14n431 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <http://schema.org/name> .
+_:c14n432 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n433 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n434 rdf:first "members" ;
+	rdf:rest rdf:nil .
+_:c14n435 sh:class atl:Scale ;
+	sh:description "Scales actors are placed on." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 8 ;
+	sh:path atl:scales .
+_:c14n436 sh:class atl:ReactionKindDef ;
+	sh:description "Which kind of audience act was counted." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 1 ;
+	sh:path atl:reaction_kind .
+_:c14n437 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n438 sh:datatype xsd:float ;
+	sh:description "A share between 0 and 1 (Reddit upvote ratio)." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:ratio .
+_:c14n439 rdf:first "derived" ;
+	rdf:rest _:c14n92 .
+_:c14n44 sh:class <http://rdfs.org/sioc/ns#UserAccount> ;
+	sh:description "Accounts the actor operates." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 10 ;
+	sh:path atl:accounts .
+_:c14n440 sh:class <http://rdfs.org/sioc/ns#UserAccount> ;
+	sh:description "Further accounts credited as authors (Instagram collabs)." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 4 ;
+	sh:path atl:co_authors .
+_:c14n441 sh:datatype xsd:string ;
+	sh:description "Content identifier." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 22 ;
+	sh:path atl:cid .
+_:c14n442 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n443 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n444 sh:datatype xsd:string ;
+	sh:description "The community the post was made in (subreddit, group, channel)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path atl:community .
+_:c14n445 sh:datatype xsd:string ;
+	sh:description "Id of the post or comment answered." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 13 ;
+	sh:path atl:parent_id .
+_:c14n446 sh:datatype xsd:boolean ;
+	sh:description "Whether a link in a text-only post makes it a link post." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:url_means_link .
+_:c14n447 sh:datatype xsd:string ;
+	sh:description "Exposure columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:exposure .
+_:c14n448 sh:datatype xsd:string ;
+	sh:description "Labels of other schemes this one corresponds to, as scheme:label." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:maps_to .
+_:c14n449 sh:description "What the linked file holds." ;
+	sh:in _:c14n505 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 1 ;
+	sh:path atl:file_kind .
+_:c14n45 sh:class <http://schema.org/Event> ;
+	sh:description "The event the post is about." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 7 ;
+	sh:path atl:about_event .
+_:c14n450 sh:datatype xsd:integer ;
+	sh:description "Number of words in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 28 ;
+	sh:path atl:word_count .
+_:c14n451 sh:datatype xsd:dateTime ;
+	sh:description "When the poll closes." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:closes_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n452 sh:datatype xsd:string ;
+	sh:description "Kind of event." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:event_type .
+_:c14n453 sh:datatype xsd:string ;
+	sh:description "The platform's own category for the post (YouTube categoryId)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 14 ;
+	sh:path atl:platform_category .
+_:c14n454 sh:datatype xsd:string ;
+	sh:description "Description in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:description_es .
+_:c14n455 sh:datatype xsd:dateTime ;
+	sh:description "When the platform indexed the post (Bluesky indexedAt)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:indexed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n456 sh:datatype xsd:string ;
+	sh:description "The emoji, for kinds that are one emoji." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:emoji .
+_:c14n457 sh:class dcterms:RightsStatement ;
+	sh:description "The terms on which the data were obtained." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 8 ;
+	sh:path atl:data_access .
+_:c14n458 sh:class atl:FlagEntry ;
+	sh:description "Flag columns and the types they mean." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 3 ;
+	sh:path atl:flag_columns .
+_:c14n459 sh:datatype xsd:boolean ;
+	sh:description "True when the export had no author column and the account stands for the file's source (a channel export, a page export)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:inferred .
+_:c14n46 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n460 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:platform .
+_:c14n461 rdf:first "annotations" ;
+	rdf:rest _:c14n192 .
+_:c14n462 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n463 sh:datatype xsd:date ;
+	sh:description "Date the value was produced." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:produced_on .
+_:c14n464 rdf:first "private" ;
+	rdf:rest rdf:nil .
+_:c14n465 sh:datatype xsd:date ;
+	sh:description "Last day." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:end_date .
+_:c14n466 sh:datatype xsd:dateTime ;
+	sh:description "When the value was observed (collected), with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:observed_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n467 sh:datatype xsd:string ;
+	sh:description "Label in the communicative-purpose scheme." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 24 ;
+	sh:path atl:function_purpose .
+_:c14n468 sh:datatype xsd:float ;
+	sh:description "Affective valence, 0 unpleasant to 1 pleasant." ;
+	sh:maxCount 1 ;
+	sh:maxInclusive 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 21 ;
+	sh:path atl:valence .
+_:c14n469 sh:class atl:ReactionColumns ;
+	sh:description "Which column names hold each reaction kind." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 12 ;
+	sh:path atl:reaction_columns .
+_:c14n47 sh:datatype xsd:float ;
+	sh:description "Lower bound, inclusive." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:lower .
+_:c14n470 sh:datatype xsd:string ;
+	sh:description "Role within the organization." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:membership_role .
+_:c14n471 sh:class <http://schema.org/Event> ;
+	sh:description "Events." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 10 ;
+	sh:path atl:events .
+_:c14n472 rdf:first "ratio" ;
+	rdf:rest rdf:nil .
+_:c14n473 sh:datatype xsd:string ;
+	sh:description "Account handle or name." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:author .
+_:c14n474 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n475 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n476 sh:datatype xsd:dateTime ;
+	sh:description "When the post was published, with time zone." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path <http://schema.org/datePublished> ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n477 sh:description "Absolute address of the post." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 12 ;
+	sh:path atl:url ;
+	sh:pattern "^https?://\\S+$" .
+_:c14n478 sh:class atl:NumericRange ;
+	sh:description "Impressions, usually a range." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 3 ;
+	sh:path atl:impressions .
+_:c14n479 sh:description "Where the attribute's value comes from." ;
+	sh:in _:c14n94 ;
+	sh:maxCount 1 ;
+	sh:order 4 ;
+	sh:path atl:source_kind .
+_:c14n48 sh:datatype xsd:string ;
+	sh:description "Label in Benoit's functional scheme." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 25 ;
+	sh:path atl:function_benoit .
+_:c14n480 sh:description "Kind of producer." ;
+	sh:in _:c14n718 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 0 ;
+	sh:path atl:method .
+_:c14n481 sh:datatype xsd:string ;
+	sh:description "Amplification columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:amplification .
+_:c14n482 sh:datatype xsd:string ;
+	sh:description "Where the statement comes from: a dataset, an expert survey, a URL." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path atl:source .
+_:c14n483 sh:description "Whether the post could still be seen when last checked." ;
+	sh:in _:c14n382 ;
+	sh:maxCount 1 ;
+	sh:order 40 ;
+	sh:path atl:availability .
+_:c14n484 sh:datatype xsd:string ;
+	sh:description "Reaction columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:reaction .
+_:c14n485 sh:datatype xsd:string ;
+	sh:description "Name in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:name_es .
+_:c14n486 sh:datatype xsd:string ;
+	sh:description "Ethics committee and reference number." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:ethics_approval .
+_:c14n487 sh:datatype xsd:string ;
+	sh:description "The account's display name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:display_name .
+_:c14n488 sh:description "Coarse content type of the format." ;
+	sh:in _:c14n582 ;
+	sh:maxCount 1 ;
+	sh:order 4 ;
+	sh:path atl:maps_to_content_type .
+_:c14n489 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n49 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n490 sh:datatype xsd:string ;
+	sh:description "Columns the app offers as metrics." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:metrics .
+_:c14n491 sh:datatype xsd:string ;
+	sh:description "A content identifier for this state of the post (Bluesky CID)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 13 ;
+	sh:path atl:content_hash .
+_:c14n492 sh:datatype xsd:string ;
+	sh:description "Name in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:name_es .
+_:c14n493 rdf:first "forum" ;
+	rdf:rest rdf:nil .
+_:c14n494 sh:datatype xsd:integer ;
+	sh:description "Number of links in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 13 ;
+	sh:path atl:url_count .
+_:c14n495 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path <http://schema.org/description> .
+_:c14n496 sh:datatype xsd:string ;
+	sh:description "The post's address." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path atl:link .
+_:c14n497 sh:class atl:JoinRule ;
+	sh:description "How rows find their post." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 8 ;
+	sh:path atl:join .
+_:c14n498 sh:datatype xsd:string ;
+	sh:description "Party of the actor behind the account." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 28 ;
+	sh:path atl:party .
+_:c14n499 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path <http://schema.org/name> .
+_:c14n5 sh:datatype xsd:float ;
+	sh:description "Upper bound, inclusive." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:upper .
+_:c14n50 rdf:first "image" ;
+	rdf:rest _:c14n656 .
+_:c14n500 rdf:first "exposure" ;
+	rdf:rest rdf:nil .
+_:c14n501 rdf:first "original_post" ;
+	rdf:rest rdf:nil .
+_:c14n502 sh:datatype xsd:dateTime ;
+	sh:description "When this version was made." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:edited_at ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n503 sh:datatype xsd:dateTime ;
+	sh:description "Start of the period, with time zone." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:valid_from ;
+	sh:pattern "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$" .
+_:c14n504 sh:description "Statistic over the baseline posts." ;
+	sh:in _:c14n207 ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:order 1 ;
+	sh:path atl:statistic .
+_:c14n505 rdf:first "comments" ;
+	rdf:rest _:c14n131 .
+_:c14n506 sh:datatype xsd:string ;
+	sh:description "IANA zone that times without an offset are in, e.g. UTC or Europe/Madrid." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path atl:default_timezone .
+_:c14n507 sh:class atl:NumericRange ;
+	sh:description "Money spent, usually a range." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 2 ;
+	sh:path atl:spend .
+_:c14n508 rdf:first "orphan" ;
+	rdf:rest rdf:nil .
+_:c14n509 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id ;
+	sh:pattern "^[a-z0-9_]+:community/[^\\s]+$" .
+_:c14n51 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n510 sh:datatype xsd:string ;
+	sh:description "The strongest emotion." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 23 ;
+	sh:path atl:dominant_emotion .
+_:c14n511 sh:class <http://www.popoloproject.com/ns#Membership> ;
+	sh:description "Dated memberships of the actor." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 5 ;
+	sh:path atl:memberships .
+_:c14n512 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n513 sh:class <http://schema.org/Organization> ;
+	sh:description "The organization of the membership." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 1 ;
+	sh:path atl:organization .
+_:c14n514 sh:description "Base relative URLs were resolved against." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 12 ;
+	sh:path atl:url_base_used .
+_:c14n515 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n516 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n517 sh:class atl:LinkedFileSchema ;
+	sh:description "The linked-file schema that recognised the file." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 3 ;
+	sh:path atl:linked_file_schema .
+_:c14n518 sh:datatype xsd:string ;
+	sh:description "Definition in Spanish." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:definition_es .
+_:c14n519 sh:class <http://schema.org/Organization> ;
+	sh:description "The organization this one belongs to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 3 ;
+	sh:path atl:parent_organization .
+_:c14n52 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n520 rdf:first "responses" ;
+	rdf:rest rdf:nil .
+_:c14n521 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n522 sh:description "Coarse content type." ;
+	sh:in _:c14n560 ;
+	sh:maxCount 1 ;
+	sh:order 16 ;
+	sh:path atl:content_type .
+_:c14n523 sh:class atl:RoleColumns ;
+	sh:description "Tokens for each role." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 6 ;
+	sh:path atl:role_columns .
+_:c14n524 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n525 sh:datatype xsd:string ;
+	sh:description "Gender as the source gives it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:gender .
+_:c14n526 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n527 sh:datatype xsd:integer ;
+	sh:description "Length of text in Unicode code points." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path atl:text_length .
+_:c14n528 sh:datatype xsd:string ;
+	sh:description "The account's display name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:display_name .
+_:c14n529 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n53 sh:datatype xsd:integer ;
+	sh:description "Code point after the annotated part." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path atl:span_end .
+_:c14n530 rdf:first "public" ;
+	rdf:rest _:c14n96 .
+_:c14n531 sh:class <http://rdfs.org/sioc/ns#Forum> ;
+	sh:description "The community this one is part of (a channel within a server)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 6 ;
+	sh:path atl:parent_community .
+_:c14n532 rdf:first "unavailable" ;
+	rdf:rest rdf:nil .
+_:c14n533 rdf:first "annotation" ;
+	rdf:rest _:c14n375 .
+_:c14n534 sh:datatype xsd:string ;
+	sh:description "The post's main text." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path <http://schema.org/text> .
+_:c14n535 sh:datatype xsd:string ;
+	sh:description "Negative reaction columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:negative .
+_:c14n536 sh:class <http://rdfs.org/sioc/ns#UserAccount> ;
+	sh:description "Accounts the actor operates." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 11 ;
+	sh:path atl:accounts .
+_:c14n537 sh:datatype xsd:string ;
+	sh:description "Save columns." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:save .
+_:c14n538 rdf:first "actor" ;
+	rdf:rest _:c14n520 .
+_:c14n539 sh:datatype xsd:string ;
+	sh:description "Results of cross-checks made while reading (declared totals against sums, two time columns against each other)." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 14 ;
+	sh:path atl:checks .
+_:c14n54 sh:datatype xsd:string ;
+	sh:description "Sound or music used." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 26 ;
+	sh:path atl:sound .
+_:c14n540 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "The post this one quotes with added text." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 24 ;
+	sh:path atl:quote_of .
+_:c14n541 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "The post that opened the thread; a reply to a reply is one step from it." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 22 ;
+	sh:path atl:thread_root .
+_:c14n542 sh:description "The post's format." ;
+	sh:in _:c14n634 ;
+	sh:maxCount 1 ;
+	sh:order 17 ;
+	sh:path atl:post_type .
+_:c14n543 rdf:first "deleted_by_author" ;
+	rdf:rest _:c14n81 .
+_:c14n544 sh:class skos:ConceptScheme ;
+	sh:description "Coding schemes." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 7 ;
+	sh:path atl:coding_schemes .
+_:c14n545 sh:datatype xsd:string ;
+	sh:description "Description in English." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path <http://schema.org/description> .
+_:c14n546 sh:datatype xsd:string ;
+	sh:description "The post's main text." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <http://schema.org/text> .
+_:c14n547 rdf:first atl:dissolved_year ;
+	rdf:rest _:c14n376 .
+_:c14n548 sh:datatype xsd:float ;
+	sh:description "The comparable measure 'engagement'." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 16 ;
+	sh:path atl:engagement_total .
+_:c14n549 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n55 sh:datatype xsd:string ;
+	sh:description "Publication time. When several match, one with an offset or an epoch wins over a zone-less one." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:time .
+_:c14n550 sh:datatype xsd:integer ;
+	sh:description "Length of text in Unicode code points." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 27 ;
+	sh:path atl:text_length .
+_:c14n551 sh:datatype xsd:string ;
+	sh:description "Wikidata QID, e.g. Q10225." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:wikidata_id ;
+	sh:pattern "^Q[0-9]+$" .
+_:c14n552 sh:datatype xsd:string ;
+	sh:description "The ad's id in the platform's ad library." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:ad_library_id .
+_:c14n553 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n554 rdf:first "poll" ;
+	rdf:rest _:c14n561 .
+_:c14n555 rdf:first "audio" ;
+	rdf:rest _:c14n554 .
+_:c14n556 rdf:first "carousel" ;
+	rdf:rest _:c14n555 .
+_:c14n557 rdf:first "link" ;
+	rdf:rest _:c14n556 .
+_:c14n558 rdf:first "video" ;
+	rdf:rest _:c14n557 .
+_:c14n559 rdf:first "image" ;
+	rdf:rest _:c14n558 .
+_:c14n56 sh:class atl:PositionAssessment ;
+	sh:description "Placements of the actor on scales." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 9 ;
+	sh:path atl:positions .
+_:c14n560 rdf:first "text" ;
+	rdf:rest _:c14n559 .
+_:c14n561 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n562 rdf:first "poll" ;
+	rdf:rest _:c14n571 .
+_:c14n563 rdf:first "link" ;
+	rdf:rest _:c14n562 .
+_:c14n564 rdf:first "story" ;
+	rdf:rest _:c14n563 .
+_:c14n565 rdf:first "live" ;
+	rdf:rest _:c14n564 .
+_:c14n566 rdf:first "short_video" ;
+	rdf:rest _:c14n565 .
+_:c14n567 rdf:first "video" ;
+	rdf:rest _:c14n566 .
+_:c14n568 rdf:first "album" ;
+	rdf:rest _:c14n567 .
+_:c14n569 rdf:first "photo" ;
+	rdf:rest _:c14n568 .
+_:c14n57 sh:class <http://www.popoloproject.com/ns#Membership> ;
+	sh:description "Dated memberships of the actor." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 8 ;
+	sh:path atl:memberships .
+_:c14n570 rdf:first "text_only" ;
+	rdf:rest _:c14n569 .
+_:c14n571 rdf:first "document" ;
+	rdf:rest _:c14n572 .
+_:c14n572 rdf:first "audio" ;
+	rdf:rest _:c14n573 .
+_:c14n573 rdf:first "gif" ;
+	rdf:rest _:c14n574 .
+_:c14n574 rdf:first "event" ;
+	rdf:rest _:c14n575 .
+_:c14n575 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n576 rdf:first "poll" ;
+	rdf:rest _:c14n583 .
+_:c14n577 rdf:first "audio" ;
+	rdf:rest _:c14n576 .
+_:c14n578 rdf:first "carousel" ;
+	rdf:rest _:c14n577 .
+_:c14n579 rdf:first "link" ;
+	rdf:rest _:c14n578 .
+_:c14n58 sh:datatype xsd:integer ;
+	sh:description "Rows merged into a record already present." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path atl:duplicates_merged .
+_:c14n580 rdf:first "video" ;
+	rdf:rest _:c14n579 .
+_:c14n581 rdf:first "image" ;
+	rdf:rest _:c14n580 .
+_:c14n582 rdf:first "text" ;
+	rdf:rest _:c14n581 .
+_:c14n583 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n584 rdf:first "poll" ;
+	rdf:rest _:c14n593 .
+_:c14n585 rdf:first "link" ;
+	rdf:rest _:c14n584 .
+_:c14n586 rdf:first "story" ;
+	rdf:rest _:c14n585 .
+_:c14n587 rdf:first "live" ;
+	rdf:rest _:c14n586 .
+_:c14n588 rdf:first "short_video" ;
+	rdf:rest _:c14n587 .
+_:c14n589 rdf:first "video" ;
+	rdf:rest _:c14n588 .
+_:c14n59 sh:datatype xsd:string ;
+	sh:description "Pattern that builds a post's address from its columns, e.g. https://www.instagram.com/p/{short_code}/." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 10 ;
+	sh:path atl:url_template .
+_:c14n590 rdf:first "album" ;
+	rdf:rest _:c14n589 .
+_:c14n591 rdf:first "photo" ;
+	rdf:rest _:c14n590 .
+_:c14n592 rdf:first "text_only" ;
+	rdf:rest _:c14n591 .
+_:c14n593 rdf:first "document" ;
+	rdf:rest _:c14n594 .
+_:c14n594 rdf:first "audio" ;
+	rdf:rest _:c14n595 .
+_:c14n595 rdf:first "gif" ;
+	rdf:rest _:c14n596 .
+_:c14n596 rdf:first "event" ;
+	rdf:rest _:c14n597 .
+_:c14n597 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n598 rdf:first "poll" ;
+	rdf:rest _:c14n607 .
+_:c14n599 rdf:first "link" ;
+	rdf:rest _:c14n598 .
+_:c14n6 sh:datatype xsd:integer ;
+	sh:description "A count that can be negative: upvotes minus downvotes." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:net_count .
+_:c14n60 sh:class atl:Platform ;
+	sh:description "The platform the record belongs to." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:platform .
+_:c14n600 rdf:first "story" ;
+	rdf:rest _:c14n599 .
+_:c14n601 rdf:first "live" ;
+	rdf:rest _:c14n600 .
+_:c14n602 rdf:first "short_video" ;
+	rdf:rest _:c14n601 .
+_:c14n603 rdf:first "video" ;
+	rdf:rest _:c14n602 .
+_:c14n604 rdf:first "album" ;
+	rdf:rest _:c14n603 .
+_:c14n605 rdf:first "photo" ;
+	rdf:rest _:c14n604 .
+_:c14n606 rdf:first "text_only" ;
+	rdf:rest _:c14n605 .
+_:c14n607 rdf:first "document" ;
+	rdf:rest _:c14n608 .
+_:c14n608 rdf:first "audio" ;
+	rdf:rest _:c14n609 .
+_:c14n609 rdf:first "gif" ;
+	rdf:rest _:c14n610 .
+_:c14n61 sh:description "Address of the media file." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:media_url ;
+	sh:pattern "^https?://\\S+$" .
+_:c14n610 rdf:first "event" ;
+	rdf:rest _:c14n611 .
+_:c14n611 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n612 rdf:first "poll" ;
+	rdf:rest _:c14n621 .
+_:c14n613 rdf:first "link" ;
+	rdf:rest _:c14n612 .
+_:c14n614 rdf:first "story" ;
+	rdf:rest _:c14n613 .
+_:c14n615 rdf:first "live" ;
+	rdf:rest _:c14n614 .
+_:c14n616 rdf:first "short_video" ;
+	rdf:rest _:c14n615 .
+_:c14n617 rdf:first "video" ;
+	rdf:rest _:c14n616 .
+_:c14n618 rdf:first "album" ;
+	rdf:rest _:c14n617 .
+_:c14n619 rdf:first "photo" ;
+	rdf:rest _:c14n618 .
+_:c14n62 sh:datatype xsd:integer ;
+	sh:description "Votes in the poll." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:total_votes .
+_:c14n620 rdf:first "text_only" ;
+	rdf:rest _:c14n619 .
+_:c14n621 rdf:first "document" ;
+	rdf:rest _:c14n622 .
+_:c14n622 rdf:first "audio" ;
+	rdf:rest _:c14n623 .
+_:c14n623 rdf:first "gif" ;
+	rdf:rest _:c14n624 .
+_:c14n624 rdf:first "event" ;
+	rdf:rest _:c14n625 .
+_:c14n625 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n626 rdf:first "poll" ;
+	rdf:rest _:c14n635 .
+_:c14n627 rdf:first "link" ;
+	rdf:rest _:c14n626 .
+_:c14n628 rdf:first "story" ;
+	rdf:rest _:c14n627 .
+_:c14n629 rdf:first "live" ;
+	rdf:rest _:c14n628 .
+_:c14n63 sh:class prov:Activity ;
+	sh:description "Coding runs." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 11 ;
+	sh:path atl:coding_runs .
+_:c14n630 rdf:first "short_video" ;
+	rdf:rest _:c14n629 .
+_:c14n631 rdf:first "video" ;
+	rdf:rest _:c14n630 .
+_:c14n632 rdf:first "album" ;
+	rdf:rest _:c14n631 .
+_:c14n633 rdf:first "photo" ;
+	rdf:rest _:c14n632 .
+_:c14n634 rdf:first "text_only" ;
+	rdf:rest _:c14n633 .
+_:c14n635 rdf:first "document" ;
+	rdf:rest _:c14n636 .
+_:c14n636 rdf:first "audio" ;
+	rdf:rest _:c14n637 .
+_:c14n637 rdf:first "gif" ;
+	rdf:rest _:c14n638 .
+_:c14n638 rdf:first "event" ;
+	rdf:rest _:c14n639 .
+_:c14n639 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n64 rdf:first "linked" ;
+	rdf:rest _:c14n508 .
+_:c14n640 rdf:first "poll" ;
+	rdf:rest _:c14n649 .
+_:c14n641 rdf:first "link" ;
+	rdf:rest _:c14n640 .
+_:c14n642 rdf:first "story" ;
+	rdf:rest _:c14n641 .
+_:c14n643 rdf:first "live" ;
+	rdf:rest _:c14n642 .
+_:c14n644 rdf:first "short_video" ;
+	rdf:rest _:c14n643 .
+_:c14n645 rdf:first "video" ;
+	rdf:rest _:c14n644 .
+_:c14n646 rdf:first "album" ;
+	rdf:rest _:c14n645 .
+_:c14n647 rdf:first "photo" ;
+	rdf:rest _:c14n646 .
+_:c14n648 rdf:first "text_only" ;
+	rdf:rest _:c14n647 .
+_:c14n649 rdf:first "document" ;
+	rdf:rest _:c14n650 .
+_:c14n65 sh:datatype xsd:string ;
+	sh:description "Id of the quoted post." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 15 ;
+	sh:path atl:quote_of_id .
+_:c14n650 rdf:first "audio" ;
+	rdf:rest _:c14n651 .
+_:c14n651 rdf:first "gif" ;
+	rdf:rest _:c14n652 .
+_:c14n652 rdf:first "event" ;
+	rdf:rest _:c14n653 .
+_:c14n653 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n654 rdf:first "gif" ;
+	rdf:rest _:c14n257 .
+_:c14n655 rdf:first "audio" ;
+	rdf:rest _:c14n654 .
+_:c14n656 rdf:first "video" ;
+	rdf:rest _:c14n655 .
+_:c14n657 rdf:first "topic" ;
+	rdf:rest _:c14n658 .
+_:c14n658 rdf:first "sentiment" ;
+	rdf:rest _:c14n659 .
+_:c14n659 rdf:first "emotion" ;
+	rdf:rest _:c14n660 .
+_:c14n66 sh:datatype xsd:string ;
+	sh:description "Normalised column names to look in, in order." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path atl:columns .
+_:c14n660 rdf:first "function" ;
+	rdf:rest _:c14n661 .
+_:c14n661 rdf:first "stance" ;
+	rdf:rest _:c14n662 .
+_:c14n662 rdf:first "frame" ;
+	rdf:rest _:c14n663 .
+_:c14n663 rdf:first "toxicity" ;
+	rdf:rest _:c14n664 .
+_:c14n664 rdf:first "event" ;
+	rdf:rest rdf:nil .
+_:c14n665 rdf:first "topic" ;
+	rdf:rest _:c14n666 .
+_:c14n666 rdf:first "sentiment" ;
+	rdf:rest _:c14n667 .
+_:c14n667 rdf:first "emotion" ;
+	rdf:rest _:c14n668 .
+_:c14n668 rdf:first "function" ;
+	rdf:rest _:c14n669 .
+_:c14n669 rdf:first "stance" ;
+	rdf:rest _:c14n670 .
+_:c14n67 rdf:first atl:birth_year ;
+	rdf:rest _:c14n547 .
+_:c14n670 rdf:first "frame" ;
+	rdf:rest _:c14n671 .
+_:c14n671 rdf:first "toxicity" ;
+	rdf:rest _:c14n672 .
+_:c14n672 rdf:first "event" ;
+	rdf:rest rdf:nil .
+_:c14n673 rdf:first "reaction" ;
+	rdf:rest _:c14n674 .
+_:c14n674 rdf:first "amplification" ;
+	rdf:rest _:c14n675 .
+_:c14n675 rdf:first "conversation" ;
+	rdf:rest _:c14n676 .
+_:c14n676 rdf:first "save" ;
+	rdf:rest _:c14n3 .
+_:c14n677 rdf:first "reaction" ;
+	rdf:rest _:c14n678 .
+_:c14n678 rdf:first "amplification" ;
+	rdf:rest _:c14n679 .
+_:c14n679 rdf:first "conversation" ;
+	rdf:rest _:c14n680 .
+_:c14n68 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n680 rdf:first "save" ;
+	rdf:rest _:c14n500 .
+_:c14n681 rdf:first "reply" ;
+	rdf:rest _:c14n683 .
+_:c14n682 rdf:first "original" ;
+	rdf:rest _:c14n681 .
+_:c14n683 rdf:first "repost" ;
+	rdf:rest _:c14n684 .
+_:c14n684 rdf:first "quote" ;
+	rdf:rest rdf:nil .
+_:c14n685 rdf:first "reply" ;
+	rdf:rest _:c14n687 .
+_:c14n686 rdf:first "original" ;
+	rdf:rest _:c14n685 .
+_:c14n687 rdf:first "repost" ;
+	rdf:rest _:c14n688 .
+_:c14n688 rdf:first "quote" ;
+	rdf:rest rdf:nil .
+_:c14n689 rdf:first "company" ;
+	rdf:rest _:c14n690 .
+_:c14n69 rdf:first "content_guess" ;
+	rdf:rest _:c14n230 .
+_:c14n690 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n691 rdf:first "movement" ;
+	rdf:rest _:c14n689 .
+_:c14n692 rdf:first "civil_society" ;
+	rdf:rest _:c14n691 .
+_:c14n693 rdf:first "union" ;
+	rdf:rest _:c14n692 .
+_:c14n694 rdf:first "media" ;
+	rdf:rest _:c14n693 .
+_:c14n695 rdf:first "institution" ;
+	rdf:rest _:c14n694 .
+_:c14n696 rdf:first "government" ;
+	rdf:rest _:c14n695 .
+_:c14n697 rdf:first "party" ;
+	rdf:rest _:c14n696 .
+_:c14n698 rdf:first "company" ;
+	rdf:rest _:c14n699 .
+_:c14n699 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n7 sh:class atl:ComparableMeasure ;
+	sh:description "Comparable measures." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 6 ;
+	sh:path atl:measures .
+_:c14n70 sh:datatype xsd:integer ;
+	sh:description "First code point of the annotated part of the text (0-based)." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path atl:span_start .
+_:c14n700 rdf:first "movement" ;
+	rdf:rest _:c14n698 .
+_:c14n701 rdf:first "civil_society" ;
+	rdf:rest _:c14n700 .
+_:c14n702 rdf:first "union" ;
+	rdf:rest _:c14n701 .
+_:c14n703 rdf:first "media" ;
+	rdf:rest _:c14n702 .
+_:c14n704 rdf:first "institution" ;
+	rdf:rest _:c14n703 .
+_:c14n705 rdf:first "government" ;
+	rdf:rest _:c14n704 .
+_:c14n706 rdf:first "party" ;
+	rdf:rest _:c14n705 .
+_:c14n707 rdf:first "model" ;
+	rdf:rest _:c14n708 .
+_:c14n708 rdf:first "human" ;
+	rdf:rest _:c14n709 .
+_:c14n709 rdf:first "registry" ;
+	rdf:rest _:c14n710 .
+_:c14n71 sh:class <http://schema.org/Event> ;
+	sh:description "Events." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 10 ;
+	sh:path atl:events .
+_:c14n710 rdf:first "derived" ;
+	rdf:rest rdf:nil .
+_:c14n711 rdf:first "dictionary" ;
+	rdf:rest _:c14n707 .
+_:c14n712 rdf:first "file" ;
+	rdf:rest _:c14n711 .
+_:c14n713 rdf:first "model" ;
+	rdf:rest _:c14n714 .
+_:c14n714 rdf:first "human" ;
+	rdf:rest _:c14n715 .
+_:c14n715 rdf:first "registry" ;
+	rdf:rest _:c14n716 .
+_:c14n716 rdf:first "derived" ;
+	rdf:rest rdf:nil .
+_:c14n717 rdf:first "dictionary" ;
+	rdf:rest _:c14n713 .
+_:c14n718 rdf:first "file" ;
+	rdf:rest _:c14n717 .
+_:c14n719 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n72 rdf:first "account_post_type" ;
+	rdf:rest rdf:nil .
+_:c14n720 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n721 rdf:first "other" ;
+	rdf:rest rdf:nil .
+_:c14n73 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n74 sh:datatype xsd:string ;
+	sh:description "ISO 3166-1 alpha-2." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path atl:country ;
+	sh:pattern "^[A-Z]{2}$" .
+_:c14n75 sh:datatype xsd:string ;
+	sh:description "In an actor registry: kind of actor." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 32 ;
+	sh:path atl:actor_kind .
+_:c14n76 rdf:first "restricted" ;
+	rdf:rest _:c14n532 .
+_:c14n77 sh:datatype xsd:string ;
+	sh:description "ISO 3166-1 alpha-2." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path atl:country ;
+	sh:pattern "^[A-Z]{2}$" .
+_:c14n78 sh:datatype xsd:integer ;
+	sh:description "Number of mentions in text." ;
+	sh:maxCount 1 ;
+	sh:minInclusive 0 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 12 ;
+	sh:path atl:mention_count .
+_:c14n79 sh:class skos:ConceptScheme ;
+	sh:description "The coding scheme the label comes from." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 2 ;
+	sh:path atl:scheme .
+_:c14n8 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n80 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n81 rdf:first "removed_by_platform" ;
+	rdf:rest _:c14n76 .
+_:c14n82 sh:class <http://schema.org/SocialMediaPosting> ;
+	sh:description "The post the statement is about." ;
+	sh:maxCount 1 ;
+	sh:minCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 0 ;
+	sh:path atl:post .
+_:c14n83 sh:datatype xsd:string ;
+	sh:description "Where the model ran (local, a named server)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:host .
+_:c14n84 sh:datatype xsd:string ;
+	sh:description "Office or function, e.g. member of parliament, journalist." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path atl:role .
+_:c14n85 sh:datatype xsd:string ;
+	sh:description "Name in English, or the record's own name." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <http://schema.org/name> .
+_:c14n86 sh:datatype xsd:string ;
+	sh:description "Speech-act label." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 26 ;
+	sh:path atl:speech_act .
+_:c14n87 sh:datatype xsd:string ;
+	sh:description "Language tag or list of tags." ;
+	sh:nodeKind sh:Literal ;
+	sh:order 12 ;
+	sh:path atl:lang .
+_:c14n88 rdf:first "this_post" ;
+	rdf:rest _:c14n501 .
+_:c14n89 sh:class atl:AudienceObservation ;
+	sh:description "Observations of the account's or community's following." ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 11 ;
+	sh:path atl:audience .
+_:c14n9 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n90 rdf:first atl:role ;
+	rdf:rest rdf:nil .
+_:c14n91 sh:class atl:Actor ;
+	sh:description "The actor that runs the account." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:IRI ;
+	sh:order 6 ;
+	sh:path atl:operated_by .
+_:c14n92 rdf:first "reaction" ;
+	rdf:rest _:c14n533 .
+_:c14n93 rdf:first "performance" ;
+	rdf:rest _:c14n142 .
+_:c14n94 rdf:first "role" ;
+	rdf:rest _:c14n370 .
+_:c14n95 sh:datatype xsd:string ;
+	sh:description "The record's identifier, as a CURIE or IRI." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path atl:id .
+_:c14n96 rdf:first "registered" ;
+	rdf:rest _:c14n464 .
+_:c14n97 sh:class atl:Actor ;
+	sh:description "Actors." ;
+	sh:nodeKind sh:IRI ;
+	sh:order 9 ;
+	sh:path atl:actors .
+_:c14n98 sh:class dcterms:RightsStatement ;
+	sh:description "The terms on which the data were obtained." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:order 15 ;
+	sh:path atl:data_access .
+_:c14n99 sh:datatype xsd:string ;
+	sh:description "ISO 4217 code." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path atl:currency ;
+	sh:pattern "^[A-Z]{3}$" .
+

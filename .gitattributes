@@ -1,0 +1,12 @@
+# The application is one generated file: keep it out of diffs and out of language statistics.
+datalaya.html   -diff linguist-generated=true
+i18n_data.js    -diff linguist-generated=true
+onto_data.js    -diff linguist-generated=true
+st4/big.js      -diff linguist-generated=true
+rc/vendor/*     linguist-vendored=true
+fx/*            -diff linguist-generated=true
+xp_demo/*       -diff linguist-generated=true
+ontology/publish/**  -diff linguist-generated=true
+*.sh text eol=lf
+*.py text eol=lf
+*.js text eol=lf

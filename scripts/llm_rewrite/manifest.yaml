@@ -1,0 +1,13 @@
+# Not run on rows: Datalaya calls it through /write to turn a tab's computed findings into prose.
+name: llm_rewrite
+title: Findings rewrite (language model)
+title_es: Redacción de hallazgos (modelo de lenguaje)
+description: Rewrites a tab's computed findings as a short paragraph. Only those sentences are sent, never posts. Used by the "write up with the local model" button.
+description_es: Reescribe los hallazgos calculados de una pestaña como un párrafo breve. Solo se envían esas frases, nunca los posts. Lo usa el botón «redactar con el modelo local».
+version: 1.0.0
+adapter: function
+entry: run.py:write
+service: write
+needs: []
+produces: []
+model: set by DATALAYA_MODEL (default llama3.1) via Ollama or an OpenAI-style API

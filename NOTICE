@@ -1,0 +1,27 @@
+Datalaya — explore social media data in your browser
+Copyright (c) 2026 Paolo Gerbaudo, Universidad Complutense de Madrid
+
+The application is licensed under the EUPL, Version 1.2 or - as soon as they will be
+approved by the European Commission - subsequent versions of the EUPL (the "Licence").
+You may not use this work except in compliance with the Licence. A copy is in LICENSE,
+and the official translations in the 23 official languages of the European Union are at
+https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12
+
+    SPDX-License-Identifier: EUPL-1.2
+
+The ontology - everything under ontology/, including the LinkML schema, the generated
+OWL, SHACL and JSON Schema, and the vocabulary in datalaya_data.yaml - is licensed
+instead under the Creative Commons Attribution 4.0 International licence, so that it can
+be reused, extended and redistributed by projects under any licence. A copy is in
+LICENSE-ONTOLOGY.
+
+    SPDX-License-Identifier: CC-BY-4.0
+
+Third-party components bundled in the application file:
+
+  Chart.js 4.4.1            MIT     https://www.chartjs.org
+  @kurkle/color 0.3.2       MIT     bundled inside Chart.js
+
+Third-party components used only to run the checks, never shipped in the application:
+
+  axe-core (rc/vendor)      MPL-2.0 https://github.com/dequelabs/axe-core

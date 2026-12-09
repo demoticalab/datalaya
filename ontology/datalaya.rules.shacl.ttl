@@ -1,0 +1,153 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix atl: <https://w3id.org/datalaya/ontology/> .
+@prefix schema: <http://schema.org/> .
+@prefix sioc: <http://rdfs.org/sioc/ns#> .
+@prefix popolo: <http://www.popoloproject.com/ns#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Datalaya v0.6 — rules that span several records. The generated datalaya.shacl.ttl checks each record
+# on its own (types, ranges, patterns, cardinalities); these check records against each other.
+# Validate with both shape graphs. Every rule has an id (atl:rule_*) so reports can be counted by rule.
+
+atl:rules_prefixes owl:imports sh: ;
+  sh:declare [ sh:prefix "atl" ; sh:namespace "https://w3id.org/datalaya/ontology/"^^xsd:anyURI ] ,
+             [ sh:prefix "schema" ; sh:namespace "http://schema.org/"^^xsd:anyURI ] ,
+             [ sh:prefix "sioc" ; sh:namespace "http://rdfs.org/sioc/ns#"^^xsd:anyURI ] ,
+             [ sh:prefix "popolo" ; sh:namespace "http://www.popoloproject.com/ns#"^^xsd:anyURI ] ,
+             [ sh:prefix "oa" ; sh:namespace "http://www.w3.org/ns/oa#"^^xsd:anyURI ] ,
+             [ sh:prefix "dcterms" ; sh:namespace "http://purl.org/dc/terms/"^^xsd:anyURI ] ,
+             [ sh:prefix "skos" ; sh:namespace "http://www.w3.org/2004/02/skos/core#"^^xsd:anyURI ] .
+
+# ───────────────────────────────────────────── posts: threads, replies, reposts, quotes
+atl:PostRules a sh:NodeShape ; sh:targetClass schema:SocialMediaPosting ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_reply_before_parent" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A reply, repost or quote is dated before the post it answers or re-publishes." ;
+    sh:select """SELECT $this ?value WHERE { $this (atl:in_reply_to|atl:repost_of|atl:quote_of) ?value ; schema:datePublished ?t . ?value schema:datePublished ?tp . FILTER(?t < ?tp) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_self_reference" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A post answers, re-publishes, quotes or roots itself." ;
+    sh:select """SELECT $this WHERE { $this (atl:in_reply_to|atl:repost_of|atl:quote_of|atl:thread_root) $this }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_kind_consistency" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "post_kind disagrees with the post's links: a reply needs in_reply_to (or, as an orphan, in_reply_to_native_id), a repost repost_of, a quote quote_of, and a post has at most one of them." ;
+    sh:select """SELECT $this ?value WHERE {
+      OPTIONAL { $this atl:post_kind ?k0 } BIND(COALESCE(STR(?k0),"original") AS ?value)
+      BIND(EXISTS { $this atl:in_reply_to ?a } || EXISTS { $this atl:in_reply_to_native_id ?a2 } AS ?r)
+      BIND(EXISTS { $this atl:repost_of ?b } AS ?p) BIND(EXISTS { $this atl:quote_of ?c } AS ?q)
+      FILTER( (?r && ?value != "reply") || (?p && ?value != "repost") || (?q && ?value != "quote")
+           || (?value = "reply" && !?r) || (?value = "repost" && !?p) || (?value = "quote" && !?q)
+           || (IF(?r,1,0) + IF(?p,1,0) + IF(?q,1,0) > 1) ) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_thread_root" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "thread_root is missing or wrong: a reply's root is its parent's root, or the parent itself when the parent is not a reply; a root is never a reply." ;
+    sh:select """SELECT $this ?value WHERE {
+      { $this atl:in_reply_to ?par . OPTIONAL { ?par atl:thread_root ?pr } BIND(COALESCE(?pr, ?par) AS ?expected)
+        OPTIONAL { $this atl:thread_root ?value } FILTER(!BOUND(?value) || ?value != ?expected) }
+      UNION { $this atl:thread_root ?value . ?value atl:in_reply_to ?x } }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_orphan_consistency" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "link_status disagrees with the links: an orphan keeps in_reply_to_native_id and has no in_reply_to; a linked reply has in_reply_to." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:link_status ?value .
+      FILTER( (STR(?value)="orphan" && (EXISTS { $this atl:in_reply_to ?a } || NOT EXISTS { $this atl:in_reply_to_native_id ?b }))
+           || (STR(?value)="linked" && NOT EXISTS { $this atl:in_reply_to ?c }) ) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_platform_agreement" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "The post's platform differs from its account's, community's or co-author's platform." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:platform ?pl ; (atl:account|atl:posted_in|atl:co_authors) ?value . ?value atl:platform ?pv . FILTER(?pv != ?pl) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_coauthor_is_author" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "An account is listed as both author and co-author." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:account ?value ; atl:co_authors ?value }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_text_length" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "text_length is not the number of code points in text." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:text_length ?value ; schema:text ?t . FILTER(?value != STRLEN(?t)) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_version_before_post" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A version of the post is dated before the post." ;
+    sh:select """SELECT $this ?value WHERE { $this schema:datePublished ?t ; atl:versions ?v . ?v atl:edited_at ?value . FILTER(?value < ?t) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_private_needs_access" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "The post was made in a private community, and neither the community nor the corpus records the terms on which it was obtained." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:posted_in ?value . ?value atl:visibility ?vis . FILTER(STR(?vis)="private")
+      FILTER NOT EXISTS { ?value atl:data_access ?a } FILTER NOT EXISTS { ?c a dcterms:Dataset ; atl:data_access ?b } }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_poll_total" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A poll's total_votes is not the sum of its options' votes." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:poll ?pl . ?pl atl:total_votes ?value .
+      { SELECT ?pl (SUM(?v) AS ?s) WHERE { ?pl atl:options ?o . ?o atl:votes ?v } GROUP BY ?pl } FILTER(?s != ?value) }""" ] .
+
+# ───────────────────────────────────────────── counts observed on posts
+atl:ObservationRules a sh:NodeShape ; sh:targetClass schema:SocialMediaPosting ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_kind_offered" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A count is of a reaction kind the post's platform does not offer." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:platform ?pl ; atl:observations ?o . ?o atl:reaction_kind ?value .
+      FILTER(?pl != <https://w3id.org/datalaya/ontology/platform/generic>) FILTER NOT EXISTS { ?value atl:offered_on ?pl } }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_kind_type" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A count's interaction type is not its reaction kind's." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:observations ?o . ?o atl:interaction_type ?value ; atl:reaction_kind ?k . ?k atl:interaction_type ?kt . FILTER(STR(?kt) != STR(?value)) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_measure_type" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A count gives none or more than one of count, net_count and ratio, or not the one its reaction kind's measure type says." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:observations ?o . ?o atl:reaction_kind ?value . ?value atl:measure_type ?mt .
+      BIND(EXISTS { ?o atl:count ?a } AS ?c) BIND(EXISTS { ?o atl:net_count ?b } AS ?n) BIND(EXISTS { ?o atl:ratio ?r0 } AS ?r)
+      FILTER( IF(?c,1,0)+IF(?n,1,0)+IF(?r,1,0) != 1 || (?c && STR(?mt)!="count") || (?n && STR(?mt)!="net_count") || (?r && STR(?mt)!="ratio") ) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_duplicate_observation" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "The same kind is counted twice on the post at the same time: the post was read twice and its counts would be summed twice." ;
+    sh:select """SELECT DISTINCT $this ?value WHERE { $this atl:observations ?o1 , ?o2 . FILTER(?o1 != ?o2)
+      ?o1 atl:reaction_kind ?value ; atl:observed_at ?t . ?o2 atl:reaction_kind ?value ; atl:observed_at ?t .
+      OPTIONAL { ?o1 atl:counted_on ?s1 } OPTIONAL { ?o2 atl:counted_on ?s2 } FILTER(COALESCE(STR(?s1),"") = COALESCE(STR(?s2),"")) }""" ] .
+
+# ───────────────────────────────────────────── identity
+atl:IdentityRules a sh:NodeShape ; sh:targetClass schema:SocialMediaPosting , sioc:UserAccount , sioc:Forum ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_one_iri_per_native_id" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "Another record of the same type and platform has the same native id under a different IRI: the IRI rule was not followed, or the record was read twice under two names." ;
+    sh:select """SELECT $this ?value WHERE { $this a ?cls ; atl:platform ?pl ; atl:native_id ?nid . ?value a ?cls ; atl:platform ?pl ; atl:native_id ?nid .
+      FILTER(?cls IN (schema:SocialMediaPosting, sioc:UserAccount, sioc:Forum)) FILTER(?value != $this) }""" ] .
+
+# ───────────────────────────────────────────── annotations
+atl:AnnotationRules a sh:NodeShape ; sh:targetClass oa:Annotation ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_label_in_scheme" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "The label is not one of its coding scheme's labels." ;
+    sh:select """SELECT DISTINCT $this ?value WHERE { $this atl:scheme ?s ; atl:label ?value . ?s atl:labels ?any .
+      FILTER NOT EXISTS { ?s atl:labels ?l . FILTER(REPLACE(STR(?l), "^.*/", "") = STR(?value)) } }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_sentiment_range" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A sentiment score outside −1…1." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:dimension ?d ; atl:score ?value . FILTER(STR(?d)="sentiment" && (?value < -1 || ?value > 1)) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_span" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "The annotated span is empty, runs past the end of the post's text, or quoted_text is not the text at that span." ;
+    sh:select """SELECT $this ?value WHERE {
+      { $this atl:post ?p ; atl:span_start ?s ; atl:span_end ?value . OPTIONAL { ?p schema:text ?t } FILTER(?value <= ?s || !BOUND(?t) || ?value > STRLEN(?t)) }
+      UNION { $this atl:post ?p ; atl:span_start ?s ; atl:span_end ?e ; atl:quoted_text ?value . ?p schema:text ?t2 . FILTER(SUBSTR(?t2, ?s + 1, ?e - ?s) != ?value) } }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_event_dimension" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "about_event is given on an annotation whose dimension is not event, or an event annotation names no event." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:dimension ?value . FILTER( (STR(?value)!="event" && EXISTS { $this atl:about_event ?e }) || (STR(?value)="event" && NOT EXISTS { $this atl:about_event ?e2 }) ) }""" ] ,
+  [ a sh:SPARQLConstraint ; sh:name "rule_run_scheme" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "The annotation's scheme differs from its coding run's scheme." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:coding_run ?r ; atl:scheme ?value . ?r atl:scheme ?rs . FILTER(?rs != ?value) }""" ] .
+
+# ───────────────────────────────────────────── dated relations and ranges
+atl:DateRules a sh:NodeShape ; sh:targetClass popolo:Membership , atl:AccountName , sioc:UserAccount , atl:AdInfo , schema:Event ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_end_before_start" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A period ends before it starts." ;
+    sh:select """SELECT $this ?value WHERE {
+      { $this atl:start_date ?s ; atl:end_date ?value } UNION { $this atl:valid_from ?s ; atl:valid_to ?value }
+      UNION { $this atl:operated_from ?s ; atl:operated_until ?value } UNION { $this atl:started_at ?s ; atl:ended_at ?value }
+      FILTER(?value < ?s) }""" ] .
+atl:NameHistoryRules a sh:NodeShape ; sh:targetClass sioc:UserAccount ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_name_overlap" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "Two of the account's names claim the same moment." ;
+    sh:select """SELECT DISTINCT $this ?value WHERE { $this atl:names ?a , ?b . FILTER(?a != ?b)
+      ?a atl:valid_from ?af ; atl:handle ?value . ?b atl:valid_from ?bf .
+      OPTIONAL { ?a atl:valid_to ?at } OPTIONAL { ?b atl:valid_to ?bt }
+      FILTER( (!BOUND(?at) || ?bf < ?at) && (!BOUND(?bt) || ?af < ?bt) ) }""" ] .
+atl:PositionRules a sh:NodeShape ; sh:targetClass atl:PositionAssessment ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_position_in_scale" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A placement outside its scale's bounds." ;
+    sh:select """SELECT $this ?value WHERE { $this atl:position_value ?value ; atl:scale ?s . ?s atl:scale_min ?lo ; atl:scale_max ?hi . FILTER(?value < ?lo || ?value > ?hi) }""" ] .
+atl:RangeRules a sh:NodeShape ; sh:targetClass atl:NumericRange , atl:Scale ;
+  sh:sparql
+  [ a sh:SPARQLConstraint ; sh:name "rule_range_order" ; sh:prefixes atl:rules_prefixes ;
+    sh:message "A range's lower bound is above its upper bound." ;
+    sh:select """SELECT $this ?value WHERE { { $this atl:lower ?value ; atl:upper ?u } UNION { $this atl:scale_min ?value ; atl:scale_max ?u } FILTER(?value > ?u) }""" ] .

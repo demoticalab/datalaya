@@ -1,0 +1,4449 @@
+{
+    "$defs": {
+        "AccessType": {
+            "description": "How data were obtained.",
+            "enum": [
+                "public_collection",
+                "researcher_programme",
+                "member_consent",
+                "data_donation",
+                "other"
+            ],
+            "title": "AccessType",
+            "type": "string"
+        },
+        "Account": {
+            "additionalProperties": false,
+            "description": "A channel on one platform. Its link to an actor is dated (accounts are handed over, renamed, and handles are recycled), and one actor may hold several. Its names over time are AccountName records; handle is the latest one seen.",
+            "properties": {
+                "audience": {
+                    "description": "Observations of the account's or community's following.",
+                    "items": {
+                        "$ref": "#/$defs/AudienceObservation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "display_name": {
+                    "description": "The account's display name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "handle": {
+                    "description": "The account's handle (username, screen name, page name).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "pattern": "^[a-z0-9_]+:account/[^\\s]+$",
+                    "type": "string"
+                },
+                "inferred": {
+                    "description": "True when the export had no author column and the account stands for the file's source (a channel export, a page export).",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "names": {
+                    "description": "Handles and display names the account has used, with dates.",
+                    "items": {
+                        "$ref": "#/$defs/AccountName"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "native_id": {
+                    "description": "The platform's own id for the record, exactly as the export gives it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "operated_by": {
+                    "description": "The actor that runs the account.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "operated_from": {
+                    "description": "Since when the actor runs the account.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "operated_until": {
+                    "description": "Until when the actor ran the account.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": "string"
+                },
+                "verified": {
+                    "description": "Whether the platform marks the account as verified.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "platform"
+            ],
+            "title": "Account",
+            "type": "object"
+        },
+        "AccountName": {
+            "additionalProperties": false,
+            "description": "A handle or display name an account used during a period. Lets a study follow an account through renames and avoid joining a recycled handle to its previous owner.",
+            "properties": {
+                "display_name": {
+                    "description": "The account's display name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "handle": {
+                    "description": "The account's handle (username, screen name, page name).",
+                    "type": "string"
+                },
+                "observed_at": {
+                    "description": "When the value was observed (collected), with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "source": {
+                    "description": "Where the statement comes from: a dataset, an expert survey, a URL.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "valid_from": {
+                    "description": "Start of the period, with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "valid_to": {
+                    "description": "End of the period, with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "handle"
+            ],
+            "title": "AccountName",
+            "type": "object"
+        },
+        "Actor": {
+            "additionalProperties": false,
+            "description": "Someone or something that speaks in public: a Person or an Organization. Not ActivityStreams' \"Actor\", which is what this ontology calls an Account.",
+            "properties": {
+                "accounts": {
+                    "description": "Accounts the actor operates.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "country": {
+                    "description": "ISO 3166-1 alpha-2.",
+                    "pattern": "^[A-Z]{2}$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "memberships": {
+                    "description": "Dated memberships of the actor.",
+                    "items": {
+                        "$ref": "#/$defs/Membership"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "positions": {
+                    "description": "Placements of the actor on scales.",
+                    "items": {
+                        "$ref": "#/$defs/PositionAssessment"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "wikidata_id": {
+                    "description": "Wikidata QID, e.g. Q10225.",
+                    "pattern": "^Q[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Actor",
+            "type": "object"
+        },
+        "AdInfo": {
+            "additionalProperties": false,
+            "description": "What an ad library says about a post that ran as an ad: who paid, how much and to how many, usually as ranges.",
+            "properties": {
+                "ad_library_id": {
+                    "description": "The ad's id in the platform's ad library.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "currency": {
+                    "description": "ISO 4217 code.",
+                    "pattern": "^[A-Z]{3}$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "ended_at": {
+                    "description": "When the ad stopped running.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "funded_by": {
+                    "description": "Who paid for the ad, as the library says.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "impressions": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/NumericRange"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Impressions, usually a range."
+                },
+                "spend": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/NumericRange"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Money spent, usually a range."
+                },
+                "started_at": {
+                    "description": "When the ad started running.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "targeting": {
+                    "description": "Targeting as the ad library describes it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "AdInfo",
+            "type": "object"
+        },
+        "Annotation": {
+            "additionalProperties": false,
+            "description": "One analytic statement about one post, always with how it was produced. Topic, sentiment, emotion, function, stance, target and the event a post is about are annotations; none is a property of the post. An annotation may apply to part of the text (span_start to span_end, in code points), and may belong to a coding run so that runs can be compared.",
+            "properties": {
+                "about_event": {
+                    "description": "The event the post is about.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "coding_run": {
+                    "description": "The run the annotation belongs to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "confidence": {
+                    "description": "The producer's confidence, 0\u20131.",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "dimension": {
+                    "$ref": "#/$defs/AnnotationDimension",
+                    "description": "What the annotation is about."
+                },
+                "label": {
+                    "description": "The label, as the scheme's label id.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "post": {
+                    "description": "The post the statement is about.",
+                    "type": "string"
+                },
+                "provenance": {
+                    "$ref": "#/$defs/Provenance",
+                    "description": "How the annotation was produced."
+                },
+                "quoted_text": {
+                    "description": "The annotated part of the text, as a check on the span.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "scheme": {
+                    "description": "The coding scheme the label comes from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "score": {
+                    "description": "A numeric value; sentiment scores are between \u22121 and 1.",
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "span_end": {
+                    "description": "Code point after the annotated part.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "span_start": {
+                    "description": "First code point of the annotated part of the text (0-based).",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "target": {
+                    "description": "Who the post is about, when the annotation has an object (an attack, an endorsement).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "post",
+                "dimension",
+                "provenance"
+            ],
+            "title": "Annotation",
+            "type": "object"
+        },
+        "AnnotationDimension": {
+            "description": "What an annotation is about.",
+            "enum": [
+                "topic",
+                "sentiment",
+                "emotion",
+                "function",
+                "stance",
+                "frame",
+                "toxicity",
+                "event"
+            ],
+            "title": "AnnotationDimension",
+            "type": "string"
+        },
+        "AudienceKind": {
+            "description": "What an audience count counts.",
+            "enum": [
+                "followers",
+                "page_likes",
+                "members"
+            ],
+            "title": "AudienceKind",
+            "type": "string"
+        },
+        "AudienceObservation": {
+            "additionalProperties": false,
+            "description": "The size of an account's or community's following as observed at a time. When an export gives followers per post (CrowdTangle's \"Page Followers\"), each value is one observation tied to that post.",
+            "properties": {
+                "audience_kind": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/AudienceKind"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "What the count counts."
+                },
+                "count": {
+                    "description": "A non-negative count.",
+                    "minimum": 0,
+                    "type": "integer"
+                },
+                "observed_at": {
+                    "description": "When the value was observed (collected), with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": "string"
+                },
+                "observed_with": {
+                    "description": "The post whose export row carried this observation.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "count",
+                "observed_at"
+            ],
+            "title": "AudienceObservation",
+            "type": "object"
+        },
+        "Availability": {
+            "description": "Whether a post can still be seen.",
+            "enum": [
+                "available",
+                "deleted_by_author",
+                "removed_by_platform",
+                "restricted",
+                "unavailable"
+            ],
+            "title": "Availability",
+            "type": "string"
+        },
+        "BaselineScope": {
+            "description": "Which posts form a baseline.",
+            "enum": [
+                "account",
+                "account_post_type"
+            ],
+            "title": "BaselineScope",
+            "type": "string"
+        },
+        "BaselineSpec": {
+            "additionalProperties": false,
+            "description": "What a post is compared with when a measure is relative to its account: which measure, which statistic over which posts and window, and how far it is pulled toward the dataset's value.",
+            "properties": {
+                "baseline_scope": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/BaselineScope"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Which posts form the baseline."
+                },
+                "log_scale": {
+                    "description": "Whether the statistic is taken on log(1+x).",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "of_measure": {
+                    "description": "The measure the baseline is computed on.",
+                    "type": "string"
+                },
+                "shrinkage_weight": {
+                    "description": "Weight, in posts, of the dataset's value in the baseline.",
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "statistic": {
+                    "$ref": "#/$defs/BaselineStatistic",
+                    "description": "Statistic over the baseline posts."
+                },
+                "window_days": {
+                    "description": "Days before the post that count; none means all of the account's posts.",
+                    "minimum": 1,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "of_measure",
+                "statistic"
+            ],
+            "title": "BaselineSpec",
+            "type": "object"
+        },
+        "BaselineStatistic": {
+            "description": "Statistics a baseline can use.",
+            "enum": [
+                "median",
+                "mean"
+            ],
+            "title": "BaselineStatistic",
+            "type": "string"
+        },
+        "CodeLabel": {
+            "additionalProperties": false,
+            "description": "One label of a coding scheme.",
+            "properties": {
+                "cues_en": {
+                    "description": "Phrases (regular expressions, accent-free, lower case) that signal the label in English.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "cues_es": {
+                    "description": "The same for Spanish.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "definition": {
+                    "description": "Definition in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "definition_es": {
+                    "description": "Definition in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "maps_to": {
+                    "description": "Labels of other schemes this one corresponds to, as scheme:label.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name_es": {
+                    "description": "Name in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "CodeLabel",
+            "type": "object"
+        },
+        "CodingRun": {
+            "additionalProperties": false,
+            "description": "One pass of one coder or model over a set of posts with one scheme. Two runs over the same posts give the pairs that inter-coder agreement is computed from.",
+            "properties": {
+                "agent": {
+                    "description": "The coder, script or dictionary that produced the value.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "method": {
+                    "$ref": "#/$defs/ProvenanceMethod",
+                    "description": "Kind of producer."
+                },
+                "model": {
+                    "description": "Model name, when the producer is a model.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "produced_on": {
+                    "description": "Date the value was produced.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "scheme": {
+                    "description": "The coding scheme the label comes from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "version": {
+                    "description": "Version of the producer.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "method"
+            ],
+            "title": "CodingRun",
+            "type": "object"
+        },
+        "CodingScheme": {
+            "additionalProperties": false,
+            "description": "A closed vocabulary for one annotation dimension, with a definition and cue phrases per label.",
+            "properties": {
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description_es": {
+                    "description": "Description in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "dimension": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/AnnotationDimension"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "What the annotation is about."
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "labels": {
+                    "description": "Labels of the scheme.",
+                    "items": {
+                        "$ref": "#/$defs/CodeLabel"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name_es": {
+                    "description": "Name in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reference": {
+                    "description": "The work the scheme comes from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "CodingScheme",
+            "type": "object"
+        },
+        "Collection": {
+            "additionalProperties": false,
+            "description": "One file as read into the corpus: what it was, which export or linked-file schema recognised it, where each column went and how sure the placement is, what time zone zone-less times were taken to be in, and how many rows became posts, were merged as duplicates or were left as orphans.",
+            "properties": {
+                "checks": {
+                    "description": "Results of cross-checks made while reading (declared totals against sums, two time columns against each other).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "collected_at": {
+                    "description": "When the data were collected, with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "column_map": {
+                    "description": "Where each column went.",
+                    "items": {
+                        "$ref": "#/$defs/ColumnMapping"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "data_access": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/DataAccess"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The terms on which the data were obtained."
+                },
+                "duplicates_merged": {
+                    "description": "Rows merged into a record already present.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "export_schema": {
+                    "description": "The export schema that recognised the file.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "linked_file_schema": {
+                    "description": "The linked-file schema that recognised the file.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "linked_to": {
+                    "description": "The collection a linked file was joined to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "orphans": {
+                    "description": "Rows of a linked file that matched nothing.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "records_written": {
+                    "description": "Posts (or annotations, accounts) written from it.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "rows_read": {
+                    "description": "Rows in the file.",
+                    "minimum": 0,
+                    "type": "integer"
+                },
+                "source_file": {
+                    "description": "File name as read.",
+                    "type": "string"
+                },
+                "time_zone_assumed": {
+                    "description": "IANA zone applied to zone-less times; none when every time had an offset.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tool": {
+                    "description": "The scraper or API the export comes from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_base_used": {
+                    "description": "Base relative URLs were resolved against.",
+                    "format": "uri",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "source_file",
+                "rows_read"
+            ],
+            "title": "Collection",
+            "type": "object"
+        },
+        "ColumnMapping": {
+            "additionalProperties": false,
+            "description": "Where one column of a file went, by which route, and how sure the placement is.",
+            "properties": {
+                "column": {
+                    "description": "Normalised column name.",
+                    "type": "string"
+                },
+                "confidence": {
+                    "description": "The producer's confidence, 0\u20131.",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "placed_as": {
+                    "description": "The slot or role the column went to, e.g. posted_at, observation:like, posted_in, unplaced.",
+                    "type": "string"
+                },
+                "route": {
+                    "$ref": "#/$defs/PlacementRoute",
+                    "description": "How the placement was found."
+                }
+            },
+            "required": [
+                "column",
+                "placed_as",
+                "route"
+            ],
+            "title": "ColumnMapping",
+            "type": "object"
+        },
+        "Community": {
+            "additionalProperties": false,
+            "description": "A space that posts are made in rather than by: a subreddit, a Facebook group, a Telegram channel or group, a Discord server or channel, a Mastodon instance's local timeline. Its visibility and the terms on which its data were obtained travel with it.",
+            "properties": {
+                "audience": {
+                    "description": "Observations of the account's or community's following.",
+                    "items": {
+                        "$ref": "#/$defs/AudienceObservation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "community_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/CommunityType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Kind of community."
+                },
+                "data_access": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/DataAccess"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The terms on which the data were obtained."
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "pattern": "^[a-z0-9_]+:community/[^\\s]+$",
+                    "type": "string"
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "native_id": {
+                    "description": "The platform's own id for the record, exactly as the export gives it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "parent_community": {
+                    "description": "The community this one is part of (a channel within a server).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": "string"
+                },
+                "visibility": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Visibility"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Who can read the community's posts."
+                }
+            },
+            "required": [
+                "id",
+                "platform"
+            ],
+            "title": "Community",
+            "type": "object"
+        },
+        "CommunityType": {
+            "description": "Kinds of community.",
+            "enum": [
+                "subreddit",
+                "group",
+                "channel",
+                "server",
+                "forum"
+            ],
+            "title": "CommunityType",
+            "type": "string"
+        },
+        "ComparableMeasure": {
+            "additionalProperties": false,
+            "description": "A derived, platform-independent measure of how a post performed, defined so that posts on different platforms and from accounts of different sizes can be compared.",
+            "properties": {
+                "baseline": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/BaselineSpec"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The baseline the measure compares with."
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description_es": {
+                    "description": "Description in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "formula": {
+                    "description": "The measure's formula, in words and symbols.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name_es": {
+                    "description": "Name in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "requires": {
+                    "description": "Interaction types the measure needs.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "ComparableMeasure",
+            "type": "object"
+        },
+        "ContentRule": {
+            "additionalProperties": false,
+            "description": "For files with no header row or no recognised names: a role a column is given when enough of its values match a pattern. Results are recorded as guesses with the share that matched as their confidence.",
+            "properties": {
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "min_share": {
+                    "description": "Share of non-empty values that must match.",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "role_name": {
+                    "description": "The role the column gets (time, text, author, url, post_id, emoji_reactions, a count).",
+                    "type": "string"
+                },
+                "value_pattern": {
+                    "description": "Regular expression the values must match.",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "role_name",
+                "value_pattern"
+            ],
+            "title": "ContentRule",
+            "type": "object"
+        },
+        "ContentType": {
+            "description": "Coarse content types.",
+            "enum": [
+                "text",
+                "image",
+                "video",
+                "link",
+                "carousel",
+                "audio",
+                "poll",
+                "other"
+            ],
+            "title": "ContentType",
+            "type": "string"
+        },
+        "Corpus": {
+            "additionalProperties": false,
+            "description": "One study's data: the files it was read from (collections), and the accounts, communities, posts, actors, events, coding runs and annotations they produced. Posts from several files are merged by IRI; the collection records say what was merged and what was left over. Validated as one document.",
+            "properties": {
+                "accounts": {
+                    "description": "Accounts in the corpus.",
+                    "items": {
+                        "$ref": "#/$defs/Account"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "actors": {
+                    "description": "Actors.",
+                    "items": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/$defs/Person"
+                            },
+                            {
+                                "$ref": "#/$defs/Organization"
+                            }
+                        ]
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "annotations": {
+                    "description": "Annotations of posts.",
+                    "items": {
+                        "$ref": "#/$defs/Annotation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "coding_runs": {
+                    "description": "Coding runs.",
+                    "items": {
+                        "$ref": "#/$defs/CodingRun"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "collections": {
+                    "description": "The files the corpus was read from.",
+                    "items": {
+                        "$ref": "#/$defs/Collection"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "communities": {
+                    "description": "Communities.",
+                    "items": {
+                        "$ref": "#/$defs/Community"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "data_access": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/DataAccess"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The terms on which the data were obtained."
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "events": {
+                    "description": "Events.",
+                    "items": {
+                        "$ref": "#/$defs/Event"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "messages": {
+                    "description": "Messages.",
+                    "items": {
+                        "$ref": "#/$defs/Message"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "posts": {
+                    "description": "Posts, comments and replies.",
+                    "items": {
+                        "$ref": "#/$defs/Post"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reaction_kinds": {
+                    "description": "Reaction kinds (in a corpus: kinds added for it, such as one per emoji).",
+                    "items": {
+                        "$ref": "#/$defs/ReactionKindDef"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Corpus",
+            "type": "object"
+        },
+        "DataAccess": {
+            "additionalProperties": false,
+            "description": "On what terms data were obtained and may be kept: public collection, a platform's researcher programme, consent of a private group's members, or data donation; the legal basis, the ethics approval and how long the data may be kept.",
+            "properties": {
+                "access_type": {
+                    "$ref": "#/$defs/AccessType",
+                    "description": "How the data were obtained."
+                },
+                "consent_scope": {
+                    "description": "What participants consented to, when consent is the basis.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "ethics_approval": {
+                    "description": "Ethics committee and reference number.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "legal_basis": {
+                    "description": "Legal basis for processing, e.g. GDPR art. 6(1)(e) and art. 89.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "retention_until": {
+                    "description": "Date by which the data must be deleted.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "access_type"
+            ],
+            "title": "DataAccess",
+            "type": "object"
+        },
+        "DatalayaData": {
+            "additionalProperties": false,
+            "description": "The reference vocabulary Datalaya is generated from: the platforms and export schemas it recognises, the linked files it can join, the fallbacks for unknown files, the reaction kinds and post types, the coding schemes, scales and measures.",
+            "properties": {
+                "actors": {
+                    "description": "Actors.",
+                    "items": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/$defs/Person"
+                            },
+                            {
+                                "$ref": "#/$defs/Organization"
+                            }
+                        ]
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "coding_schemes": {
+                    "description": "Coding schemes.",
+                    "items": {
+                        "$ref": "#/$defs/CodingScheme"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "content_rules": {
+                    "description": "Rules that guess a column's role from its values.",
+                    "items": {
+                        "$ref": "#/$defs/ContentRule"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "events": {
+                    "description": "Events.",
+                    "items": {
+                        "$ref": "#/$defs/Event"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "export_schemas": {
+                    "description": "Export schemas.",
+                    "items": {
+                        "$ref": "#/$defs/ExportSchema"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "fallback_patterns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/InteractionColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Regular expressions on the normalised column name, used when no platform token matches."
+                },
+                "fallback_role_patterns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/RoleColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Regular expressions on the normalised column name for roles, used for unknown files."
+                },
+                "linked_file_schemas": {
+                    "description": "Linked-file schemas.",
+                    "items": {
+                        "$ref": "#/$defs/LinkedFileSchema"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "measures": {
+                    "description": "Comparable measures.",
+                    "items": {
+                        "$ref": "#/$defs/ComparableMeasure"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "platforms": {
+                    "description": "Platforms.",
+                    "items": {
+                        "$ref": "#/$defs/Platform"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "post_profile": {
+                    "description": "The attributes of PostProfile and where each comes from.",
+                    "items": {
+                        "$ref": "#/$defs/ProfileSlot"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "post_type_rules": {
+                    "description": "How each platform's export tells a post's format.",
+                    "items": {
+                        "$ref": "#/$defs/PostTypeRule"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "post_types": {
+                    "description": "Post formats.",
+                    "items": {
+                        "$ref": "#/$defs/PostTypeDef"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reaction_columns": {
+                    "description": "Which column names hold each reaction kind.",
+                    "items": {
+                        "$ref": "#/$defs/ReactionColumns"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reaction_kinds": {
+                    "description": "Reaction kinds (in a corpus: kinds added for it, such as one per emoji).",
+                    "items": {
+                        "$ref": "#/$defs/ReactionKindDef"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "scales": {
+                    "description": "Scales actors are placed on.",
+                    "items": {
+                        "$ref": "#/$defs/Scale"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "title": "DatalayaData",
+            "type": "object"
+        },
+        "Event": {
+            "additionalProperties": false,
+            "description": "Something in the world that discourse clusters around (election, vote, strike, scandal).",
+            "properties": {
+                "end_date": {
+                    "description": "Last day.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "event_type": {
+                    "description": "Kind of event.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "start_date": {
+                    "description": "First day.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "wikidata_id": {
+                    "description": "Wikidata QID, e.g. Q10225.",
+                    "pattern": "^Q[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Event",
+            "type": "object"
+        },
+        "ExportSchema": {
+            "additionalProperties": false,
+            "description": "How one tool records one platform: which column names identify the export, which columns play which role, and which interaction each count represents. Datalaya's field detection is generated from these records.",
+            "properties": {
+                "account_from_file": {
+                    "description": "True when an export without an author column holds one account's posts (a channel export): one inferred account stands for the file.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "default_timezone": {
+                    "description": "IANA zone that times without an offset are in, e.g. UTC or Europe/Madrid.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "id_strip_prefixes": {
+                    "description": "Prefixes removed from ids before they are used (t3_, t1_).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "interaction_columns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/InteractionColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Tokens for each interaction type."
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reaction_valence_columns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ReactionValenceColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Valence of typed reaction columns."
+                },
+                "role_columns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/RoleColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Tokens for each role."
+                },
+                "signature_strong": {
+                    "description": "Normalised column names that identify this export on their own.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "signature_weak": {
+                    "description": "Normalised column names that support the identification.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "tool": {
+                    "description": "The scraper or API the export comes from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_base": {
+                    "description": "Base address relative URLs from this platform are resolved against.",
+                    "format": "uri",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_template": {
+                    "description": "Pattern that builds a post's address from its columns, e.g. https://www.instagram.com/p/{short_code}/.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "ExportSchema",
+            "type": "object"
+        },
+        "FlagEntry": {
+            "additionalProperties": false,
+            "description": "A column that, when true, makes the post this type.",
+            "properties": {
+                "column": {
+                    "description": "Normalised column name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "post_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The post's format."
+                }
+            },
+            "title": "FlagEntry",
+            "type": "object"
+        },
+        "InteractionColumns": {
+            "additionalProperties": false,
+            "description": "Column-name tokens (or, in fallback_patterns, regular expressions) for each canonical interaction type.",
+            "properties": {
+                "amplification": {
+                    "description": "Amplification columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "conversation": {
+                    "description": "Conversation columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "exposure": {
+                    "description": "Exposure columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "followers": {
+                    "description": "Audience-size columns (followers, fans, subscribers, members); read as AudienceObservation, never as a count on the post.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reaction": {
+                    "description": "Reaction columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "save": {
+                    "description": "Save columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "title": "InteractionColumns",
+            "type": "object"
+        },
+        "InteractionType": {
+            "description": "What an audience member did, independent of what the platform calls it.",
+            "enum": [
+                "reaction",
+                "amplification",
+                "conversation",
+                "save",
+                "exposure",
+                "audience"
+            ],
+            "title": "InteractionType",
+            "type": "string"
+        },
+        "JoinMatch": {
+            "description": "Ways a key can match a post.",
+            "enum": [
+                "exact_id",
+                "url_tail",
+                "url",
+                "handle"
+            ],
+            "title": "JoinMatch",
+            "type": "string"
+        },
+        "JoinRule": {
+            "additionalProperties": false,
+            "description": "How a linked file's rows find their post: which role holds the key, what it is matched against, in what order, which prefixes are stripped first (Reddit's t3_), and what happens to rows that match nothing.",
+            "properties": {
+                "key_role": {
+                    "description": "The role whose column holds the key (post_id, post_url, author).",
+                    "type": "string"
+                },
+                "match_order": {
+                    "description": "Ways of matching, tried in order.",
+                    "items": {
+                        "$ref": "#/$defs/JoinMatch"
+                    },
+                    "type": "array"
+                },
+                "orphan_policy": {
+                    "$ref": "#/$defs/OrphanPolicy",
+                    "description": "What happens to rows that match nothing."
+                },
+                "strip_prefixes": {
+                    "description": "Prefixes removed from keys before matching.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "key_role",
+                "match_order",
+                "orphan_policy"
+            ],
+            "title": "JoinRule",
+            "type": "object"
+        },
+        "LinkStatus": {
+            "description": "Outcome of joining a reply from a linked file to the post it answers.",
+            "enum": [
+                "linked",
+                "orphan"
+            ],
+            "title": "LinkStatus",
+            "type": "string"
+        },
+        "LinkedFileKind": {
+            "description": "What a linked file holds.",
+            "enum": [
+                "comments",
+                "actor_registry",
+                "annotations",
+                "media"
+            ],
+            "title": "LinkedFileKind",
+            "type": "string"
+        },
+        "LinkedFileSchema": {
+            "additionalProperties": false,
+            "description": "A file that is joined to posts rather than read as posts: comments with a post-id column, an actor registry keyed by handle, coded annotations keyed by post id, media keyed by post id. Says which columns play which role and how the join is made.",
+            "properties": {
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "file_kind": {
+                    "$ref": "#/$defs/LinkedFileKind",
+                    "description": "What the linked file holds."
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "interaction_columns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/InteractionColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Tokens for each interaction type."
+                },
+                "join": {
+                    "$ref": "#/$defs/JoinRule",
+                    "description": "How rows find their post."
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "role_columns": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/RoleColumns"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Tokens for each role."
+                },
+                "signature_strong": {
+                    "description": "Normalised column names that identify this export on their own.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "signature_weak": {
+                    "description": "Normalised column names that support the identification.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "tool": {
+                    "description": "The scraper or API the export comes from.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "file_kind",
+                "join"
+            ],
+            "title": "LinkedFileSchema",
+            "type": "object"
+        },
+        "MeasureType": {
+            "description": "How a reaction kind is counted.",
+            "enum": [
+                "count",
+                "net_count",
+                "ratio"
+            ],
+            "title": "MeasureType",
+            "type": "string"
+        },
+        "MediaObject": {
+            "additionalProperties": false,
+            "description": "One image, video, audio file or document attached to a post.",
+            "properties": {
+                "alt_text": {
+                    "description": "Alternative text.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "duration_seconds": {
+                    "description": "Duration of audio or video.",
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "media_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/MediaType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Kind of media."
+                },
+                "media_url": {
+                    "description": "Address of the media file.",
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "MediaObject",
+            "type": "object"
+        },
+        "MediaType": {
+            "description": "Kinds of media.",
+            "enum": [
+                "image",
+                "video",
+                "audio",
+                "gif",
+                "document"
+            ],
+            "title": "MediaType",
+            "type": "string"
+        },
+        "Membership": {
+            "additionalProperties": false,
+            "description": "A dated relation between an actor and an organization. Party of belonging is a membership, never an attribute: people switch parties, and parties split, merge and rename.",
+            "properties": {
+                "end_date": {
+                    "description": "Last day.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "member": {
+                    "description": "The actor who is a member.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "membership_role": {
+                    "description": "Role within the organization.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "organization": {
+                    "description": "The organization of the membership.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "source": {
+                    "description": "Where the statement comes from: a dataset, an expert survey, a URL.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "start_date": {
+                    "description": "First day.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "Membership",
+            "type": "object"
+        },
+        "Message": {
+            "additionalProperties": false,
+            "description": "Content as composed, independent of where it appears. The same message is often posted on several platforms or by several accounts with small changes; each appearance is a Post.",
+            "properties": {
+                "canonical_text": {
+                    "description": "The message's text as first composed.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "first_seen": {
+                    "description": "When the message was first seen anywhere.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Message",
+            "type": "object"
+        },
+        "MetricObservation": {
+            "additionalProperties": false,
+            "description": "A count as it stood when it was collected. A post does not \"have\" 400 likes, it had 400 when observed. Exactly one of count, net_count or ratio is given, as the reaction kind's measure type says; counted_on says whether a repost's number belongs to it or to the original.",
+            "properties": {
+                "count": {
+                    "description": "A non-negative count.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "counted_on": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/MetricScope"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Whether the number belongs to this post or to the original it reposts or quotes."
+                },
+                "interaction_type": {
+                    "$ref": "#/$defs/PostInteractionType",
+                    "description": "Which of the canonical interaction types the act belongs to."
+                },
+                "native_name": {
+                    "description": "The platform's own word or the export's column name: like, digg, favourite, upvote.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "net_count": {
+                    "description": "A count that can be negative: upvotes minus downvotes.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "observed_at": {
+                    "description": "When the value was observed (collected), with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": "string"
+                },
+                "ratio": {
+                    "description": "A share between 0 and 1 (Reddit upvote ratio).",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "reaction_kind": {
+                    "description": "Which kind of audience act was counted.",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "interaction_type",
+                "reaction_kind",
+                "observed_at"
+            ],
+            "title": "MetricObservation",
+            "type": "object"
+        },
+        "MetricScope": {
+            "description": "Who a number belongs to when a post re-publishes another.",
+            "enum": [
+                "this_post",
+                "original_post"
+            ],
+            "title": "MetricScope",
+            "type": "string"
+        },
+        "NumericRange": {
+            "additionalProperties": false,
+            "description": "A quantity known only as a range, such as ad spend reported as 100\u2013199.",
+            "properties": {
+                "lower": {
+                    "description": "Lower bound, inclusive.",
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "upper": {
+                    "description": "Upper bound, inclusive.",
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                }
+            },
+            "title": "NumericRange",
+            "type": "object"
+        },
+        "Organization": {
+            "additionalProperties": false,
+            "description": "A collective actor (party, government, outlet, union, movement, company).",
+            "properties": {
+                "accounts": {
+                    "description": "Accounts the actor operates.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "country": {
+                    "description": "ISO 3166-1 alpha-2.",
+                    "pattern": "^[A-Z]{2}$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "dissolved_year": {
+                    "description": "Year the organization was dissolved.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "founded_year": {
+                    "description": "Year the organization was founded.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "memberships": {
+                    "description": "Dated memberships of the actor.",
+                    "items": {
+                        "$ref": "#/$defs/Membership"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "org_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/OrganizationType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Kind of organization."
+                },
+                "parent_organization": {
+                    "description": "The organization this one belongs to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "positions": {
+                    "description": "Placements of the actor on scales.",
+                    "items": {
+                        "$ref": "#/$defs/PositionAssessment"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "wikidata_id": {
+                    "description": "Wikidata QID, e.g. Q10225.",
+                    "pattern": "^Q[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Organization",
+            "type": "object"
+        },
+        "OrganizationType": {
+            "description": "Kinds of organization.",
+            "enum": [
+                "party",
+                "government",
+                "institution",
+                "media",
+                "union",
+                "civil_society",
+                "movement",
+                "company",
+                "other"
+            ],
+            "title": "OrganizationType",
+            "type": "string"
+        },
+        "OrphanPolicy": {
+            "description": "What happens to rows that match nothing.",
+            "enum": [
+                "keep_flagged",
+                "drop_counted"
+            ],
+            "title": "OrphanPolicy",
+            "type": "string"
+        },
+        "Person": {
+            "additionalProperties": false,
+            "description": "A human actor.",
+            "properties": {
+                "accounts": {
+                    "description": "Accounts the actor operates.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "birth_year": {
+                    "description": "Year of birth.",
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "country": {
+                    "description": "ISO 3166-1 alpha-2.",
+                    "pattern": "^[A-Z]{2}$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "gender": {
+                    "description": "Gender as the source gives it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "memberships": {
+                    "description": "Dated memberships of the actor.",
+                    "items": {
+                        "$ref": "#/$defs/Membership"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "positions": {
+                    "description": "Placements of the actor on scales.",
+                    "items": {
+                        "$ref": "#/$defs/PositionAssessment"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "role": {
+                    "description": "Office or function, e.g. member of parliament, journalist.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "wikidata_id": {
+                    "description": "Wikidata QID, e.g. Q10225.",
+                    "pattern": "^Q[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Person",
+            "type": "object"
+        },
+        "PlacementRoute": {
+            "description": "How a column's place was found.",
+            "enum": [
+                "crosswalk",
+                "reaction_columns",
+                "post_type_rule",
+                "fallback_name",
+                "content_guess",
+                "json_flatten",
+                "unplaced"
+            ],
+            "title": "PlacementRoute",
+            "type": "string"
+        },
+        "Platform": {
+            "additionalProperties": false,
+            "description": "A social-media service, independent of how any tool exports its data.",
+            "properties": {
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "interaction_semantics": {
+                    "description": "What a reaction, a share and a view mean on this platform, in words.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_base": {
+                    "description": "Base address relative URLs from this platform are resolved against.",
+                    "format": "uri",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "wikidata_id": {
+                    "description": "Wikidata QID, e.g. Q10225.",
+                    "pattern": "^Q[0-9]+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Platform",
+            "type": "object"
+        },
+        "Poll": {
+            "additionalProperties": false,
+            "description": "A poll attached to a post, with its options and votes when observed.",
+            "properties": {
+                "closes_at": {
+                    "description": "When the poll closes.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "options": {
+                    "description": "Options of the poll.",
+                    "items": {
+                        "$ref": "#/$defs/PollOption"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "total_votes": {
+                    "description": "Votes in the poll.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "title": "Poll",
+            "type": "object"
+        },
+        "PollOption": {
+            "additionalProperties": false,
+            "description": "One option of a poll.",
+            "properties": {
+                "option_label": {
+                    "description": "Text of the option.",
+                    "type": "string"
+                },
+                "votes": {
+                    "description": "Votes for the option.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "option_label"
+            ],
+            "title": "PollOption",
+            "type": "object"
+        },
+        "PositionAssessment": {
+            "additionalProperties": false,
+            "description": "One placement of an actor on one scale by one source at one date. Positions are measurements, not properties: an expert survey and a manifesto coding are different numbers on different scales.",
+            "properties": {
+                "actor": {
+                    "description": "The actor the statement is about.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "assessed_on": {
+                    "description": "Date of the assessment.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "position_value": {
+                    "description": "The placement, on the scale's own units.",
+                    "type": "number"
+                },
+                "scale": {
+                    "description": "The scale of the placement.",
+                    "type": "string"
+                },
+                "source": {
+                    "description": "Where the statement comes from: a dataset, an expert survey, a URL.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "value_label": {
+                    "description": "The source's label for the value.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "scale",
+                "position_value"
+            ],
+            "title": "PositionAssessment",
+            "type": "object"
+        },
+        "Post": {
+            "additionalProperties": false,
+            "description": "One appearance of content on one account at one time. Comments and replies are posts too, with post_kind reply, in_reply_to pointing to what they answer and thread_root to the post that opened the thread. Counts are not properties of a post but observations of it.",
+            "properties": {
+                "account": {
+                    "description": "The account that posted.",
+                    "type": "string"
+                },
+                "ad_info": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/AdInfo"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Ad library information when the post ran as an ad."
+                },
+                "audio_track": {
+                    "description": "The sound or music track used (TikTok music).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "availability": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Availability"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Whether the post could still be seen when last checked."
+                },
+                "availability_observed_at": {
+                    "description": "When availability was checked.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "body": {
+                    "description": "Longer text accompanying the main text (a video description, a Reddit self-text under a title).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "co_authors": {
+                    "description": "Further accounts credited as authors (Instagram collabs).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "content_hash": {
+                    "description": "A content identifier for this state of the post (Bluesky CID).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "content_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ContentType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Coarse content type."
+                },
+                "declared_engagement_total": {
+                    "description": "The export's own total of interactions, kept to cross-check the sum of the observations.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "emoji_count": {
+                    "description": "Number of emoji in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "hashtag_count": {
+                    "description": "Number of hashtags in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "hashtags": {
+                    "description": "Hashtags as the export lists them, without #.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "pattern": "^[a-z0-9_]+:post/[^\\s]+$",
+                    "type": "string"
+                },
+                "in_reply_to": {
+                    "description": "The post or comment this one answers.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "in_reply_to_native_id": {
+                    "description": "The id of the post or comment this one answers, as the export gives it; kept when that post is not in the corpus.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "indexed_at": {
+                    "description": "When the platform indexed the post (Bluesky indexedAt).",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "instantiates": {
+                    "description": "The message this post is an appearance of.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "is_ad": {
+                    "description": "Whether the export marks the post as an ad.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "language": {
+                    "description": "BCP-47 tag.",
+                    "pattern": "^[a-zA-Z]{2,3}(-[a-zA-Z0-9]+)*$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "link_status": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/LinkStatus"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "For replies read from a linked file: whether the post it answers was found."
+                },
+                "live_viewers_peak": {
+                    "description": "Highest number of simultaneous viewers of a live broadcast.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "media": {
+                    "description": "Media attached to the post.",
+                    "items": {
+                        "$ref": "#/$defs/MediaObject"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "mention_count": {
+                    "description": "Number of mentions in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "native_id": {
+                    "description": "The platform's own id for the record, exactly as the export gives it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "observations": {
+                    "description": "Counts observed on the post.",
+                    "items": {
+                        "$ref": "#/$defs/MetricObservation"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": "string"
+                },
+                "platform_category": {
+                    "description": "The platform's own category for the post (YouTube categoryId).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "poll": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Poll"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The poll attached to the post."
+                },
+                "post_kind": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostKind"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Whether the post is original, a reply, a repost or a quote."
+                },
+                "post_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The post's format."
+                },
+                "posted_at": {
+                    "description": "When the post was published, with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": "string"
+                },
+                "posted_in": {
+                    "description": "The community the post was made in.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "quote_of": {
+                    "description": "The post this one quotes with added text.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "repost_of": {
+                    "description": "The post this one re-publishes unchanged.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "similarity_to_message": {
+                    "description": "Text similarity to the message, 0\u20131.",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "text": {
+                    "description": "The post's main text.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "text_length": {
+                    "description": "Length of text in Unicode code points.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "thread_root": {
+                    "description": "The post that opened the thread; a reply to a reply is one step from it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "title": {
+                    "description": "The post's title, where the platform has one (Reddit, YouTube).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url": {
+                    "description": "Absolute address of the post.",
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_count": {
+                    "description": "Number of links in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "versions": {
+                    "description": "Observed states of the post's text.",
+                    "items": {
+                        "$ref": "#/$defs/PostVersion"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "word_count": {
+                    "description": "Number of words in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "platform",
+                "account",
+                "posted_at"
+            ],
+            "title": "Post",
+            "type": "object"
+        },
+        "PostInteractionType": {
+            "description": "The interaction types a count on a post can have. Audience size is not one of them.",
+            "enum": [
+                "reaction",
+                "amplification",
+                "conversation",
+                "save",
+                "exposure"
+            ],
+            "title": "PostInteractionType",
+            "type": "string"
+        },
+        "PostKind": {
+            "description": "How a post relates to other posts.",
+            "enum": [
+                "original",
+                "reply",
+                "repost",
+                "quote"
+            ],
+            "title": "PostKind",
+            "type": "string"
+        },
+        "PostProfile": {
+            "additionalProperties": false,
+            "description": "One post as an analyst reads it: a flat record of everything that can be said about it, in seven groups (identity, content, reactions, performance, meaning, actor, responses). Each attribute is read from the export, derived by a stated formula, or added as an annotation with its provenance; post_profile in the data file says which. It is the denormalised reading of Post, Annotation and MetricObservation and does not replace them.",
+            "properties": {
+                "account_handle": {
+                    "description": "The account's handle or page name as the export gives it.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "actor_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/OrganizationType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Kind of actor behind the account."
+                },
+                "arousal": {
+                    "description": "Affective arousal, 0 calm to 1 excited.",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "dominant_emotion": {
+                    "description": "The strongest emotion.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "emoji_count": {
+                    "description": "Number of emoji in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "engagement_percentile": {
+                    "description": "Percentile rank of engagement in the dataset.",
+                    "maximum": 100,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "engagement_total": {
+                    "description": "The comparable measure 'engagement'.",
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "function_benoit": {
+                    "description": "Label in Benoit's functional scheme.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "function_purpose": {
+                    "description": "Label in the communicative-purpose scheme.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "hashtag_count": {
+                    "description": "Number of hashtags in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "language": {
+                    "description": "BCP-47 tag.",
+                    "pattern": "^[a-zA-Z]{2,3}(-[a-zA-Z0-9]+)*$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "mention_count": {
+                    "description": "Number of mentions in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "overperformance": {
+                    "description": "log2 of engagement over the account's baseline.",
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "party": {
+                    "description": "Party of the actor behind the account.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "post_kind": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostKind"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Whether the post is original, a reply, a repost or a quote."
+                },
+                "post_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The post's format."
+                },
+                "posted_at": {
+                    "description": "When the post was published, with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reactions": {
+                    "description": "Counts per reaction kind.",
+                    "items": {
+                        "$ref": "#/$defs/ReactionCount"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "resonance": {
+                    "description": "How far the comments agree in tone with the post.",
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "sentiment_score": {
+                    "description": "Sentiment, \u22121 to 1.",
+                    "maximum": 1,
+                    "minimum": -1,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "speech_act": {
+                    "description": "Speech-act label.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "text": {
+                    "description": "The post's main text.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "text_length": {
+                    "description": "Length of text in Unicode code points.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "topic": {
+                    "description": "Topic label.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url": {
+                    "description": "Absolute address of the post.",
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_count": {
+                    "description": "Number of links in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "valence": {
+                    "description": "Affective valence, 0 unpleasant to 1 pleasant.",
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": [
+                        "number",
+                        "null"
+                    ]
+                },
+                "word_count": {
+                    "description": "Number of words in text.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "PostProfile",
+            "type": "object"
+        },
+        "PostType": {
+            "description": "The format of a post. Finer than ContentType, which it maps onto.",
+            "enum": [
+                "text_only",
+                "photo",
+                "album",
+                "video",
+                "short_video",
+                "live",
+                "story",
+                "link",
+                "poll",
+                "document",
+                "audio",
+                "gif",
+                "event",
+                "other"
+            ],
+            "title": "PostType",
+            "type": "string"
+        },
+        "PostTypeDef": {
+            "additionalProperties": false,
+            "description": "A format a post can take (text only, photo, video, short video\u2026).",
+            "properties": {
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "maps_to_content_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ContentType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Coarse content type of the format."
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name_es": {
+                    "description": "Name in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "PostTypeDef",
+            "type": "object"
+        },
+        "PostTypeRule": {
+            "additionalProperties": false,
+            "description": "How one platform's export tells what format a row is: a column whose values map to post types, flag columns that are true for a type, a default for platforms with one format, and whether a link in the text makes an otherwise text-only post a link post.",
+            "properties": {
+                "columns": {
+                    "description": "Normalised column names to look in, in order.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "default_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Type when nothing else says."
+                },
+                "empty_text_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Type of a post whose text column is empty (on Reddit, a link post)."
+                },
+                "flag_columns": {
+                    "description": "Flag columns and the types they mean.",
+                    "items": {
+                        "$ref": "#/$defs/FlagEntry"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "platform": {
+                    "description": "The platform the record belongs to.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "url_means_link": {
+                    "description": "Whether a link in a text-only post makes it a link post.",
+                    "type": [
+                        "boolean",
+                        "null"
+                    ]
+                },
+                "value_map": {
+                    "description": "Values and the types they mean.",
+                    "items": {
+                        "$ref": "#/$defs/ValueMapEntry"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "title": "PostTypeRule",
+            "type": "object"
+        },
+        "PostVersion": {
+            "additionalProperties": false,
+            "description": "An earlier or later state of a post's text, as observed (edits are common on Facebook, Mastodon and Bluesky).",
+            "properties": {
+                "content_hash": {
+                    "description": "A content identifier for this state of the post (Bluesky CID).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "edited_at": {
+                    "description": "When this version was made.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "observed_at": {
+                    "description": "When the value was observed (collected), with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "text": {
+                    "description": "The post's main text.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "PostVersion",
+            "type": "object"
+        },
+        "ProfileGroup": {
+            "description": "The seven groups of the profile.",
+            "enum": [
+                "identity",
+                "content",
+                "reactions",
+                "performance",
+                "meaning",
+                "actor",
+                "responses"
+            ],
+            "title": "ProfileGroup",
+            "type": "string"
+        },
+        "ProfileSlot": {
+            "additionalProperties": false,
+            "description": "One attribute of PostProfile as the app resolves it: its group, where its value comes from (a column role, candidate column names, a derived variable, an annotation) and, when it is missing, the step that adds it.",
+            "properties": {
+                "add_via": {
+                    "description": "Where a missing attribute is added: text analysis, topics, functions, responses, actor registry.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "description_es": {
+                    "description": "Description in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "group": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ProfileGroup"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Group of the attribute."
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name_es": {
+                    "description": "Name in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "source_kind": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ProfileSourceKind"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Where the attribute's value comes from."
+                },
+                "sources": {
+                    "description": "Column roles, derived variable names or candidate column names, tried in order.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "ProfileSlot",
+            "type": "object"
+        },
+        "ProfileSourceKind": {
+            "description": "Where a profile attribute's value comes from.",
+            "enum": [
+                "role",
+                "column",
+                "derived",
+                "reaction",
+                "annotation",
+                "registry"
+            ],
+            "title": "ProfileSourceKind",
+            "type": "string"
+        },
+        "Provenance": {
+            "additionalProperties": false,
+            "description": "Who or what produced a value \u2014 a coder, a dictionary, a model at a version, on a host, on a date.",
+            "properties": {
+                "agent": {
+                    "description": "The coder, script or dictionary that produced the value.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "host": {
+                    "description": "Where the model ran (local, a named server).",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "method": {
+                    "$ref": "#/$defs/ProvenanceMethod",
+                    "description": "Kind of producer."
+                },
+                "model": {
+                    "description": "Model name, when the producer is a model.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "produced_on": {
+                    "description": "Date the value was produced.",
+                    "format": "date",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "version": {
+                    "description": "Version of the producer.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "method"
+            ],
+            "title": "Provenance",
+            "type": "object"
+        },
+        "ProvenanceMethod": {
+            "description": "Kinds of producer.",
+            "enum": [
+                "file",
+                "dictionary",
+                "model",
+                "human",
+                "registry",
+                "derived"
+            ],
+            "title": "ProvenanceMethod",
+            "type": "string"
+        },
+        "ReactionColumns": {
+            "additionalProperties": false,
+            "description": "Which normalised column names hold one reaction kind, in any export. This is the crosswalk half of a reaction kind; the kind itself (its interaction type, valence, platforms) is in the core.",
+            "properties": {
+                "column_tokens": {
+                    "description": "Normalised column names that hold the kind.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reaction_kind": {
+                    "description": "Which kind of audience act was counted.",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "reaction_kind"
+            ],
+            "title": "ReactionColumns",
+            "type": "object"
+        },
+        "ReactionCount": {
+            "additionalProperties": false,
+            "description": "How many times one kind of audience act happened to one post, as observed.",
+            "properties": {
+                "count": {
+                    "description": "A non-negative count.",
+                    "minimum": 0,
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "native_name": {
+                    "description": "The platform's own word or the export's column name: like, digg, favourite, upvote.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "observed_at": {
+                    "description": "When the value was observed (collected), with time zone.",
+                    "format": "date-time",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:\\d{2})$",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "reaction_kind": {
+                    "description": "Which kind of audience act was counted.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "ReactionCount",
+            "type": "object"
+        },
+        "ReactionKindDef": {
+            "additionalProperties": false,
+            "description": "One kind of audience act normalised across platforms (a Facebook Love and nothing else; a Twitter retweet and a Bluesky repost are the same kind). Each kind belongs to one interaction type, may carry a valence, and says how it is measured. Emoji reactions can each be a kind. Which export columns hold a kind is the crosswalk's business, not the kind's.",
+            "properties": {
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "emoji": {
+                    "description": "The emoji, for kinds that are one emoji.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "interaction_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/InteractionType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Which of the canonical interaction types the act belongs to."
+                },
+                "measure_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/MeasureType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "How the kind is measured."
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "name_es": {
+                    "description": "Name in Spanish.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "offered_on": {
+                    "description": "Platforms that offer this kind.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "reaction_valence": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/ReactionValence"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "Valence of the kind."
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "ReactionKindDef",
+            "type": "object"
+        },
+        "ReactionValence": {
+            "description": "Valence of a reaction kind.",
+            "enum": [
+                "positive",
+                "negative",
+                "ambivalent"
+            ],
+            "title": "ReactionValence",
+            "type": "string"
+        },
+        "ReactionValenceColumns": {
+            "additionalProperties": false,
+            "description": "For platforms with typed reactions, which reaction columns are positive, negative or ambivalent.",
+            "properties": {
+                "ambivalent": {
+                    "description": "Ambivalent reaction columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "negative": {
+                    "description": "Negative reaction columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "positive": {
+                    "description": "Positive reaction columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "title": "ReactionValenceColumns",
+            "type": "object"
+        },
+        "RoleColumns": {
+            "additionalProperties": false,
+            "description": "Column-name tokens for each role a column can play, tried in order. The first six are the roles the app's analysis uses; the rest place every other column on a core slot.",
+            "properties": {
+                "account_id": {
+                    "description": "The account's native id (Bluesky DID, Telegram from_id).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "actor_id": {
+                    "description": "In an actor registry: the actor's id (Wikidata QID).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "actor_kind": {
+                    "description": "In an actor registry: kind of actor.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "actor_name": {
+                    "description": "In an actor registry: the actor's name.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "ad_flag": {
+                    "description": "Flag marking ads.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "annotation_dimension": {
+                    "description": "In an annotations file: the dimension.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "annotation_label": {
+                    "description": "In an annotations file: the label.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "annotation_score": {
+                    "description": "In an annotations file: the score.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "author": {
+                    "description": "Account handle or name.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "category": {
+                    "description": "The platform's own category.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "cid": {
+                    "description": "Content identifier.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "coder": {
+                    "description": "In an annotations file: who coded.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "comment_id": {
+                    "description": "In a comments file: the comment's own id.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "community": {
+                    "description": "The community the post was made in (subreddit, group, channel).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "declared_total": {
+                    "description": "The export's own interaction total, kept as a cross-check.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "emoji_reactions": {
+                    "description": "A cell listing emoji with counts (\ud83d\udc4d:65 \u2764\ufe0f:26); each emoji becomes a reaction kind.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "engagement": {
+                    "description": "Columns the app sums as engagement.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "hashtag_list": {
+                    "description": "Hashtag list.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "headline": {
+                    "description": "Title.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "indexed": {
+                    "description": "Indexing time.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "lang": {
+                    "description": "Language tag or list of tags.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "link": {
+                    "description": "The post's address.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "main_text": {
+                    "description": "Main text.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "media_link": {
+                    "description": "Address of attached media.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "media_meta": {
+                    "description": "Media details (duration, type).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "metrics": {
+                    "description": "Columns the app offers as metrics.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "parent_id": {
+                    "description": "Id of the post or comment answered.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "party_name": {
+                    "description": "In an actor registry: party.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "post_id": {
+                    "description": "The post's native id.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "post_url": {
+                    "description": "In a linked file: the address of the post a row belongs to.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "quote_of_id": {
+                    "description": "Id of the quoted post.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "repost_of_id": {
+                    "description": "Id of the reposted post.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "secondary_text": {
+                    "description": "Secondary text (description, self-text).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "short_code": {
+                    "description": "The URL slug the url_template is filled with.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "sound": {
+                    "description": "Sound or music used.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "thread_id": {
+                    "description": "Id of the thread's opening post (Twitter conversation_id).",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "time": {
+                    "description": "Publication time. When several match, one with an offset or an epoch wins over a zone-less one.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "views": {
+                    "description": "Exposure columns.",
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                }
+            },
+            "title": "RoleColumns",
+            "type": "object"
+        },
+        "Scale": {
+            "additionalProperties": false,
+            "description": "A measurement scale with its bounds, so a placement outside them can be caught.",
+            "properties": {
+                "description": {
+                    "description": "Description in English.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "id": {
+                    "description": "The record's identifier, as a CURIE or IRI.",
+                    "type": "string"
+                },
+                "name": {
+                    "description": "Name in English, or the record's own name.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "scale_max": {
+                    "description": "Highest value on the scale.",
+                    "type": "number"
+                },
+                "scale_min": {
+                    "description": "Lowest value on the scale.",
+                    "type": "number"
+                },
+                "source": {
+                    "description": "Where the statement comes from: a dataset, an expert survey, a URL.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "scale_min",
+                "scale_max"
+            ],
+            "title": "Scale",
+            "type": "object"
+        },
+        "ValueMapEntry": {
+            "additionalProperties": false,
+            "description": "One normalised column value and the post type it means.",
+            "properties": {
+                "post_type": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PostType"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "description": "The post's format."
+                },
+                "token": {
+                    "description": "Normalised value.",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "title": "ValueMapEntry",
+            "type": "object"
+        },
+        "Visibility": {
+            "description": "Who can read a community.",
+            "enum": [
+                "public",
+                "registered",
+                "private"
+            ],
+            "title": "Visibility",
+            "type": "string"
+        }
+    },
+    "$id": "https://w3id.org/datalaya/ontology",
+    "$schema": "https://json-schema.org/draft/2019-09/schema",
+    "additionalProperties": false,
+    "description": "One study's data: the files it was read from (collections), and the accounts, communities, posts, actors, events, coding runs and annotations they produced. Posts from several files are merged by IRI; the collection records say what was merged and what was left over. Validated as one document.",
+    "metamodel_version": "1.12.0",
+    "properties": {
+        "accounts": {
+            "description": "Accounts in the corpus.",
+            "items": {
+                "$ref": "#/$defs/Account"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "actors": {
+            "description": "Actors.",
+            "items": {
+                "anyOf": [
+                    {
+                        "$ref": "#/$defs/Person"
+                    },
+                    {
+                        "$ref": "#/$defs/Organization"
+                    }
+                ]
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "annotations": {
+            "description": "Annotations of posts.",
+            "items": {
+                "$ref": "#/$defs/Annotation"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "coding_runs": {
+            "description": "Coding runs.",
+            "items": {
+                "$ref": "#/$defs/CodingRun"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "collections": {
+            "description": "The files the corpus was read from.",
+            "items": {
+                "$ref": "#/$defs/Collection"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "communities": {
+            "description": "Communities.",
+            "items": {
+                "$ref": "#/$defs/Community"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "data_access": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/DataAccess"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "description": "The terms on which the data were obtained."
+        },
+        "description": {
+            "description": "Description in English.",
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "events": {
+            "description": "Events.",
+            "items": {
+                "$ref": "#/$defs/Event"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "id": {
+            "description": "The record's identifier, as a CURIE or IRI.",
+            "type": "string"
+        },
+        "messages": {
+            "description": "Messages.",
+            "items": {
+                "$ref": "#/$defs/Message"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "name": {
+            "description": "Name in English, or the record's own name.",
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "posts": {
+            "description": "Posts, comments and replies.",
+            "items": {
+                "$ref": "#/$defs/Post"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        },
+        "reaction_kinds": {
+            "description": "Reaction kinds (in a corpus: kinds added for it, such as one per emoji).",
+            "items": {
+                "$ref": "#/$defs/ReactionKindDef"
+            },
+            "type": [
+                "array",
+                "null"
+            ]
+        }
+    },
+    "required": [
+        "id"
+    ],
+    "title": "datalaya",
+    "type": "object",
+    "version": "0.6"
+}
+

@@ -1,0 +1,1 @@
+{"tool":"Datalaya","version":"1.0","mapping":{},"filters":{},"view":{"text_analysis":{},"panels":{},"created_variables":[{"name":"x","opts":{"kind":"bins","src":"favorite_count","cuts":"quartiles"}}]}}

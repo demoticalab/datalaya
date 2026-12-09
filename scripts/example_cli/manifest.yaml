@@ -1,0 +1,15 @@
+# The template for wrapping an existing script without changing it: CSV in, CSV out.
+# Datalaya sends a CSV with an `id` column plus one column per entry in `needs` (named as in `needs`,
+# whatever the dataset calls it); the script writes a CSV with `id` plus the `produces` columns.
+name: example_cli
+title: Word count (example script)
+title_es: Recuento de palabras (script de ejemplo)
+description: Adds the number of words in each post. A working template for wrapping your own command-line scripts.
+description_es: Añade el número de palabras de cada post. Plantilla funcional para envolver tus propios scripts de línea de comandos.
+version: 1.0.0
+adapter: cli
+command: python count_words.py --in {in} --out {out} --min-length {min_length}
+needs: [text]
+produces: [text_length_words]
+params:
+  min_length: {type: int, default: 1, min: 1, max: 20, label: count words of at least, label_es: contar palabras de al menos}

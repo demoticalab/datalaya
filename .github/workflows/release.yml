@@ -1,0 +1,62 @@
+# Push a tag like v1.0 and this builds the package, runs the checks that gate a release, and attaches
+# the application, its checksum and the ontology to a GitHub release. Zenodo, once the repository is
+# linked there, mints a DOI from that release.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'version to build, e.g. 1.0'
+        required: true
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22', cache: npm}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: pip install linkml==1.12.1 pyshacl==0.40.2 rdflib==7.6.0 pyoxigraph==0.5.13 owlready2==0.51 PyYAML==6.0.3 pandas scipy statsmodels
+
+      - name: the version comes from the tag
+        id: v
+        run: |
+          V="${{ inputs.version }}"
+          [ -n "$V" ] || V="${GITHUB_REF_NAME#v}"
+          echo "v=$V" >> "$GITHUB_OUTPUT"
+          echo "building $V"
+      - run: npm run fixtures
+      - name: build and check
+        run: sh rc/release.sh "${{ steps.v.outputs.v }}"
+      - name: the summary of every check
+        run: cat rc/dist/checks/summary.txt >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Datalaya ${{ steps.v.outputs.v }}
+          body: |
+            **Datalaya ${{ steps.v.outputs.v }}** — one HTML file. Download
+            `datalaya-${{ steps.v.outputs.v }}.html`, open it in a browser, and nothing you load
+            leaves the machine. `SHA256SUMS.txt` verifies the download.
+
+            What changed is in [CHANGELOG.md](CHANGELOG.md); every check that ran is in the build
+            summary above and in `RELEASE_REPORT.md`.
+          files: |
+            rc/dist/datalaya-${{ steps.v.outputs.v }}.html
+            rc/dist/SHA256SUMS.txt
+            rc/dist/ontology/0.6/datalaya.ttl
+            rc/dist/ontology/0.6/datalaya.schema.json
+            rc/dist/ontology/0.6/datalaya-shapes.ttl
+          generate_release_notes: true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: release-checks, path: rc/dist/checks/, if-no-files-found: ignore}

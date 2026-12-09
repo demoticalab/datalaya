@@ -1,0 +1,140 @@
+id: https://w3id.org/datalaya/ontology/analysis
+name: datalaya_analysis
+title: Datalaya analysis — annotations, coding schemes and comparable measures
+description: >-
+  The analytic layer on top of the core: statements about posts (topic, sentiment, emotion,
+  function, stance, the event a post is about), always with who or what produced them; the coding
+  schemes they draw on; coding runs that let two coders be compared; and the platform-independent
+  measures of how a post performed, with their baselines as data rather than prose.
+version: "0.6"
+license: https://creativecommons.org/licenses/by/4.0/
+prefixes:
+  atl: https://w3id.org/datalaya/ontology/
+  linkml: https://w3id.org/linkml/
+  prov: http://www.w3.org/ns/prov#
+  skos: http://www.w3.org/2004/02/skos/core#
+  oa: http://www.w3.org/ns/oa#
+default_prefix: atl
+default_range: string
+imports:
+  - linkml:types
+  - datalaya_core
+
+classes:
+  Annotation:
+    class_uri: oa:Annotation
+    description: >-
+      One analytic statement about one post, always with how it was produced. Topic, sentiment,
+      emotion, function, stance, target and the event a post is about are annotations; none is a
+      property of the post. An annotation may apply to part of the text (span_start to span_end,
+      in code points), and may belong to a coding run so that runs can be compared.
+    slots: [post, dimension, scheme, label, score, confidence, target, about_event,
+            span_start, span_end, quoted_text, coding_run, provenance]
+    slot_usage:
+      post: {required: true}
+      dimension: {required: true}
+      provenance: {required: true}
+  Provenance:
+    class_uri: prov:Activity
+    description: Who or what produced a value — a coder, a dictionary, a model at a version, on a host, on a date.
+    slots: [method, agent, version, model, host, produced_on]
+    slot_usage:
+      method: {required: true}
+  CodingRun:
+    class_uri: prov:Activity
+    description: >-
+      One pass of one coder or model over a set of posts with one scheme. Two runs over the same
+      posts give the pairs that inter-coder agreement is computed from.
+    slots: [id, name, scheme, method, agent, model, version, produced_on, description]
+    slot_usage:
+      method: {required: true}
+  CodingScheme:
+    class_uri: skos:ConceptScheme
+    description: A closed vocabulary for one annotation dimension, with a definition and cue phrases per label.
+    slots: [id, name, name_es, dimension, description, description_es, reference, labels]
+  CodeLabel:
+    class_uri: skos:Concept
+    description: One label of a coding scheme.
+    slots: [id, name, name_es, definition, definition_es, cues_en, cues_es, maps_to]
+  ComparableMeasure:
+    description: >-
+      A derived, platform-independent measure of how a post performed, defined so that posts on
+      different platforms and from accounts of different sizes can be compared.
+    slots: [id, name, name_es, formula, description, description_es, requires, baseline]
+  BaselineSpec:
+    description: >-
+      What a post is compared with when a measure is relative to its account: which measure, which
+      statistic over which posts and window, and how far it is pulled toward the dataset's value.
+    slots: [of_measure, statistic, baseline_scope, window_days, shrinkage_weight, log_scale]
+    slot_usage:
+      of_measure: {required: true}
+      statistic: {required: true}
+
+slots:
+  post: {range: Post, description: "The post the statement is about."}
+  dimension: {range: AnnotationDimension, description: "What the annotation is about."}
+  scheme: {range: CodingScheme, description: "The coding scheme the label comes from."}
+  label: {description: "The label, as the scheme's label id."}
+  score: {range: float, description: "A numeric value; sentiment scores are between −1 and 1."}
+  confidence: {range: float, minimum_value: 0, maximum_value: 1, description: "The producer's confidence, 0–1."}
+  target: {range: Actor, description: "Who the post is about, when the annotation has an object (an attack, an endorsement)."}
+  about_event: {range: Event, description: "The event the post is about."}
+  span_start: {range: integer, minimum_value: 0, description: "First code point of the annotated part of the text (0-based)."}
+  span_end: {range: integer, minimum_value: 0, description: "Code point after the annotated part."}
+  quoted_text: {description: "The annotated part of the text, as a check on the span."}
+  coding_run: {range: CodingRun, description: "The run the annotation belongs to."}
+  provenance: {range: Provenance, inlined: true, description: "How the annotation was produced."}
+  method: {range: ProvenanceMethod, description: "Kind of producer."}
+  agent: {description: "The coder, script or dictionary that produced the value."}
+  version: {description: "Version of the producer."}
+  model: {description: "Model name, when the producer is a model."}
+  host: {description: "Where the model ran (local, a named server)."}
+  produced_on: {range: date, description: "Date the value was produced."}
+  reference: {description: "The work the scheme comes from."}
+  labels: {range: CodeLabel, multivalued: true, inlined_as_list: true, description: "Labels of the scheme."}
+  definition: {slot_uri: skos:definition, description: "Definition in English."}
+  definition_es: {description: "Definition in Spanish."}
+  cues_en: {multivalued: true, description: "Phrases (regular expressions, accent-free, lower case) that signal the label in English."}
+  cues_es: {multivalued: true, description: "The same for Spanish."}
+  maps_to: {multivalued: true, description: "Labels of other schemes this one corresponds to, as scheme:label."}
+  formula: {description: "The measure's formula, in words and symbols."}
+  requires: {multivalued: true, description: "Interaction types the measure needs."}
+  baseline: {range: BaselineSpec, inlined: true, description: "The baseline the measure compares with."}
+  of_measure: {range: ComparableMeasure, description: "The measure the baseline is computed on."}
+  statistic: {range: BaselineStatistic, description: "Statistic over the baseline posts."}
+  baseline_scope: {range: BaselineScope, description: "Which posts form the baseline."}
+  window_days: {range: integer, minimum_value: 1, description: "Days before the post that count; none means all of the account's posts."}
+  shrinkage_weight: {range: float, minimum_value: 0, description: "Weight, in posts, of the dataset's value in the baseline."}
+  log_scale: {range: boolean, description: "Whether the statistic is taken on log(1+x)."}
+
+enums:
+  AnnotationDimension:
+    description: What an annotation is about.
+    permissible_values:
+      topic: {description: "Policy domain; Datalaya uses the Comparative Agendas Project major topics."}
+      sentiment: {description: "Positive or negative tone, scored −1 to 1."}
+      emotion: {description: "Discrete emotion."}
+      function: {description: "What the post is doing: promoting, attacking, mobilising…"}
+      stance: {description: "Position taken toward a target."}
+      frame: {description: "Frame."}
+      toxicity: {description: "Toxicity or incivility."}
+      event: {description: "The event the post is about (about_event)."}
+  ProvenanceMethod:
+    description: Kinds of producer.
+    permissible_values:
+      file: {description: "Came with the data file."}
+      dictionary: {description: "Datalaya's in-browser word lists and cue rules."}
+      model: {description: "A statistical or language model, via the bridge or a prepared file."}
+      human: {description: "A human coder."}
+      registry: {description: "Joined from an actor registry."}
+      derived: {description: "Computed from other columns by a stated formula."}
+  BaselineStatistic:
+    description: Statistics a baseline can use.
+    permissible_values:
+      median: {description: "Median."}
+      mean: {description: "Mean."}
+  BaselineScope:
+    description: Which posts form a baseline.
+    permissible_values:
+      account: {description: "The same account's posts."}
+      account_post_type: {description: "The same account's posts of the same format."}

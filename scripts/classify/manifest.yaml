@@ -1,0 +1,17 @@
+# What each post is doing — the Functions tab's labels, from a language model or from the same
+# cue rules the browser uses. The codebook is read from ontology/datalaya_data.yaml.
+name: classify
+title: Post functions (codebook classifier)
+title_es: Funciones de los posts (clasificador con libro de códigos)
+description: Labels each post with its communicative purpose (attack, defence, mobilisation, support, promotion, engagement bid, information) and derives the Benoit and speech-act labels from it. The codebook comes from the Datalaya ontology file. Engine "llm" asks a local or lab language model once per post; engine "rules" applies the ontology's cue phrases and needs no model.
+description_es: Etiqueta cada post con su propósito comunicativo (ataque, defensa, movilización, apoyo, promoción, llamada a la interacción, información) y deriva las etiquetas de Benoit y de actos de habla. El libro de códigos procede del archivo de la ontología de Datalaya. El motor «llm» consulta un modelo de lenguaje local o del laboratorio una vez por post; el motor «rules» aplica las señales de la ontología y no necesita modelo.
+version: 1.0.0
+adapter: function
+entry: run.py:run
+needs: [text]
+produces: [function_purpose, function_benoit, speech_act, function_source]
+model: the 'model' parameter (filled from Datalaya's Settings → model name), else DATALAYA_MODEL (default llama3.1), via Ollama or an OpenAI-style API
+params:
+  engine: {type: enum, values: [llm, rules], default: llm, label: engine, label_es: motor}
+  model: {type: str, default: '', label: model (empty = the bridge's DATALAYA_MODEL), label_es: modelo (vacío = DATALAYA_MODEL del puente)}
+  sample: {type: int, default: 0, min: 0, max: 200000, label: classify only a random sample of (0 = all), label_es: clasificar solo una muestra aleatoria de (0 = todos)}
