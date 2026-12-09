@@ -1,4 +1,5 @@
 const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname,'..');
+require('fs').mkdirSync(__dirname+'/out',{recursive:true});
 /* WS4 — the three engines Playwright ships, a phone and a tablet, from disk and over http.
    Each run loads a real export through the file picker, walks every step, runs a regression and
    exports a CSV, and reports page errors, timings and memory. */

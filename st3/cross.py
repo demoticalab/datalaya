@@ -7,6 +7,7 @@ import numpy as np, pandas as pd
 from scipy import stats
 import statsmodels.api as sm
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, 'out')
+os.makedirs(OUT, exist_ok=True)
 ROOT = os.environ.get('DATALAYA_ROOT') or os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, ROOT+'/ontology/tools'); import convert as CV
 RC = ROOT+'/rc/fx/'

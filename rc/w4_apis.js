@@ -1,4 +1,5 @@
 const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname,'..');
+require('fs').mkdirSync(__dirname+'/out',{recursive:true});
 /* WS4 — what the page asks of a browser. Playwright here ships Chromium only, so Firefox and WebKit are
    checked statically: every web API and CSS feature the page uses is listed against the version of each
    engine that first supported it. Anything newer than the stated baseline is reported. */

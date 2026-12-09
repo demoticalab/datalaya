@@ -1,4 +1,5 @@
 const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname,'..');
+require('fs').mkdirSync(__dirname+'/out',{recursive:true});
 /* Round 3 — time zones. The same two files (Facebook: times without a zone; Twitter: times in UTC) opened in browsers
    set to UTC, Madrid and Los Angeles. In "as written" mode every number must be the same everywhere; "local" mode
    may move zoned times only; exports must not relabel zone-less times as UTC. */

@@ -1,4 +1,5 @@
 const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname,'..');
+require('fs').mkdirSync(`${ROOT}/st/out`,{recursive:true});
 const {chromium}=require('playwright');const fs=require('fs');
 (async()=>{const b=await chromium.launch();const pg=await b.newPage({acceptDownloads:true});
 await pg.goto(`file://${ROOT}/datalaya.html`);await pg.evaluate(()=>App.loadDemo('facebook'));await pg.waitForTimeout(500);

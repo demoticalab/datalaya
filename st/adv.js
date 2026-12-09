@@ -1,4 +1,5 @@
 const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname,'..');
+require('fs').mkdirSync(`${ROOT}/st/out`,{recursive:true});
 /* Adversarial checks in Chromium: hostile names, edge files, variable creation abuse, exports,
    state across files and languages, the sentence UI. Prints FINDING lines. */
 const {chromium}=require('playwright');const fs=require('fs');const F=`${ROOT}/st/fx/`;
