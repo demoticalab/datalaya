@@ -33,6 +33,8 @@ def show(k, verdict, rows, t, note=''):
 # CQ1 — engagement against the account's own baseline, as BaselineSpec says
 spec, t1 = q("""SELECT ?stat ?scope ?w ?log WHERE { m:overperformance atl:baseline ?b . ?b atl:statistic ?stat ; atl:baseline_scope ?scope ; atl:shrinkage_weight ?w ; atl:log_scale ?log }""")
 rows, t2 = q(f"""SELECT ?p ?a ?eng WHERE {{ ?p atl:account ?a . {ENG} FILTER NOT EXISTS {{ ?p atl:in_reply_to ?x }} }}""")
+if not spec: sys.exit("CQ1: the vocabulary carries no baseline for m:overperformance — "
+                      "the graph has %d triples; check that to_rdf.vocab_graph() read datalaya_data.yaml" % len(g))
 stat, scope, w, log = spec[0]; w = float(w); f = (lambda x: math.log1p(x)) if log in ('true', True) else (lambda x: x)
 by = collections.defaultdict(list)
 for p, a, e in rows: by[a].append((p, float(e)))

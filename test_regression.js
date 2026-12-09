@@ -2,8 +2,8 @@ const ROOT=process.env.DATALAYA_ROOT||require('path').resolve(__dirname);
 const {boot}=require('./h');const fs=require('fs');const w=boot(ROOT+'/datalaya.html');const A=w.App;
 setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>errs.push(a.join(' '));
  const sets=[['demo-reddit',()=>A.loadDemo('reddit')],['demo-twitter',()=>A.loadDemo('twitter')],['demo-whatsapp',()=>A.loadDemo('whatsapp')],
-  ['analysis_text',()=>A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'a.csv')],
-  ['analysis_probs',()=>A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_probs.csv','utf8'),{}),'p.csv')],
+  ['analysis_text',()=>A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'a.csv')],
+  ['analysis_probs',()=>A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_probs.csv','utf8'),{}),'p.csv')],
   ['xp twitter',()=>A.ingest(A.textToTable(fs.readFileSync(ROOT+'/xp_demo/twitter_analysis.csv','utf8'),{}),'t.csv')]];
  for(const[n,f]of sets){errs.length=0;f();let bad=[];
   for(const d of A.PANELS){if(d.needs&&!d.needs())continue;A.markAllDirty();try{A.activate(d.id)}catch(e){bad.push(d.id+':'+e.message)}
@@ -235,7 +235,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
  console.log(P6.join('\n'));
  /* ---- Phase 7: faceted emotion-over-time heatmap ---- */
  const P7=[];const ok7=(n,c,i)=>P7.push((c?'PASS ':'FAIL ')+n+(i!==undefined?' ('+i+')':''));
- {A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
+ {A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
   const o=A.S.ui.topic;
   const D=A.facetData(o);
   ok7('facet data builds',!D.err&&D.order.length>0&&D.M>0&&D.L>0,D.err||`${D.order.length} facets × ${D.M} measures × ${D.L} bins`);
@@ -269,7 +269,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
  console.log(P7.join('\n'));
  /* ---- Phase 8: facet binning + pair modal lifecycle ---- */
  const P8=[];const ok8=(n,c,i)=>P8.push((c?'PASS ':'FAIL ')+n+(i!==undefined?' ('+i+')':''));
- {A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
+ {A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
   const o=A.S.ui.topic;
   const d20=A.facetData({...o,facetBins:20}),d40=A.facetData({...o,facetBins:40});
   ok8('auto bin coarsens to the column target',!d20.err&&d20.L<=20&&d20.L<d40.L,`${d20.L} (${d20.su.kind}) vs ${d40.L} (${d40.su.kind})`);
@@ -296,7 +296,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
  /* ---- Phase 9: defects found by the stress sweep ---- */
  const P9=[];const ok9=(n,c,i)=>P9.push((c?'PASS ':'FAIL ')+n+(i!==undefined?' ('+i+')':''));
  {/* running the dictionary over a file that already has analysis columns must not create duplicates */
-  A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
+  A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
   A.nlpRun({});
   const names=A.S.T.cols.map(c=>c.name);
   const dups=[...new Set(names.filter((n,i)=>names.indexOf(n)!==i))];
@@ -328,7 +328,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
  console.log(P9.join('\n'));
  /* ---- Phase 10: findings ---- */
  const PA=[];const okA=(n,c,i)=>PA.push((c?'PASS ':'FAIL ')+n+(i!==undefined?' ('+i+')':''));
- {A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
+ {A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'a.csv');A.finalize(true);
   const say=id=>{A.activate(id);return A.panelFindings(A.panelById(id).P).map(f=>f.text)};
   const topics=say('topics');
   okA('effect-size sentence names group, measure, delta and q',
@@ -413,7 +413,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
   okB('Spanish note is wholly Spanish',esNotes.every(n=>n&&/proceden del diccionario/.test(n)&&!/the scores below|the topic labels|sentiment and emotion scores below/.test(n)),
       esNotes.map(n=>n.slice(60,100)).join(' // '));
   w.setLang('en',false);A.markAllDirty();
-  A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'pre.csv');A.finalize(true);
+  A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'pre.csv');A.finalize(true);
   A.markAllDirty();A.activate('sentiment');
   okB('precomputed labels carry no note',!/built-in dictionary/i.test(A.panelById('sentiment').P.out.textContent));
 
@@ -574,7 +574,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
   const alr=cols.filter(c=>/^alr_/.test(c)).length;
   okD('affect enters whole or not at all',alr===0||alr===6,alr+' alr columns');
   okD('Drivers still targets engagement',A.S.ui.corr.target==='engagement',A.S.ui.corr.target);
-  A.ingest(A.textToTable(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),{}),'prep.csv');A.finalize(true);
+  A.ingest(A.textToTable(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),{}),'prep.csv');A.finalize(true);
   A.activate('sentiment');cc=A.panelById('sentiment').P.cards.find(c=>/circumplex/i.test(c.title||''));
   okD('continuous VAD draws the circumplex',!!cc&&!!cc.chart,cc?(cc.chart?'drawn':'gated'):'absent');
   okD('one centroid per dominant emotion',!!cc&&cc.data.rows.length>=6,cc&&cc.data.rows.map(r=>r[0]).join(','));
@@ -861,7 +861,7 @@ setTimeout(async()=>{const errs=[];const ce=console.error;console.error=(...a)=>
   A.loadDemo('facebook');await new Promise(r=>A.nlpRunChunked({},null,r,e=>{throw e}));A.finalize(false);A.markAllDirty();A.activate('topics');await tick(120);
   const apT=[...A.panelById('topics').P.out.querySelectorAll('h3')].map(x=>x.textContent).find(t=>/^Affect plane/.test(t))||'';
   okG('dictionary labels: the affect plane is arousal against the sentiment score, never an emotion',/arousal vs valence \(sentiment_score\)/.test(apT)&&JSON.stringify(A.affectPlaneDefault())==='{"x":"sentiment_score","y":"arousal"}',apT);
-  if(fs.existsSync('/mnt/attach/outputs/test_data/analysis_text.csv')){await A.load(fs.readFileSync('/mnt/attach/outputs/test_data/analysis_text.csv','utf8'),'at.csv');const d=A.affectPlaneDefault();
+  if(fs.existsSync(ROOT+'/fx/analysis_text.csv')){await A.load(fs.readFileSync(ROOT+'/fx/analysis_text.csv','utf8'),'at.csv');const d=A.affectPlaneDefault();
     okG('a file with valence and arousal columns: the plane is arousal against valence',d.y==='arousal'&&(d.x==='valence'||d.x===A.S.affect.sent),JSON.stringify(d)+' vad='+A.S.affect.vad)}
   /* -- responses: replies inside the file -- */
   const runNlp=async()=>{await new Promise(r=>A.nlpRunChunked({},null,r,e=>{throw e}));A.finalize(false)};
