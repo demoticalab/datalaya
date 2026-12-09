@@ -1,7 +1,7 @@
 {
   "name": "datalaya",
   "version": "1.0.0",
-  "description": "Explore social media data in your browser — one HTML file, nothing uploaded",
+  "description": "Explore social media data in your browser \u2014 one HTML file, nothing uploaded",
   "license": "EUPL-1.2",
   "private": true,
   "scripts": {
@@ -19,6 +19,7 @@
   },
   "devDependencies": {
     "jsdom": "^26.0.0",
-    "playwright": "^1.63.0"
+    "playwright": "^1.63.0",
+    "canvas": "^3.0.0"
   }
 }

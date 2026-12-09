@@ -79,7 +79,7 @@ jobs:
         with: {node-version: '22'}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install linkml==1.12.1 pyshacl==0.40.2 rdflib==7.6.0 pyoxigraph==0.5.13 owlready2==0.51 PyYAML==6.0.3
+      - run: pip install linkml==1.12.1 pyshacl==0.40.2 rdflib==7.6.0 pyoxigraph==0.5.13 owlready2==0.51 PyYAML==6.0.3 jsonschema
       - name: lint, generate and validate
         run: cd ontology && sh build.sh
       - name: what w3id serves must match the sources
