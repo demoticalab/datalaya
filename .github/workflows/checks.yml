@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: '22', cache: npm}
+        with: {node-version: '22'}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: npm install
@@ -59,7 +59,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: '22', cache: npm}
+        with: {node-version: '22'}
       - run: npm install
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run fixtures
@@ -74,7 +74,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: '22', cache: npm}
+        with: {node-version: '22'}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install linkml==1.12.1 pyshacl==0.40.2 rdflib==7.6.0 pyoxigraph==0.5.13 owlready2==0.51 PyYAML==6.0.3
@@ -98,7 +98,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: {node-version: '22', cache: npm}
+        with: {node-version: '22'}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: npm install
