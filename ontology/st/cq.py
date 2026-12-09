@@ -11,8 +11,12 @@ import to_rdf
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, 'out')
 t0 = time.time()
 g = Graph(); to_rdf.emit(g, json.load(open(os.path.join(OUT, 'cq.json'), encoding='utf-8')), 'Corpus'); g += to_rdf.vocab_graph()
-g.serialize(os.path.join(OUT, 'cq.nt'), format='nt', encoding='utf-8')
-st = ox.Store(); st.bulk_load(path=os.path.join(OUT, 'cq.nt'), format=ox.RdfFormat.N_TRIPLES)
+nt = g.serialize(format='nt', encoding='utf-8')
+open(os.path.join(OUT, 'cq.nt'), 'wb').write(nt)          # kept for inspection
+st = ox.Store(); st.bulk_load(nt, format=ox.RdfFormat.N_TRIPLES)   # from memory: a path round trip
+                                                                   # dropped triples on some builds
+if len(st) != len(g):
+    sys.exit('the store lost %d of the graph\'s %d triples while loading' % (len(g) - len(st), len(g)))
 print(f'{len(g)} triples ({time.time()-t0:.1f}s)')
 PRE = """PREFIX atl:<https://w3id.org/datalaya/ontology/> PREFIX schema:<http://schema.org/> PREFIX xsd:<http://www.w3.org/2001/XMLSchema#>
 PREFIX sioc:<http://rdfs.org/sioc/ns#> PREFIX popolo:<http://www.popoloproject.com/ns#> PREFIX oa:<http://www.w3.org/ns/oa#> PREFIX dcterms:<http://purl.org/dc/terms/>
