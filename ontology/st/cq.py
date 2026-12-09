@@ -35,19 +35,18 @@ def show(k, verdict, rows, t, note=''):
     for r in rows[:4]: print('   ', r)
 
 # CQ1 — engagement against the account's own baseline, as BaselineSpec says
-spec, t1 = q("""SELECT ?stat ?scope ?w ?log WHERE { m:overperformance atl:baseline ?b . ?b atl:statistic ?stat ; atl:baseline_scope ?scope ; atl:shrinkage_weight ?w ; atl:log_scale ?log }""")
+# the baseline specification is a blank node in the vocabulary, so it is read from the rdflib graph
+# itself rather than from the store: a blank node keeps its identity in memory, while a serialise and
+# reload can renumber it, and on some builds the chain through it then matches nothing.
+_t = time.time()
+spec = [[str(v) for v in r] for r in g.query(PRE + """SELECT ?stat ?scope ?w ?log WHERE {
+  m:overperformance atl:baseline ?b . ?b atl:statistic ?stat ; atl:baseline_scope ?scope ;
+  atl:shrinkage_weight ?w ; atl:log_scale ?log }""")]
+t1 = time.time() - _t
 rows, t2 = q(f"""SELECT ?p ?a ?eng WHERE {{ ?p atl:account ?a . {ENG} FILTER NOT EXISTS {{ ?p atl:in_reply_to ?x }} }}""")
 if not spec:
-    d = lambda s: [list(r) for r in st.query(PRE + s)][:6]
-    sys.exit('CQ1: the store answers nothing for m:overperformance atl:baseline.\n'
-             '  graph %d triples, store %d\n'
-             '  any atl:baseline: %r\n'
-             '  predicates of m:overperformance: %r\n'
-             '  measures the store knows: %r'
-             % (len(g), len(st),
-                d('SELECT ?s ?o WHERE { ?s atl:baseline ?o }'),
-                d('SELECT ?p ?o WHERE { m:overperformance ?p ?o }'),
-                d('SELECT DISTINCT ?s WHERE { ?s a atl:ComparableMeasure }')))
+    sys.exit('CQ1: the vocabulary carries no baseline for m:overperformance; '
+             'check that to_rdf.vocab_graph() read datalaya_data.yaml (graph has %d triples)' % len(g))
 stat, scope, w, log = spec[0]; w = float(w); f = (lambda x: math.log1p(x)) if log in ('true', True) else (lambda x: x)
 by = collections.defaultdict(list)
 for p, a, e in rows: by[a].append((p, float(e)))
