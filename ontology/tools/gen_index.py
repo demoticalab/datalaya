@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One self-contained HTML reference for the ontology: every class, slot and enum with its description,
 its IRI and where it comes from. Written without a site generator so the page can be published as it is."""
-import sys, os, html, datetime
+import sys, os, html
 from linkml_runtime.utils.schemaview import SchemaView
 H = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 sv = SchemaView(os.path.join(H, 'schema', 'datalaya.yaml'))
@@ -37,7 +37,7 @@ a{{color:var(--accent)}}nav.toc{{columns:3;column-gap:1.4rem;font-size:.86rem}}
 <p class="sub">Namespace <code>https://w3id.org/datalaya/ontology/</code> · instances <code>https://w3id.org/datalaya/id/&lt;platform&gt;/&lt;type&gt;/&lt;native id&gt;</code><br>
 Downloads: <a href="datalaya.ttl">OWL</a> · <a href="datalaya-shapes.ttl">SHACL shapes</a> · <a href="datalaya-rules.ttl">SHACL rules</a> ·
 <a href="datalaya.schema.json">JSON Schema</a> · <a href="datalaya.context.jsonld">JSON-LD context</a> · <a href="datalaya_data.yaml">vocabulary and crosswalk</a>.
-Generated {datetime.date.today().isoformat()} from the LinkML source.</p>"""]
+Generated from the LinkML source; the release that carries it is dated in its own record.</p>"""]
 classes = {k: v for k, v in sv.all_classes().items()}
 enums = sv.all_enums()
 out.append('<h2>Classes</h2><nav class="toc">' + ' '.join(f'<a href="#c-{e(k)}">{e(k)}</a><br>' for k in sorted(classes)) + '</nav>')
